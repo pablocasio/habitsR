@@ -6,3 +6,16 @@ backend/app/__pycache__
 backend/.env
 backend/app/agentsync.db
 .DS_Store
+
+/backend/.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.pyc
+*.pyo
+*.bak
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.log

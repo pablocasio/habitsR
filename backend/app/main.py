@@ -10,7 +10,7 @@ Endpoints:
 
 from pathlib import Path
 from dotenv import load_dotenv
-
+from progreso import router as progreso_router
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 from contextlib import asynccontextmanager
@@ -68,6 +68,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="AgentSync API", lifespan=lifespan)
+app.include_router(progreso_router)
 
 app.add_middleware(
     CORSMiddleware,
