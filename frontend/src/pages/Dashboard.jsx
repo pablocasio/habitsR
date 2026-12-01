@@ -11,7 +11,7 @@ function idUsuarioActual() {
 export default function Dashboard({ user, onIrARegistro }) {
   const [ringValues, setRingValues] = useState({ exercise: 0, water: 0, food: 0, sleep: 0 });
   const [stats, setStats] = useState(null);
-  const [recomendacion, setRecomendacion] = useState(null);
+  const [recomendaciones, setRecomendaciones] = useState([]);
   const [cargandoRecomendacion, setCargandoRecomendacion] = useState(false);
   const [generadaAhora, setGeneradaAhora] = useState(false);
   const [errorRecomendacion, setErrorRecomendacion] = useState(false);
@@ -86,10 +86,11 @@ export default function Dashboard({ user, onIrARegistro }) {
       const res = await fetch(`${API_URL}/api/recomendaciones/${idUsuario}${forzar ? "?forzar=true" : ""}`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      setRecomendacion(data.recomendaciones?.[0] || null);
+      // Mostramos las 2-3 que generó el modelo: pagamos por todas, las usamos todas.
+      setRecomendaciones(data.recomendaciones || []);
       setGeneradaAhora(Boolean(data.generadas_ahora));
     } catch {
-      setRecomendacion(null);
+      setRecomendaciones([]);
       setErrorRecomendacion(true);
     } finally {
       setCargandoRecomendacion(false);
@@ -161,11 +162,25 @@ export default function Dashboard({ user, onIrARegistro }) {
           </div>
         </div>
 
-        <p className="text-ink-primary text-sm leading-relaxed min-h-[42px]">
-          {cargandoRecomendacion
-            ? "Pensando en algo útil para ti..."
-            : recomendacion?.descripcion || "Todavía no hay recomendaciones — tocá el botón para generar una."}
-        </p>
+        {cargandoRecomendacion ? (
+          <p className="text-ink-primary text-sm leading-relaxed min-h-[42px]">Pensando en algo útil para ti...</p>
+        ) : recomendaciones.length > 0 ? (
+          <div className="space-y-3">
+            {recomendaciones.map((r, i) => (
+              <div key={`${r.tipo_habito}-${i}`} className="flex gap-2.5">
+                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-ring-exercise shrink-0" />
+                <div>
+                  <p className="text-ink-primary text-sm leading-relaxed">{r.descripcion}</p>
+                  <p className="text-ink-muted text-[10px] uppercase tracking-wide mt-0.5">{r.tipo_habito}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <p className="text-ink-primary text-sm leading-relaxed min-h-[42px]">
+            Todavía no hay recomendaciones — tocá el botón para generar una.
+          </p>
+        )}
 
         {errorRecomendacion && !cargandoRecomendacion && (
           <p className="text-ring-food text-[11px] mt-2">

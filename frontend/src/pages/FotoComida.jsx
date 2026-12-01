@@ -9,13 +9,36 @@ function idUsuarioActual() {
   return localStorage.getItem("agentsync_id_usuario") || "demo-pablo";
 }
 
-function archivoABase64(archivo) {
-  return new Promise((resolve, reject) => {
+const MAX_LADO_FOTO = 1024;
+const CALIDAD_JPEG = 0.8;
+
+async function archivoABase64Comprimido(archivo) {
+  // Reducimos la foto en el navegador ANTES de mandarla: una imagen de
+  // celular de 3-4 MB puede costar miles de tokens de visión innecesarios.
+  const dataUrl = await new Promise((resolve, reject) => {
     const reader = new FileReader();
-    reader.onload = () => resolve(reader.result.split(",")[1]);
+    reader.onload = () => resolve(reader.result);
     reader.onerror = reject;
     reader.readAsDataURL(archivo);
   });
+
+  const img = new Image();
+  await new Promise((resolve, reject) => {
+    img.onload = resolve;
+    img.onerror = reject;
+    img.src = dataUrl;
+  });
+
+  const escala = Math.min(1, MAX_LADO_FOTO / Math.max(img.width, img.height));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(img.width * escala);
+  canvas.height = Math.round(img.height * escala);
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+  return canvas.toDataURL("image/jpeg", CALIDAD_JPEG).split(",")[1];
 }
 
 export default function FotoComida() {
@@ -53,14 +76,14 @@ export default function FotoComida() {
     setAnalizando(true);
 
     try {
-      const base64 = await archivoABase64(archivo);
+      const base64 = await archivoABase64Comprimido(archivo);
       const res = await fetch(`${API_URL}/api/comida/foto/analizar`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           id_usuario: idUsuarioActual(),
           imagen_base64: base64,
-          media_type: archivo.type || "image/jpeg",
+          media_type: "image/jpeg", // el canvas siempre convierte a JPEG
         }),
       });
       if (!res.ok) throw new Error("Backend respondió error");
@@ -130,6 +153,12 @@ export default function FotoComida() {
           </svg>
           <span className="text-sm font-medium">Tocá para sacar o elegir una foto</span>
         </button>
+      )}
+
+      {!previewUrl && (
+        <p className="text-ink-muted text-[11px] mt-2 text-center">
+          La foto se optimiza antes de enviarse: gasta menos tokens y responde más rápido.
+        </p>
       )}
 
       {previewUrl && (

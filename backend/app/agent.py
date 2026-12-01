@@ -24,6 +24,8 @@ from tools import TOOLS, execute_tool
 
 MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")  # configurable via ANTHROPIC_MODEL; default actualizado
 MAX_TOKENS_RESPUESTA = 400  # bajado de 1024: respuestas más cortas = menos costo y mejor para voz
+MAX_MENSAJES_HISTORIAL = 8       # últimos ~4 turnos: el historial completo reenvía tokens en cada llamada
+MAX_ITERACIONES_HERRAMIENTA = 3  # tope de rondas de tool-calling (cada ronda es otra llamada al modelo)
 
 SYSTEM_PROMPT = """Eres el agente de AgentSync, un asistente de hábitos saludables.
 
@@ -89,14 +91,17 @@ class AgentSyncAgent:
         (transparencia — bueno para la sustentación del examen).
         """
         system_prompt = self._construir_system_prompt(id_usuario)
-        messages = list(historial_conversacion or [])
+        # El historial se reenvía en CADA llamada (y una vez por herramienta),
+        # así que lo recortamos para que el coste no crezca sin límite.
+        messages = list(historial_conversacion or [])[-MAX_MENSAJES_HISTORIAL:]
         messages.append({"role": "user", "content": mensaje_usuario})
 
         herramientas_usadas = []
 
-        # Loop de tool-calling: Claude puede pedir varias herramientas
-        # en cadena antes de responder en texto final.
-        while True:
+        # Loop de tool-calling CON TOPE: Claude puede pedir varias herramientas
+        # en cadena, pero cada ronda es una llamada nueva (y vuelve a enviar
+        # el historial), así que limitamos cuántas puede pedir.
+        for _ in range(MAX_ITERACIONES_HERRAMIENTA):
             response = self.client.messages.create(
                 model=MODEL,
                 max_tokens=MAX_TOKENS_RESPUESTA,
@@ -132,5 +137,22 @@ class AgentSyncAgent:
                 )
 
             messages.append({"role": "user", "content": tool_results})
-            # Vuelve al inicio del while: Claude ve los resultados y decide
-            # si necesita otra herramienta más o si ya puede responder.
+        else:
+            # Llegó al tope y sigue pidiendo herramientas: una última llamada
+            # sin tools para obligar a cerrar con texto (y no seguir gastando).
+            messages.append(
+                {
+                    "role": "user",
+                    "content": "Ya tenés suficiente información. Respondé ahora en 2-4 oraciones, sin usar más herramientas.",
+                }
+            )
+            response = self.client.messages.create(
+                model=MODEL,
+                max_tokens=MAX_TOKENS_RESPUESTA,
+                system=system_prompt,
+                messages=messages,
+            )
+            texto_final = "".join(
+                block.text for block in response.content if block.type == "text"
+            ) or "Ya revisé tus datos. ¿Querés que te lo resuma en pocas palabras?"
+            return {"respuesta": texto_final, "herramientas_usadas": herramientas_usadas}

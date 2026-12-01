@@ -81,6 +81,9 @@ agent = AgentSyncAgent()
 
 # Guardamos el historial de conversación en memoria por usuario (demo).
 # En producción esto se persiste en la tabla interacciones_ia.
+# Se conservan solo los últimos mensajes: cada turno reenvía el historial
+# al modelo, así que dejarlo crecer sin límite dispararía los tokens.
+MAX_MENSAJES_HISTORIAL = 8
 _conversaciones: dict[str, list[dict]] = {}
 
 
@@ -106,7 +109,7 @@ def chat(req: ChatRequest):
 
     historial.append({"role": "user", "content": req.mensaje})
     historial.append({"role": "assistant", "content": resultado["respuesta"]})
-    _conversaciones[req.id_usuario] = historial
+    _conversaciones[req.id_usuario] = historial[-MAX_MENSAJES_HISTORIAL:]
 
     return resultado
 
