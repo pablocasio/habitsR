@@ -116,45 +116,67 @@ def init_db():
     conn.close()
 
 
+def _reseed_registros_diarios(conn, id_usuario, patron_agua, patron_ejercicio, horas_sueno, comidas=3):
+    """
+    Re-genera los 7 días de historial de un usuario demo si no tiene registro
+    de hoy. Las fechas se calculan relativas a date.today() en cada arranque,
+    así el ejemplo nunca queda 'congelado' en la fecha en que se creó la BD.
+
+    Devuelve True si regeneró el historial, False si ya estaba al día.
+    """
+    hoy = date.today().isoformat()
+    cur = conn.cursor()
+    cur.execute("SELECT MAX(fecha) FROM registros_diarios WHERE id_usuario = ?", (id_usuario,))
+    ultimo = cur.fetchone()[0]
+
+    if ultimo == hoy:
+        return False
+
+    cur.execute("DELETE FROM registros_diarios WHERE id_usuario = ?", (id_usuario,))
+    for i in range(7):
+        dia = (date.today() - timedelta(days=6 - i)).isoformat()
+        cur.execute(
+            """INSERT INTO registros_diarios
+               (id_usuario, fecha, agua_litros, comidas_realizadas, horas_sueno, minutos_ejercicio)
+               VALUES (?, ?, ?, ?, ?, ?)""",
+            (id_usuario, dia, patron_agua[i], comidas, horas_sueno, patron_ejercicio[i]),
+        )
+    print(f"[seed] {id_usuario}: historial regenerado hasta {hoy} (7 días)")
+    return True
+
+
 def seed_demo_user(id_usuario="demo-pablo"):
-    """Crea un usuario demo con 7 días de historial realista para probar el agente."""
+    """Crea (o refresca) un usuario demo con 7 días de historial realista."""
     conn = get_connection()
     cur = conn.cursor()
 
     cur.execute("SELECT 1 FROM usuarios WHERE id_usuario = ?", (id_usuario,))
-    if cur.fetchone():
-        conn.close()
-        return
+    es_nuevo = cur.fetchone() is None
 
-    cur.execute(
-        """INSERT INTO usuarios (id_usuario, nombre, genero, edad, rutina, dieta, objetivo)
-           VALUES (?, ?, ?, ?, ?, ?, ?)""",
-        (id_usuario, "Pablo", "Masculino", 22, "Moderado", "Omnívoro", "Ganar músculo"),
-    )
+    if es_nuevo:
+        cur.execute(
+            """INSERT INTO usuarios (id_usuario, nombre, genero, edad, rutina, dieta, objetivo)
+               VALUES (?, ?, ?, ?, ?, ?, ?)""",
+            (id_usuario, "Pablo", "Masculino", 22, "Moderado", "Omnívoro", "Ganar músculo"),
+        )
 
     # Historial de 7 días con un patrón deliberado: agua bajando de miércoles a jueves
     patron_agua = [2.4, 2.1, 1.1, 1.0, 2.0, 2.6, 2.3]
     patron_ejercicio = [40, 30, 0, 0, 35, 50, 20]
-    hoy = date.today()
-    for i in range(7):
-        dia = hoy - timedelta(days=6 - i)
-        cur.execute(
-            """INSERT OR IGNORE INTO registros_diarios
-               (id_usuario, fecha, agua_litros, comidas_realizadas, horas_sueno, minutos_ejercicio)
-               VALUES (?, ?, ?, ?, ?, ?)""",
-            (id_usuario, dia.isoformat(), patron_agua[i], 3, 7.0, patron_ejercicio[i]),
-        )
+    _reseed_registros_diarios(conn, id_usuario, patron_agua, patron_ejercicio, 7.0, comidas=3)
 
-    cur.execute(
-        """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
-           VALUES (?, 'agua', 2.5, 'activa')""",
-        (id_usuario,),
-    )
-    cur.execute(
-        """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
-           VALUES (?, 'ejercicio', 30, 'activa')""",
-        (id_usuario,),
-    )
+    # Las metas se crean solo con el usuario, para no duplicarlas en cada refresh
+    if es_nuevo:
+        cur.execute(
+            """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
+               VALUES (?, 'agua', 2.5, 'activa')""",
+            (id_usuario,),
+        )
+        cur.execute(
+            """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
+               VALUES (?, 'ejercicio', 30, 'activa')""",
+            (id_usuario,),
+        )
 
     conn.commit()
     conn.close()
@@ -172,39 +194,32 @@ def seed_demo_user_en_riesgo(id_usuario="demo-riesgo"):
     cur = conn.cursor()
 
     cur.execute("SELECT 1 FROM usuarios WHERE id_usuario = ?", (id_usuario,))
-    if cur.fetchone():
-        conn.close()
-        return
+    es_nuevo = cur.fetchone() is None
 
-    cur.execute(
-        """INSERT INTO usuarios (id_usuario, nombre, genero, edad, rutina, dieta, objetivo)
-           VALUES (?, ?, ?, ?, ?, ?, ?)""",
-        (id_usuario, "Usuario en riesgo", "Femenino", 28, "Sedentario", "Vegetariano", "Salud general"),
-    )
+    if es_nuevo:
+        cur.execute(
+            """INSERT INTO usuarios (id_usuario, nombre, genero, edad, rutina, dieta, objetivo)
+               VALUES (?, ?, ?, ?, ?, ?, ?)""",
+            (id_usuario, "Usuario en riesgo", "Femenino", 28, "Sedentario", "Vegetariano", "Salud general"),
+        )
 
     # Cae y NO se recupera: los últimos 3 días son claramente peores que los 4 previos
     patron_agua = [2.6, 2.5, 2.4, 1.8, 0.8, 0.6, 0.5]
     patron_ejercicio = [30, 35, 25, 15, 0, 0, 0]
-    hoy = date.today()
-    for i in range(7):
-        dia = hoy - timedelta(days=6 - i)
-        cur.execute(
-            """INSERT OR IGNORE INTO registros_diarios
-               (id_usuario, fecha, agua_litros, comidas_realizadas, horas_sueno, minutos_ejercicio)
-               VALUES (?, ?, ?, ?, ?, ?)""",
-            (id_usuario, dia.isoformat(), patron_agua[i], 3, 6.5, patron_ejercicio[i]),
-        )
+    _reseed_registros_diarios(conn, id_usuario, patron_agua, patron_ejercicio, 6.5, comidas=3)
 
-    cur.execute(
-        """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
-           VALUES (?, 'agua', 2.5, 'activa')""",
-        (id_usuario,),
-    )
-    cur.execute(
-        """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
-           VALUES (?, 'ejercicio', 30, 'activa')""",
-        (id_usuario,),
-    )
+    # Las metas se crean solo con el usuario, para no duplicarlas en cada refresh
+    if es_nuevo:
+        cur.execute(
+            """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
+               VALUES (?, 'agua', 2.5, 'activa')""",
+            (id_usuario,),
+        )
+        cur.execute(
+            """INSERT INTO metas (id_usuario, tipo_meta, valor_objetivo, estado)
+               VALUES (?, 'ejercicio', 30, 'activa')""",
+            (id_usuario,),
+        )
 
     conn.commit()
     conn.close()

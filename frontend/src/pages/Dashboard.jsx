@@ -13,6 +13,8 @@ export default function Dashboard({ user, onIrARegistro }) {
   const [stats, setStats] = useState(null);
   const [recomendacion, setRecomendacion] = useState(null);
   const [cargandoRecomendacion, setCargandoRecomendacion] = useState(false);
+  const [generadaAhora, setGeneradaAhora] = useState(false);
+  const [errorRecomendacion, setErrorRecomendacion] = useState(false);
   const [errorConexion, setErrorConexion] = useState(false);
   const [resumenNutricional, setResumenNutricional] = useState(null);
   const [metasNutricionales, setMetasNutricionales] = useState(null);
@@ -78,13 +80,17 @@ export default function Dashboard({ user, onIrARegistro }) {
 
   async function cargarRecomendacion(forzar) {
     setCargandoRecomendacion(true);
+    setErrorRecomendacion(false);
     const idUsuario = idUsuarioActual();
     try {
       const res = await fetch(`${API_URL}/api/recomendaciones/${idUsuario}${forzar ? "?forzar=true" : ""}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       setRecomendacion(data.recomendaciones?.[0] || null);
+      setGeneradaAhora(Boolean(data.generadas_ahora));
     } catch {
       setRecomendacion(null);
+      setErrorRecomendacion(true);
     } finally {
       setCargandoRecomendacion(false);
     }
@@ -147,21 +153,39 @@ export default function Dashboard({ user, onIrARegistro }) {
         className="mt-6 bg-gradient-to-br from-ring-exercise/15 to-transparent border border-ring-exercise/30 rounded-2xl p-5 animate-rise"
         style={{ animationDelay: "460ms" }}
       >
-        <div className="flex items-center justify-between mb-1.5">
-          <p className="text-ring-exercise text-xs font-semibold">Tu agente sugiere</p>
-          <button
-            onClick={() => cargarRecomendacion(true)}
-            disabled={cargandoRecomendacion}
-            className="text-ink-muted text-xs underline disabled:opacity-40"
-          >
-            {cargandoRecomendacion ? "generando..." : "nueva sugerencia"}
-          </button>
+        <div className="flex items-center gap-2.5 mb-3">
+          <span className="text-xl" aria-hidden="true">💡</span>
+          <div>
+            <p className="text-ring-exercise text-xs font-semibold">Tu agente sugiere</p>
+            <p className="text-ink-muted text-[11px]">Con tus datos reales de esta semana</p>
+          </div>
         </div>
-        <p className="text-ink-primary text-sm leading-relaxed">
+
+        <p className="text-ink-primary text-sm leading-relaxed min-h-[42px]">
           {cargandoRecomendacion
             ? "Pensando en algo útil para ti..."
-            : recomendacion?.descripcion || "Todavía no hay recomendaciones — tocá \"nueva sugerencia\"."}
+            : recomendacion?.descripcion || "Todavía no hay recomendaciones — tocá el botón para generar una."}
         </p>
+
+        {errorRecomendacion && !cargandoRecomendacion && (
+          <p className="text-ring-food text-[11px] mt-2">
+            No pude generarla. Revisá que el backend esté corriendo e intentá de nuevo.
+          </p>
+        )}
+        {generadaAhora && !cargandoRecomendacion && !errorRecomendacion && (
+          <p className="text-ring-exercise/80 text-[10px] mt-2">✨ Generada recién para vos</p>
+        )}
+
+        <button
+          type="button"
+          onClick={() => cargarRecomendacion(true)}
+          disabled={cargandoRecomendacion}
+          aria-label="Generar una nueva sugerencia de hábitos"
+          className="mt-4 w-full flex items-center justify-center gap-2 rounded-full border border-ring-exercise/50 bg-ring-exercise/15 py-3 text-xs font-semibold text-ring-exercise transition hover:bg-ring-exercise/25 active:scale-[0.98] disabled:opacity-50"
+        >
+          <span aria-hidden="true">{cargandoRecomendacion ? "⏳" : "✨"}</span>
+          {cargandoRecomendacion ? "Generando sugerencia..." : "Generar nueva sugerencia"}
+        </button>
       </div>
     </div>
   );

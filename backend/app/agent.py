@@ -22,7 +22,7 @@ from anthropic import Anthropic
 from database import obtener_perfil_usuario
 from tools import TOOLS, execute_tool
 
-MODEL = "claude-sonnet-4-5"  # cambiar según el modelo disponible en tu cuenta
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")  # configurable via ANTHROPIC_MODEL; default actualizado
 MAX_TOKENS_RESPUESTA = 400  # bajado de 1024: respuestas más cortas = menos costo y mejor para voz
 
 SYSTEM_PROMPT = """Eres el agente de AgentSync, un asistente de hábitos saludables.

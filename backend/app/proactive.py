@@ -27,7 +27,7 @@ from database import (
 from ml_patrones import analizar_patron_ml
 from personalidad import PLANTILLAS_ALERTA, mensaje_alerta
 
-MODEL = "claude-sonnet-4-5"
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")
 MAX_TOKENS_PROACTIVO = 100  # bajado de 200: el mensaje proactivo debe ser corto por definición
 
 # Un prompt distinto al del chat normal: acá el agente no está

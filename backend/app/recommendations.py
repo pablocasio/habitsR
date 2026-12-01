@@ -21,7 +21,7 @@ from database import guardar_recomendaciones, obtener_perfil_usuario
 from personalidad import mensaje_recomendacion
 from tools import consultar_historial, consultar_metas_activas
 
-MODEL = "claude-sonnet-4-5"
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")
 
 TOOL_ENTREGAR_RECOMENDACION = {
     "name": "entregar_recomendaciones",

@@ -20,7 +20,7 @@ from anthropic import Anthropic
 
 from database import obtener_perfil_usuario
 
-MODEL = "claude-sonnet-4-5"  # los modelos Sonnet/Opus de Claude son multimodales
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")  # los modelos Sonnet/Opus de Claude son multimodales
 
 TOOL_REPORTAR_ANALISIS = {
     "name": "reportar_analisis_nutricional",
