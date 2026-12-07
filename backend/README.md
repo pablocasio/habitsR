@@ -32,8 +32,13 @@ antes de responder, usando datos reales de una base SQLite de prueba.
 cp .env.example .env
 # editá .env y poné tu ANTHROPIC_API_KEY
 
+# dependencias base de la app
+.venv/bin/pip install -r requirements.txt
+# opcional: torch/pandas/matplotlib para el recomendador RF-DL-03
+.venv/bin/pip install -r requirements-ml.txt
+
 cd app
-../venv/bin/uvicorn main:app --reload
+../.venv/bin/uvicorn main:app --reload
 ```
 
 Servidor en `http://localhost:8000`. Al arrancar, se crea automáticamente
@@ -61,10 +66,58 @@ app/
 ├── database.py   → esquema SQLite (mismo esquema que PostgreSQL documentado)
 ├── tools.py      → definición de herramientas + funciones que las ejecutan
 ├── agent.py      → el loop de tool-calling (el corazón del agente)
+├── recommender.py→ inferencia del recomendador RF-DL-03 (Two-Tower + MLP)
+├── recommender_features.py → feature engineering compartido train/inferencia
+├── recommender_model.py    → arquitectura de la red (compartida)
 └── main.py       → servidor FastAPI
+
+training/         → dataset sintético reproducible + entrenamiento PyTorch
+  ├── generate_dataset.py
+  ├── train_recommender.py
+  └── README.md   → métricas reales, artefactos y limitaciones
 
 demo_tool_calling_explicado.py  → simulación pedagógica sin gastar API
 ```
+
+## Recomendador RF-DL-03
+
+El modelo de ranking es **real** y está entrenado, pero con un **dataset
+sintético**. Ordena los 4 hábitos por probabilidad de que el usuario aplique la
+recomendación; el texto final lo sigue redactando Claude. Si no están los
+artefactos o PyTorch, la app no se rompe: el ranking se ignora.
+
+```bash
+# desde backend/
+.venv/bin/python -m training.generate_dataset --usuarios 400 --dias 30 --seed 42
+.venv/bin/python -m training.train_recommender --epochs 30 --batch-size 64 --seed 42
+```
+
+Endpoints nuevos:
+
+- `GET /api/recomendaciones/{id_usuario}/ranking`
+- `GET /api/recomendaciones/modelo/metricas`
+
+Detalles, métricas y advertencias en [`training/README.md`](training/README.md).
+
+## Router de herramientas RF-DL-02
+
+El agente tiene un **router de herramientas entrenado** (TF-IDF + regresión
+logística), no un LLM afinado. Predice qué herramienta de `tools.py` conviene
+para un mensaje; el agente lo usa como sugerencia blanda y Claude sigue
+decidiendo. Dataset sintético reproducible (3 750 frases, seed 42). Test:
+accuracy 0.94, macro-F1 0.9409. Si faltan los artefactos, el agente funciona
+igual.
+
+```bash
+# desde backend/
+.venv/bin/python -m training.generate_agent_dataset --seed 42
+.venv/bin/python -m training.train_agent_router --seed 42
+```
+
+Endpoints nuevos:
+
+- `POST /api/agente/router` (`{"mensaje": "..."}` → tool sugerida + Top-3)
+- `GET /api/agente/router/metricas`
 
 ## Migrar de SQLite a PostgreSQL
 

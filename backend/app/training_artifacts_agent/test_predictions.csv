@@ -1,0 +1,751 @@
+id,mensaje,tool,split,plantilla,prediccion,confianza,p_analizar_patron_cumplimiento,p_consultar_historial,p_consultar_metas_activas,p_guardar_meta,p_ninguna
+1,oye me gustaria fijar 3 de litros de agua como meta por favor,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.6615,0.0363,0.0804,0.1209,0.6615,0.1009
+5,"oye me siento triste, que hago eh",ninguna,test,"me siento triste, que hago",ninguna,0.9775,0.0068,0.0065,0.0056,0.0036,0.9775
+12,"hola hola, que tal tu dia eh",ninguna,test,"hola, que tal tu dia",ninguna,0.9149,0.0215,0.0205,0.0238,0.0194,0.9149
+13,me ayudas con esto: me puedes analizar como viene mi ejercicio gracias,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6077,0.6077,0.1364,0.0439,0.1322,0.0798
+19,puedes decirme podrias decirme mis metas vigentes para saber cómo voy,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6578,0.0887,0.1546,0.6578,0.0713,0.0276
+22,dime quiero saber si tengo una tendencia fea en comidas y nada más,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.9007,0.9007,0.0094,0.0417,0.0292,0.019
+23,puedes decirme ves alguna anomalia en mi hidratación,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7947,0.7947,0.0699,0.0374,0.0524,0.0456
+39,quiero saber quiero cambiar el objetivo de alimentación a 3 para saber cómo voy,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7757,0.0503,0.0471,0.1128,0.7757,0.014
+41,dime actualizame el objetivo de agua a 3.5 gracias,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.7333,0.0394,0.0166,0.1774,0.7333,0.0333
+50,"cuéntame che, que tal viene mi horas de sueño en los ultimos 5 dias y nada más",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6335,0.1946,0.6335,0.0365,0.0918,0.0436
+57,"oye tengo dolor de estomago, que puedo tomar pues",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.9059,0.0167,0.0138,0.0344,0.0292,0.9059
+63,dime necesito un resumen de mi sueño de la semana cuando puedas,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8359,0.0675,0.8359,0.0303,0.0398,0.0265
+67,cuéntame podrias mostrarme cuanto comidas registre ayer cuando puedas,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9588,0.0093,0.9588,0.0164,0.0066,0.0089
+70,"puedes decirme que valor debo alcanzar en alimentación segun mis metas, ¿va?",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9499,0.0136,0.0177,0.9499,0.0093,0.0094
+75,"disculpa me siento triste, que hago oye",ninguna,test,"me siento triste, que hago",ninguna,0.9809,0.0057,0.0056,0.0046,0.0032,0.9809
+83,necesito saber que valor debo alcanzar en descanso segun mis metas por favor,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9605,0.0098,0.0142,0.9605,0.0066,0.0089
+87,cuéntame actualizame el objetivo de horas de sueño a 7.5 para saber cómo voy,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.6508,0.0656,0.0563,0.2153,0.6508,0.0121
+90,"me puedes analizar como viene mi litros de agua, ¿va?",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6059,0.6059,0.1065,0.0502,0.1888,0.0486
+105,puedes decirme necesito un resumen de mi descanso de la semana para saber cómo voy,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.825,0.0744,0.825,0.0375,0.044,0.0191
+108,me ayudas con esto: que numeros tengo de agua ultimamente por favor,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4524,0.1088,0.2697,0.4524,0.0512,0.1179
+109,oye quiero cambiar el objetivo de litros de agua a 4,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.9444,0.0083,0.0074,0.0279,0.9444,0.0119
+116,"hola, actualizame el objetivo de horas de sueño a 9 gracias",guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.7218,0.0381,0.0342,0.1668,0.7218,0.0391
+117,hola que es la inteligencia artificial amigo,ninguna,test,que es la inteligencia artificial,ninguna,0.9439,0.0268,0.0067,0.0174,0.0053,0.9439
+128,"buenas hola, que tal tu dia oye",ninguna,test,"hola, que tal tu dia",ninguna,0.945,0.0132,0.0131,0.0156,0.013,0.945
+132,"hola, fijate si mi hidratación viene en picada cuando puedas",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8058,0.8058,0.0809,0.0422,0.0432,0.0279
+136,oye ves alguna anomalia en mi alimentación cuando puedas,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7538,0.7538,0.0714,0.0451,0.0512,0.0785
+139,"dime hazme un repaso de mis datos de comida, ¿va?",consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6418,0.0981,0.6418,0.1132,0.0568,0.0901
+140,che quiero ver como estuve de entrenamiento este mes por favor,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5265,0.0843,0.5265,0.0488,0.14,0.2004
+142,anota que mi nueva meta de comida es 4 para saber cómo voy,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4961,0.0674,0.0531,0.4961,0.3616,0.0217
+153,necesito saber que objetivo de horas de sueño tengo definido por favor,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5986,0.031,0.0455,0.5986,0.294,0.0308
+156,necesito saber hazme un repaso de mis datos de ejercicio por favor,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6858,0.0585,0.6858,0.0799,0.1,0.0759
+160,puedes decirme quiero ver como estuve de alimentación este mes y nada más,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.6125,0.094,0.6125,0.0647,0.1684,0.0603
+165,dime podrias decirme mis metas vigentes por favor,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7793,0.0621,0.0568,0.7793,0.029,0.0728
+175,"oye tengo dolor de estomago, que puedo tomar por favor",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.8553,0.0278,0.021,0.0521,0.0437,0.8553
+176,dime podrias decirme mis metas vigentes cuando puedas,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.8126,0.0578,0.0743,0.8126,0.0349,0.0204
+189,"quiero saber che, que tal viene mi entrenamiento en los ultimos 5 dias, ¿va?",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5847,0.2387,0.5847,0.0414,0.0792,0.0561
+192,"hola, actualizame el objetivo de ejercicio a 90, ¿va?",guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.8331,0.033,0.0217,0.0791,0.8331,0.0332
+196,oye me puedes analizar como viene mi agua para saber cómo voy,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6353,0.6353,0.1192,0.0538,0.1013,0.0903
+197,che a partir de ahora mi meta de comidas sera 5 y nada más,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9609,0.007,0.0066,0.0195,0.9609,0.006
+216,che hazme un analisis de la evolucion de mi alimentación y nada más,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4772,0.4772,0.2056,0.0933,0.0784,0.1454
+223,mira cual es la capital de Francia,ninguna,test,cual es la capital de Francia,ninguna,0.7065,0.0553,0.0194,0.2107,0.0081,0.7065
+226,puedes decirme que objetivo de hidratación tengo definido por favor,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6604,0.0422,0.0458,0.6604,0.1864,0.0652
+227,dime me gustaria fijar 9 de descanso como meta gracias,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3666,0.0791,0.1492,0.3018,0.3666,0.1034
+229,oye podrias mostrarme cuanto descanso registre ayer y nada más,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9479,0.0092,0.9479,0.0189,0.0036,0.0204
+231,buenas dime un dato curioso pues,ninguna,test,dime un dato curioso,ninguna,0.945,0.019,0.0171,0.0111,0.0078,0.945
+234,necesito saber necesito un resumen de mi entrenamiento de la semana por favor,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7947,0.0766,0.7947,0.0369,0.0357,0.0562
+243,me ayudas con esto: consulta que meta tengo para sueño y nada más,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8096,0.0732,0.0279,0.8096,0.0668,0.0225
+248,"me ayudas con esto: recordarme cual es el objetivo que tengo de actividad física, ¿va?",consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.955,0.0173,0.0086,0.955,0.0097,0.0095
+252,"hola, podrias decirme mis metas vigentes cuando puedas",consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7531,0.0505,0.1008,0.7531,0.0552,0.0404
+257,che ves alguna anomalia en mi alimentación cuando puedas,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7697,0.7697,0.0736,0.0469,0.0494,0.0604
+258,"oye podrias mostrarme cuanto descanso registre ayer, ¿va?",consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9467,0.0086,0.9467,0.0185,0.0035,0.0227
+265,me ayudas con esto: registra 8 como objetivo de horas de sueño,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.5357,0.0403,0.2725,0.1353,0.5357,0.0162
+273,"me ayudas con esto: que objetivo de comida tengo definido, ¿va?",consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.621,0.0467,0.0365,0.621,0.2681,0.0277
+284,puedes decirme me gustaria fijar 4 de agua como meta por favor,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.5949,0.0557,0.1131,0.1649,0.5949,0.0714
+289,"perdona hola, que tal tu dia gracias",ninguna,test,"hola, que tal tu dia",ninguna,0.912,0.0204,0.0229,0.0265,0.0182,0.912
+291,"hola, anota que mi nueva meta de descanso es 9 gracias",guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4342,0.0592,0.0525,0.4342,0.28,0.1741
+292,detectame patrones raros en mi agua y nada más,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.9183,0.9183,0.0208,0.0156,0.0297,0.0156
+293,che cuales son los objetivos que tengo cargados para saber cómo voy,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9756,0.0071,0.0035,0.9756,0.0042,0.0097
+300,"me ayudas con esto: me gustaria fijar 3 de comida como meta, ¿va?",guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.4163,0.1225,0.2153,0.2072,0.4163,0.0388
+301,oye anota que mi nueva meta de litros de agua es 3.5 cuando puedas,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.6698,0.0289,0.0306,0.2445,0.6698,0.0262
+310,perdona cual es la capital de Francia gracias,ninguna,test,cual es la capital de Francia,ninguna,0.8156,0.032,0.017,0.1289,0.0066,0.8156
+315,"hola, fijate si mi comidas viene en picada cuando puedas",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8079,0.8079,0.0592,0.0291,0.0781,0.0256
+317,me ayudas con esto: cuales son los objetivos que tengo cargados para saber cómo voy,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9679,0.0132,0.0062,0.9679,0.0067,0.006
+318,"hola, quiero saber si tengo una tendencia fea en sueño",analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8839,0.8839,0.008,0.0342,0.03,0.0439
+319,che hazme un analisis de la evolucion de mi ejercicio y nada más,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4627,0.4627,0.1784,0.0613,0.1721,0.1254
+324,che anota que mi nueva meta de hidratación es 2 para saber cómo voy,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.5591,0.0852,0.0845,0.5591,0.2299,0.0413
+327,me ayudas con esto: quiero cambiar el objetivo de comidas a 5,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8982,0.0241,0.0181,0.0475,0.8982,0.0121
+340,me ayudas con esto: podrias decirme mis metas vigentes por favor,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6436,0.1031,0.1184,0.6436,0.0656,0.0693
+347,quiero saber necesito un resumen de mi alimentación de la semana por favor,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7629,0.0753,0.7629,0.0335,0.0712,0.0571
+352,"disculpa me siento triste, que hago eh",ninguna,test,"me siento triste, que hago",ninguna,0.984,0.0048,0.0047,0.0038,0.0026,0.984
+353,quiero saber quiero cambiar el objetivo de sueño a 9 cuando puedas,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8968,0.0237,0.0172,0.0541,0.8968,0.0082
+354,me ayudas con esto: quiero cambiar el objetivo de sueño a 7.5 cuando puedas,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8197,0.046,0.035,0.0854,0.8197,0.0138
+361,"oye cuales son los objetivos que tengo cargados, ¿va?",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9675,0.0046,0.0019,0.9675,0.0035,0.0225
+365,dime detectame patrones raros en mi actividad física por favor,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.903,0.903,0.0274,0.0286,0.0204,0.0206
+369,me puedes analizar como viene mi sueño cuando puedas,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6741,0.6741,0.1216,0.0464,0.094,0.0639
+383,puedes decirme recordarme cual es el objetivo que tengo de agua para saber cómo voy,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9621,0.0108,0.0071,0.9621,0.0128,0.0071
+384,oye que valor debo alcanzar en horas de sueño segun mis metas y nada más,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9478,0.0092,0.0123,0.9478,0.0196,0.0111
+388,mira cual es la capital de Francia gracias,ninguna,test,cual es la capital de Francia,ninguna,0.7466,0.0456,0.0204,0.179,0.0084,0.7466
+391,puedes decirme ves alguna anomalia en mi ejercicio y nada más,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.742,0.742,0.0674,0.0364,0.1157,0.0385
+392,puedes decirme me gustaria fijar 6 de sueño como meta,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.6084,0.0492,0.131,0.1661,0.6084,0.0453
+397,cuéntame quiero ver como estuve de horas de sueño este mes cuando puedas,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5475,0.0743,0.5475,0.0553,0.2864,0.0366
+405,necesito saber anota que mi nueva meta de ejercicio es 20 y nada más,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.5521,0.0579,0.0696,0.2887,0.5521,0.0317
+406,fijate si mi descanso viene en picada cuando puedas,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8457,0.8457,0.0581,0.0349,0.0407,0.0206
+409,perdona dime un dato curioso amigo,ninguna,test,dime un dato curioso,ninguna,0.9565,0.0151,0.0134,0.0086,0.0063,0.9565
+410,que objetivo de alimentación tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.756,0.0242,0.0271,0.756,0.1572,0.0355
+412,"cuales son los objetivos que tengo cargados, ¿va?",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.983,0.0034,0.0014,0.983,0.0023,0.01
+414,"buenas me siento triste, que hago pues",ninguna,test,"me siento triste, que hago",ninguna,0.9843,0.0047,0.0045,0.004,0.0025,0.9843
+416,puedes decirme que numeros tengo de comida ultimamente para saber cómo voy,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4548,0.0955,0.3692,0.4548,0.0423,0.0382
+417,che necesito un resumen de mi agua de la semana gracias,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7931,0.042,0.7931,0.0202,0.0437,0.101
+424,puedes decirme hazme un analisis de la evolucion de mi entrenamiento por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.474,0.474,0.2227,0.0871,0.0874,0.1288
+426,puedes decirme hazme un repaso de mis datos de horas de sueño por favor,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6394,0.0759,0.6394,0.1015,0.0997,0.0835
+430,me ayudas con esto: actualizame el objetivo de agua a 3.5 cuando puedas,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.7461,0.0543,0.034,0.154,0.7461,0.0116
+431,me ayudas con esto: recordarme cual es el objetivo que tengo de descanso gracias,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9518,0.0125,0.0076,0.9518,0.0095,0.0186
+436,me ayudas con esto: hazme un analisis de la evolucion de mi horas de sueño,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5096,0.5096,0.1976,0.0656,0.174,0.0532
+440,me ayudas con esto: que objetivo de comida tengo definido cuando puedas,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6112,0.0471,0.0448,0.6112,0.2752,0.0216
+444,quiero saber fijate si mi agua viene en picada por favor,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7975,0.7975,0.0364,0.0248,0.1086,0.0327
+458,oye podrias decirme mis metas vigentes,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7621,0.0294,0.0538,0.7621,0.0338,0.121
+460,"hola, anota que mi nueva meta de sueño es 7.5 gracias",guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.4152,0.0495,0.0391,0.3113,0.4152,0.1849
+463,necesito saber anota que mi nueva meta de litros de agua es 4 cuando puedas,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.5136,0.0391,0.0652,0.3735,0.5136,0.0087
+464,cuéntame necesito un resumen de mi sueño de la semana por favor,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7845,0.0645,0.7845,0.0297,0.0471,0.0743
+465,necesito saber fijate si mi alimentación viene en picada para saber cómo voy,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.763,0.763,0.1248,0.0573,0.0423,0.0126
+471,"hola, hazme un analisis de la evolucion de mi ejercicio para saber cómo voy",analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4872,0.4872,0.2119,0.0719,0.1729,0.0561
+479,cuéntame que valor debo alcanzar en descanso segun mis metas gracias,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9638,0.008,0.01,0.9638,0.006,0.0122
+492,"hola hola, que tal tu dia",ninguna,test,"hola, que tal tu dia",ninguna,0.8429,0.0395,0.0376,0.0453,0.0346,0.8429
+499,dime hazme un repaso de mis datos de entrenamiento cuando puedas,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6973,0.0826,0.6973,0.1325,0.0402,0.0474
+518,necesito un resumen de mi agua de la semana para saber cómo voy,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8555,0.0558,0.8555,0.0243,0.0433,0.0211
+523,me ayudas con esto: podrias decirme mis metas vigentes y nada más,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6814,0.1018,0.1231,0.6814,0.0645,0.0292
+524,che que objetivo de entrenamiento tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6928,0.0345,0.0374,0.6928,0.1732,0.062
+525,que objetivo de sueño tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.656,0.0099,0.0091,0.656,0.2924,0.0325
+528,che anota que mi nueva meta de entrenamiento es 30,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.449,0.0596,0.0713,0.449,0.2827,0.1374
+531,quiero saber anota que mi nueva meta de sueño es 7.5,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.7163,0.029,0.0172,0.2114,0.7163,0.0261
+532,me ayudas con esto: detectame patrones raros en mi entrenamiento,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8872,0.8872,0.0429,0.0253,0.0286,0.016
+536,quiero saber hazme un repaso de mis datos de actividad física por favor,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.5794,0.0956,0.5794,0.1404,0.1161,0.0685
+539,mira dime un dato curioso amigo,ninguna,test,dime un dato curioso,ninguna,0.9472,0.0191,0.0158,0.0103,0.0076,0.9472
+542,che quiero saber si tengo una tendencia fea en ejercicio y nada más,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8492,0.8492,0.0139,0.0428,0.0524,0.0417
+546,"tengo dolor de estomago, que puedo tomar pues",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.8645,0.0237,0.0194,0.0523,0.0401,0.8645
+554,me ayudas con esto: necesito un resumen de mi hidratación de la semana,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.83,0.0729,0.83,0.0309,0.0349,0.0312
+559,cuéntame actualizame el objetivo de sueño a 9 cuando puedas,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.6869,0.0523,0.0371,0.2067,0.6869,0.0171
+570,cuéntame podrias mostrarme cuanto agua registre ayer,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9671,0.0051,0.9671,0.0122,0.0029,0.0127
+571,"hola, necesito un resumen de mi comidas de la semana, ¿va?",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7662,0.0692,0.7662,0.0276,0.0759,0.0611
+576,oye me cuentas algo interesante gracias,ninguna,test,me cuentas algo interesante,ninguna,0.8876,0.0394,0.0233,0.0298,0.0199,0.8876
+577,me ayudas con esto: quiero saber si tengo una tendencia fea en comida por favor,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8697,0.8697,0.0161,0.0447,0.0363,0.0332
+585,me ayudas con esto: hazme un repaso de mis datos de hidratación,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7274,0.0771,0.7274,0.1029,0.0417,0.0509
+587,cuéntame quiero cambiar el objetivo de descanso a 7 gracias,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7629,0.0367,0.0337,0.1224,0.7629,0.0443
+604,"hola buenas noches, hasta manana oye",ninguna,test,"buenas noches, hasta manana",ninguna,0.9734,0.0067,0.0108,0.0035,0.0055,0.9734
+605,que valor debo alcanzar en litros de agua segun mis metas y nada más,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9627,0.0068,0.0082,0.9627,0.0183,0.0039
+614,che cual es la capital de Francia pues,ninguna,test,cual es la capital de Francia,ninguna,0.6873,0.0488,0.0194,0.2374,0.0072,0.6873
+623,"cuéntame necesito un resumen de mi actividad física de la semana, ¿va?",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7539,0.0994,0.7539,0.0553,0.0523,0.0391
+625,"cuéntame che, que tal viene mi comidas en los ultimos 3 dias cuando puedas",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6374,0.2045,0.6374,0.0365,0.0685,0.0531
+630,cuéntame podrias decirme mis metas vigentes para saber cómo voy,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7638,0.0632,0.1118,0.7638,0.045,0.0162
+633,quiero saber quiero cambiar el objetivo de entrenamiento a 90 gracias,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8141,0.0371,0.0327,0.0792,0.8141,0.0369
+637,"hola, recordarme cual es el objetivo que tengo de comida para saber cómo voy",consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9641,0.0101,0.0064,0.9641,0.0088,0.0106
+641,buenas cual es la capital de Francia,ninguna,test,cual es la capital de Francia,ninguna,0.7811,0.0408,0.0164,0.1549,0.0068,0.7811
+646,quiero saber recordarme cual es el objetivo que tengo de descanso por favor,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9495,0.0104,0.0053,0.9495,0.0148,0.02
+654,"hola, a partir de ahora mi meta de litros de agua sera 2.5 y nada más",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.965,0.0066,0.0061,0.0186,0.965,0.0037
+656,disculpa me cuentas algo interesante por favor,ninguna,test,me cuentas algo interesante,ninguna,0.9209,0.0304,0.0162,0.0195,0.0129,0.9209
+684,me ayudas con esto: actualizame el objetivo de litros de agua a 4,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.8085,0.0368,0.0246,0.122,0.8085,0.0081
+685,puedes decirme recordarme cual es el objetivo que tengo de actividad física gracias,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9497,0.0123,0.0092,0.9497,0.0099,0.0188
+689,cual es la capital de Francia oye,ninguna,test,cual es la capital de Francia,ninguna,0.5147,0.0551,0.0182,0.4056,0.0063,0.5147
+699,quiero saber anota que mi nueva meta de entrenamiento es 30,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.5038,0.0561,0.0574,0.3383,0.5038,0.0443
+700,quiero saber si tengo una tendencia fea en actividad física para saber cómo voy,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8692,0.8692,0.0201,0.0682,0.0278,0.0147
+707,che recordarme cual es el objetivo que tengo de comida gracias,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9458,0.0062,0.0037,0.9458,0.0067,0.0375
+717,"hola, quiero saber si tengo una tendencia fea en ejercicio, ¿va?",analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8447,0.8447,0.0142,0.0469,0.0488,0.0455
+719,puedes decirme podrias decirme mis metas vigentes y nada más,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6772,0.0791,0.1228,0.6772,0.0683,0.0526
+722,puedes decirme anota que mi nueva meta de descanso es 8,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4826,0.0614,0.056,0.4826,0.3395,0.0605
+727,cuéntame quiero saber si tengo una tendencia fea en alimentación por favor,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8344,0.8344,0.0176,0.0638,0.0278,0.0564
+743,dime que valor debo alcanzar en actividad física segun mis metas,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9697,0.0109,0.0081,0.9697,0.0048,0.0065
+744,"hola, registra 4 como objetivo de comidas",guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.7176,0.0144,0.1562,0.0813,0.7176,0.0304
+745,"oye fijate si mi litros de agua viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7576,0.7576,0.0493,0.0288,0.134,0.0304
+748,buenas que es la inteligencia artificial oye,ninguna,test,que es la inteligencia artificial,ninguna,0.9476,0.0255,0.0064,0.0149,0.0056,0.9476
+754,"dime que numeros tengo de ejercicio ultimamente, ¿va?",consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.5233,0.0834,0.2537,0.5233,0.0579,0.0817
+759,"me ayudas con esto: podrias mostrarme cuanto horas de sueño registre ayer, ¿va?",consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9447,0.0148,0.9447,0.0236,0.0105,0.0065
+760,necesito saber quiero ver como estuve de ejercicio este mes y nada más,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5382,0.0648,0.5382,0.0394,0.3239,0.0337
+762,perdona como me puedo relajar del estres eh,ninguna,test,como me puedo relajar del estres,ninguna,0.9313,0.0151,0.0349,0.0078,0.011,0.9313
+763,che fijate si mi alimentación viene en picada gracias,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8012,0.8012,0.0535,0.0316,0.0323,0.0814
+765,"disculpa buenas noches, hasta manana",ninguna,test,"buenas noches, hasta manana",ninguna,0.9708,0.0078,0.0117,0.0043,0.0054,0.9708
+769,dime hazme un repaso de mis datos de ejercicio gracias,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6121,0.0715,0.6121,0.0873,0.0978,0.1313
+774,"hola, podrias decirme mis metas vigentes, ¿va?",consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.775,0.0469,0.0787,0.775,0.0466,0.0529
+783,necesito saber que numeros tengo de comidas ultimamente,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.48,0.0569,0.3572,0.48,0.0423,0.0635
+785,che que objetivo de comida tengo definido cuando puedas,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6283,0.0259,0.0296,0.6283,0.2712,0.045
+800,quiero saber que objetivo de horas de sueño tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,guardar_meta,0.5438,0.0195,0.0184,0.4019,0.5438,0.0165
+803,cuéntame recordarme cual es el objetivo que tengo de actividad física para saber cómo voy,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9658,0.0125,0.0083,0.9658,0.0075,0.0059
+807,"dime necesito un resumen de mi comidas de la semana, ¿va?",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7715,0.087,0.7715,0.0326,0.0639,0.0449
+814,"disculpa tengo dolor de estomago, que puedo tomar amigo",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.9482,0.0098,0.0083,0.0179,0.0157,0.9482
+827,quiero saber me puedes analizar como viene mi ejercicio gracias,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5332,0.5332,0.1051,0.0366,0.2432,0.082
+828,oye me cuentas algo interesante amigo,ninguna,test,me cuentas algo interesante,ninguna,0.9478,0.0192,0.0104,0.0131,0.0095,0.9478
+834,hola que es la inteligencia artificial,ninguna,test,que es la inteligencia artificial,ninguna,0.8515,0.0757,0.0156,0.0453,0.0119,0.8515
+837,me ayudas con esto: fijate si mi hidratación viene en picada y nada más,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8147,0.8147,0.0822,0.0453,0.0401,0.0177
+839,me ayudas con esto: que objetivo de agua tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5801,0.0326,0.023,0.5801,0.3324,0.0319
+842,me ayudas con esto: a partir de ahora mi meta de actividad física sera 75 gracias,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.8381,0.0361,0.0319,0.0785,0.8381,0.0154
+843,oye cuales son los objetivos que tengo cargados cuando puedas,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9688,0.0056,0.0029,0.9688,0.0043,0.0184
+856,puedes decirme me gustaria fijar 1.5 de litros de agua como meta cuando puedas,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.7037,0.0396,0.113,0.1311,0.7037,0.0126
+861,necesito saber hazme un analisis de la evolucion de mi comidas y nada más,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4484,0.4484,0.2806,0.0833,0.144,0.0437
+862,me ayudas con esto: hazme un analisis de la evolucion de mi alimentación gracias,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.474,0.474,0.2293,0.0917,0.0894,0.1156
+867,fijate si mi comida viene en picada para saber cómo voy,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8592,0.8592,0.0579,0.029,0.0413,0.0126
+874,hola me cuentas algo interesante pues,ninguna,test,me cuentas algo interesante,ninguna,0.9366,0.0234,0.0125,0.0163,0.0111,0.9366
+883,oye recordarme cual es el objetivo que tengo de comida,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9617,0.0038,0.0021,0.9617,0.0044,0.0279
+891,"che ves alguna anomalia en mi comida, ¿va?",analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.8095,0.8095,0.0375,0.0243,0.0537,0.075
+893,"che consulta que meta tengo para agua, ¿va?",consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8466,0.0354,0.0129,0.8466,0.0508,0.0544
+900,me ayudas con esto: cuales son los objetivos que tengo cargados cuando puedas,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9653,0.0121,0.0059,0.9653,0.0073,0.0093
+903,dime cuales son los objetivos que tengo cargados cuando puedas,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9789,0.0068,0.0025,0.9789,0.0033,0.0084
+906,oye actualizame el objetivo de descanso a 9 gracias,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.5935,0.0477,0.0342,0.2241,0.5935,0.1005
+909,puedes decirme que objetivo de horas de sueño tengo definido gracias,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5233,0.0296,0.0391,0.5233,0.3647,0.0433
+911,"puedes decirme che, que tal viene mi agua en los ultimos 14 dias y nada más",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6556,0.1868,0.6556,0.0341,0.0635,0.0601
+912,puedes decirme quiero cambiar el objetivo de comida a 3 para saber cómo voy,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8066,0.0446,0.0423,0.0955,0.8066,0.011
+914,"hola, me puedes analizar como viene mi litros de agua, ¿va?",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5631,0.5631,0.1145,0.0541,0.1987,0.0696
+919,disculpa cual es la capital de Francia pues,ninguna,test,cual es la capital de Francia,ninguna,0.896,0.0203,0.0099,0.0696,0.0042,0.896
+921,"hola, quiero saber si tengo una tendencia fea en entrenamiento cuando puedas",analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.833,0.833,0.0253,0.0694,0.0368,0.0355
+943,puedes decirme recordarme cual es el objetivo que tengo de sueño y nada más,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.962,0.01,0.0058,0.962,0.0104,0.0118
+956,che quiero ver como estuve de comida este mes y nada más,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5383,0.0836,0.5383,0.0431,0.2219,0.113
+964,puedes decirme consulta que meta tengo para hidratación gracias,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8022,0.0511,0.0405,0.8022,0.0514,0.0547
+968,"che hola, que tal tu dia oye",ninguna,test,"hola, que tal tu dia",ninguna,0.8694,0.0307,0.0311,0.0391,0.0296,0.8694
+988,me ayudas con esto: detectame patrones raros en mi agua gracias,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8712,0.8712,0.0361,0.0259,0.0429,0.024
+989,"mira buenas noches, hasta manana oye",ninguna,test,"buenas noches, hasta manana",ninguna,0.98,0.0052,0.0079,0.0028,0.0041,0.98
+991,che cuales son los objetivos que tengo cargados y nada más,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9724,0.0054,0.0023,0.9724,0.0034,0.0165
+1002,necesito saber fijate si mi comida viene en picada para saber cómo voy,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7783,0.7783,0.1104,0.0453,0.0549,0.0111
+1004,"che me siento triste, que hago eh",ninguna,test,"me siento triste, que hago",ninguna,0.9683,0.0097,0.0093,0.008,0.0047,0.9683
+1014,quiero saber ves alguna anomalia en mi ejercicio por favor,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.6865,0.6865,0.0414,0.025,0.1872,0.0599
+1027,che necesito un resumen de mi comidas de la semana gracias,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7901,0.0454,0.7901,0.0193,0.0554,0.0897
+1031,"hola, a partir de ahora mi meta de descanso sera 7 y nada más",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9041,0.017,0.0161,0.0506,0.9041,0.0123
+1032,dime hazme un analisis de la evolucion de mi hidratación,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5686,0.5686,0.1848,0.0788,0.0594,0.1084
+1038,"hola, ves alguna anomalia en mi actividad física, ¿va?",analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.812,0.812,0.0478,0.0463,0.0492,0.0447
+1039,"hola buenas noches, hasta manana",ninguna,test,"buenas noches, hasta manana",ninguna,0.9534,0.0121,0.0196,0.0062,0.0087,0.9534
+1052,puedes decirme quiero ver como estuve de comida este mes,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5618,0.0731,0.5618,0.0387,0.2511,0.0753
+1056,"me ayudas con esto: cuales son los objetivos que tengo cargados, ¿va?",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9678,0.0105,0.0044,0.9678,0.0064,0.0109
+1059,che que numeros tengo de hidratación ultimamente y nada más,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4834,0.0748,0.3004,0.4834,0.0227,0.1187
+1060,che que numeros tengo de alimentación ultimamente,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4412,0.054,0.2687,0.4412,0.0192,0.2169
+1075,"che che, que tal viene mi hidratación en los ultimos 7 dias para saber cómo voy",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6626,0.2129,0.6626,0.0406,0.0347,0.0492
+1077,me ayudas con esto: recordarme cual es el objetivo que tengo de entrenamiento cuando puedas,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.944,0.0186,0.0138,0.944,0.0119,0.0116
+1082,"podrias decirme mis metas vigentes, ¿va?",consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.8248,0.0384,0.0662,0.8248,0.0361,0.0345
+1085,hazme un repaso de mis datos de alimentación por favor,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6381,0.0616,0.6381,0.1001,0.0358,0.1645
+1086,quiero cambiar el objetivo de actividad física a 75 y nada más,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7464,0.0528,0.0395,0.1383,0.7464,0.023
+1089,perdona como me puedo relajar del estres pues,ninguna,test,como me puedo relajar del estres,ninguna,0.9312,0.0151,0.0345,0.0083,0.0109,0.9312
+1090,che fijate si mi ejercicio viene en picada para saber cómo voy,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8046,0.8046,0.0667,0.0312,0.0776,0.0199
+1093,cuéntame necesito un resumen de mi hidratación de la semana,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8271,0.0606,0.8271,0.0324,0.032,0.0478
+1095,cuéntame que objetivo de entrenamiento tengo definido gracias,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.7029,0.0291,0.0384,0.7029,0.1612,0.0684
+1102,mira como me puedo relajar del estres amigo,ninguna,test,como me puedo relajar del estres,ninguna,0.935,0.015,0.0315,0.0077,0.0108,0.935
+1118,"dime a partir de ahora mi meta de horas de sueño sera 7.5, ¿va?",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9232,0.0167,0.0122,0.0404,0.9232,0.0075
+1121,fijate si mi alimentación viene en picada gracias,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8318,0.8318,0.0497,0.0289,0.0295,0.0601
+1123,dime podrias decirme mis metas vigentes para saber cómo voy,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7889,0.0761,0.0872,0.7889,0.0343,0.0134
+1133,dime quiero saber si tengo una tendencia fea en entrenamiento gracias,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8532,0.8532,0.0164,0.0599,0.022,0.0486
+1138,oye podrias decirme mis metas vigentes gracias,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6869,0.0317,0.0599,0.6869,0.0375,0.184
+1145,dime quiero cambiar el objetivo de hidratación a 2 y nada más,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.6718,0.0748,0.0458,0.1735,0.6718,0.0341
+1146,como me puedo relajar del estres oye,ninguna,test,como me puedo relajar del estres,ninguna,0.7685,0.0443,0.1324,0.0212,0.0335,0.7685
+1147,"me ayudas con esto: hazme un analisis de la evolucion de mi ejercicio, ¿va?",analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.524,0.524,0.1857,0.0769,0.1498,0.0636
+1149,"hola, me puedes analizar como viene mi comidas por favor",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.565,0.565,0.1012,0.0379,0.1095,0.1865
+1151,puedes decirme me gustaria fijar 9 de horas de sueño como meta por favor,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.5416,0.0657,0.1609,0.176,0.5416,0.0559
+1160,che que objetivo de alimentación tengo definido por favor,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6484,0.0287,0.0297,0.6484,0.1572,0.136
+1161,puedes decirme detectame patrones raros en mi actividad física cuando puedas,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8296,0.8296,0.0667,0.0438,0.0478,0.0121
+1163,disculpa que es la inteligencia artificial amigo,ninguna,test,que es la inteligencia artificial,ninguna,0.9658,0.0157,0.0047,0.0101,0.0037,0.9658
+1174,oye que objetivo de horas de sueño tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5472,0.026,0.0269,0.5472,0.3509,0.049
+1180,oye me gustaria fijar 7 de descanso como meta cuando puedas,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3996,0.0672,0.185,0.2451,0.3996,0.1031
+1185,me ayudas con esto: consulta que meta tengo para comida,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8171,0.0609,0.026,0.8171,0.0654,0.0306
+1188,dime anota que mi nueva meta de agua es 4 gracias,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4686,0.0539,0.0258,0.4686,0.3542,0.0975
+1194,quiero saber que objetivo de descanso tengo definido cuando puedas,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5817,0.0282,0.0287,0.5817,0.3462,0.0152
+1195,quiero saber recordarme cual es el objetivo que tengo de actividad física,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9666,0.0086,0.0046,0.9666,0.0114,0.0088
+1197,che actualizame el objetivo de alimentación a 3 gracias,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.533,0.0561,0.0506,0.2626,0.533,0.0978
+1201,hola como me puedo relajar del estres gracias,ninguna,test,como me puedo relajar del estres,ninguna,0.7882,0.0396,0.1228,0.0201,0.0293,0.7882
+1202,oye quiero cambiar el objetivo de litros de agua a 2 gracias,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.9098,0.012,0.0115,0.0415,0.9098,0.0252
+1210,me ayudas con esto: que numeros tengo de descanso ultimamente por favor,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4546,0.1109,0.2929,0.4546,0.036,0.1055
+1232,"puedes decirme necesito un resumen de mi litros de agua de la semana, ¿va?",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7383,0.0777,0.7383,0.0373,0.1181,0.0285
+1241,quiero saber hazme un repaso de mis datos de comida para saber cómo voy,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6564,0.081,0.6564,0.0968,0.138,0.0277
+1243,"hola, consulta que meta tengo para ejercicio por favor",consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.6886,0.0547,0.0248,0.6886,0.1145,0.1174
+1276,cuéntame me puedes analizar como viene mi horas de sueño,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5943,0.5943,0.1437,0.0498,0.1501,0.062
+1277,"hola, quiero saber si tengo una tendencia fea en agua por favor",analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8428,0.8428,0.0105,0.0411,0.0353,0.0702
+1281,cuéntame consulta que meta tengo para comida por favor,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8207,0.0462,0.021,0.8207,0.0506,0.0616
+1293,me ayudas con esto: necesito un resumen de mi descanso de la semana,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8121,0.0794,0.8121,0.0313,0.0424,0.0347
+1294,puedes decirme que numeros tengo de sueño ultimamente cuando puedas,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4729,0.0806,0.3376,0.4729,0.054,0.055
+1302,necesito saber hazme un analisis de la evolucion de mi comida y nada más,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4689,0.4689,0.2901,0.0878,0.1065,0.0466
+1323,necesito saber cuales son los objetivos que tengo cargados por favor,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.972,0.0062,0.0038,0.972,0.0038,0.0142
+1325,puedes decirme hazme un repaso de mis datos de alimentación para saber cómo voy,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7295,0.0752,0.7295,0.1212,0.0454,0.0286
+1327,puedes decirme hazme un analisis de la evolucion de mi sueño gracias,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4464,0.4464,0.199,0.0807,0.134,0.1399
+1329,disculpa me cuentas algo interesante eh,ninguna,test,me cuentas algo interesante,ninguna,0.9569,0.0157,0.0092,0.0105,0.0077,0.9569
+1330,necesito saber que objetivo de horas de sueño tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6106,0.0241,0.0404,0.6106,0.3051,0.0199
+1339,"cuéntame che, que tal viene mi actividad física en los ultimos 7 dias",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5704,0.2623,0.5704,0.0496,0.0463,0.0714
+1355,"che necesito un resumen de mi hidratación de la semana, ¿va?",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7985,0.069,0.7985,0.0344,0.0376,0.0604
+1359,hola me cuentas algo interesante,ninguna,test,me cuentas algo interesante,ninguna,0.8781,0.047,0.0236,0.0304,0.0209,0.8781
+1364,cuéntame registra 7 como objetivo de descanso y nada más,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.3641,0.0482,0.3136,0.2445,0.3641,0.0296
+1367,"disculpa hola, que tal tu dia eh",ninguna,test,"hola, que tal tu dia",ninguna,0.9551,0.0112,0.0112,0.0126,0.01,0.9551
+1368,"me ayudas con esto: che, que tal viene mi comida en los ultimos 7 dias",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5882,0.265,0.5882,0.0317,0.0531,0.0619
+1373,che consulta que meta tengo para actividad física por favor,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8189,0.053,0.0232,0.8189,0.0408,0.0641
+1376,che como me puedo relajar del estres,ninguna,test,como me puedo relajar del estres,ninguna,0.6783,0.0601,0.1907,0.0297,0.0411,0.6783
+1377,"hola, registra 7 como objetivo de sueño por favor",guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.5242,0.034,0.2324,0.1396,0.5242,0.0698
+1382,perdona dime un dato curioso oye,ninguna,test,dime un dato curioso,ninguna,0.9356,0.0222,0.0204,0.0123,0.0095,0.9356
+1386,"hola, che, que tal viene mi horas de sueño en los ultimos 3 dias, ¿va?",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6174,0.1823,0.6174,0.0305,0.1061,0.0637
+1389,necesito saber anota que mi nueva meta de comida es 5 para saber cómo voy,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4849,0.073,0.1077,0.4849,0.3172,0.0172
+1390,como me puedo relajar del estres eh,ninguna,test,como me puedo relajar del estres,ninguna,0.8082,0.0381,0.1092,0.018,0.0265,0.8082
+1397,puedes decirme quiero ver como estuve de horas de sueño este mes cuando puedas,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.536,0.0766,0.536,0.0524,0.3026,0.0324
+1399,perdona dime un dato curioso eh,ninguna,test,dime un dato curioso,ninguna,0.9457,0.0189,0.0174,0.0103,0.0077,0.9457
+1402,oye anota que mi nueva meta de entrenamiento es 20 por favor,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.3652,0.065,0.0547,0.3652,0.273,0.2422
+1404,necesito saber ves alguna anomalia en mi litros de agua gracias,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.6615,0.6615,0.0904,0.0529,0.1649,0.0304
+1409,oye ves alguna anomalia en mi horas de sueño y nada más,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7472,0.7472,0.0563,0.0336,0.1069,0.0559
+1410,"puedes decirme quiero cambiar el objetivo de actividad física a 90, ¿va?",guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7452,0.0578,0.0482,0.1234,0.7452,0.0254
+1412,"hola me siento triste, que hago",ninguna,test,"me siento triste, que hago",ninguna,0.966,0.0105,0.0098,0.0085,0.0052,0.966
+1416,dime actualizame el objetivo de descanso a 9 gracias,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.5288,0.0737,0.0366,0.3093,0.5288,0.0517
+1418,cuéntame que numeros tengo de entrenamiento ultimamente gracias,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.472,0.0642,0.2999,0.472,0.0242,0.1397
+1432,dime que numeros tengo de sueño ultimamente por favor,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.5135,0.0893,0.2128,0.5135,0.0277,0.1567
+1433,mira que es la inteligencia artificial eh,ninguna,test,que es la inteligencia artificial,ninguna,0.9431,0.0293,0.0065,0.0155,0.0055,0.9431
+1436,perdona me cuentas algo interesante,ninguna,test,me cuentas algo interesante,ninguna,0.9236,0.0281,0.0161,0.0192,0.013,0.9236
+1440,podrias mostrarme cuanto hidratación registre ayer para saber cómo voy,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9673,0.0085,0.9673,0.0168,0.0025,0.0049
+1441,che hazme un analisis de la evolucion de mi hidratación para saber cómo voy,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4894,0.4894,0.2667,0.0973,0.0804,0.0662
+1454,che registra 4 como objetivo de comida cuando puedas,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.476,0.0348,0.296,0.1615,0.476,0.0316
+1465,cuéntame quiero ver como estuve de hidratación este mes cuando puedas,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.6472,0.0856,0.6472,0.0669,0.1511,0.0493
+1474,dime me puedes analizar como viene mi entrenamiento por favor,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6973,0.6973,0.1018,0.0521,0.0453,0.1036
+1484,quiero saber hazme un repaso de mis datos de comidas,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6247,0.0483,0.6247,0.068,0.2094,0.0496
+1487,"hola, cuales son los objetivos que tengo cargados para saber cómo voy",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.975,0.0076,0.0037,0.975,0.0046,0.0092
+1488,"buenas noches, hasta manana gracias",ninguna,test,"buenas noches, hasta manana",ninguna,0.9191,0.0194,0.0356,0.012,0.0139,0.9191
+1499,puedes decirme podrias decirme mis metas vigentes,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6836,0.0631,0.1091,0.6836,0.0638,0.0803
+1500,"oye quiero saber si tengo una tendencia fea en entrenamiento, ¿va?",analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8378,0.8378,0.0171,0.0547,0.0302,0.0602
+1502,"oye quiero cambiar el objetivo de comidas a 4, ¿va?",guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8904,0.0184,0.0143,0.0474,0.8904,0.0295
+1508,che dime un dato curioso pues,ninguna,test,dime un dato curioso,ninguna,0.8749,0.0459,0.0379,0.0265,0.0147,0.8749
+1513,che me cuentas algo interesante por favor,ninguna,test,me cuentas algo interesante,ninguna,0.8273,0.0693,0.0328,0.0446,0.0261,0.8273
+1518,necesito un resumen de mi comidas de la semana cuando puedas,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8444,0.0502,0.8444,0.0218,0.0554,0.0282
+1523,oye anota que mi nueva meta de horas de sueño es 8 por favor,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.4311,0.0541,0.0429,0.3007,0.4311,0.1712
+1525,necesito saber hazme un repaso de mis datos de descanso cuando puedas,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7652,0.0521,0.7652,0.1109,0.046,0.0258
+1529,necesito saber me puedes analizar como viene mi alimentación cuando puedas,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5701,0.5701,0.2309,0.0824,0.0753,0.0413
+1546,me ayudas con esto: que numeros tengo de ejercicio ultimamente cuando puedas,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4122,0.107,0.3438,0.4122,0.0883,0.0488
+1551,necesito saber podrias mostrarme cuanto descanso registre ayer para saber cómo voy,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9599,0.0101,0.9599,0.0218,0.004,0.0041
+1557,dime quiero cambiar el objetivo de ejercicio a 75 cuando puedas,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8916,0.0263,0.0182,0.0511,0.8916,0.0129
+1560,"hola, fijate si mi horas de sueño viene en picada cuando puedas",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7396,0.7396,0.0873,0.041,0.111,0.021
+1562,"oye che, que tal viene mi comida en los ultimos 5 dias, ¿va?",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5868,0.2025,0.5868,0.0281,0.0529,0.1297
+1576,me gustaria fijar 30 de entrenamiento como meta para saber cómo voy,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3083,0.1045,0.2699,0.2672,0.3083,0.05
+1577,"oye me gustaria fijar 75 de actividad física como meta, ¿va?",guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3333,0.1037,0.1855,0.2457,0.3333,0.1318
+1578,"oye che, que tal viene mi entrenamiento en los ultimos 3 dias por favor",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5229,0.2035,0.5229,0.0326,0.038,0.2031
+1580,cuéntame que valor debo alcanzar en descanso segun mis metas para saber cómo voy,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9643,0.0111,0.0137,0.9643,0.0068,0.0041
+1582,"che me puedes analizar como viene mi ejercicio, ¿va?",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5895,0.5895,0.1099,0.0462,0.1124,0.142
+1585,"oye que objetivo de actividad física tengo definido, ¿va?",consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6966,0.0327,0.0295,0.6966,0.1859,0.0553
+1593,me ayudas con esto: registra 2 como objetivo de agua gracias,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.52,0.0418,0.2404,0.1608,0.52,0.0371
+1595,"hola me siento triste, que hago por favor",ninguna,test,"me siento triste, que hago",ninguna,0.9608,0.0129,0.0109,0.0095,0.0059,0.9608
+1607,"che buenas noches, hasta manana",ninguna,test,"buenas noches, hasta manana",ninguna,0.9211,0.0204,0.0341,0.011,0.0134,0.9211
+1608,oye a partir de ahora mi meta de comida sera 4 y nada más,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9498,0.0087,0.0077,0.0241,0.9498,0.0097
+1614,perdona dime un dato curioso gracias,ninguna,test,dime un dato curioso,ninguna,0.9071,0.0306,0.0307,0.0187,0.0129,0.9071
+1624,dime recordarme cual es el objetivo que tengo de alimentación,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9781,0.005,0.0025,0.9781,0.0023,0.0122
+1625,cuéntame podrias decirme mis metas vigentes por favor,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.75,0.0517,0.0757,0.75,0.0395,0.0832
+1627,puedes decirme me puedes analizar como viene mi actividad física y nada más,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6472,0.6472,0.1479,0.0747,0.0849,0.0453
+1632,me ayudas con esto: me gustaria fijar 1.5 de hidratación como meta gracias,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3848,0.099,0.2157,0.2272,0.3848,0.0733
+1641,necesito saber hazme un analisis de la evolucion de mi hidratación para saber cómo voy,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4111,0.4111,0.3634,0.109,0.0829,0.0337
+1643,che me cuentas algo interesante pues,ninguna,test,me cuentas algo interesante,ninguna,0.9076,0.034,0.0184,0.025,0.0151,0.9076
+1649,"hola, podrias mostrarme cuanto descanso registre ayer",consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.956,0.007,0.956,0.0143,0.0029,0.0198
+1656,hola dime un dato curioso oye,ninguna,test,dime un dato curioso,ninguna,0.9003,0.0373,0.0295,0.0195,0.0135,0.9003
+1661,quiero saber que valor debo alcanzar en ejercicio segun mis metas gracias,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.936,0.0114,0.012,0.936,0.028,0.0126
+1662,me ayudas con esto: a partir de ahora mi meta de hidratación sera 4 y nada más,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.833,0.0382,0.0358,0.083,0.833,0.0099
+1672,necesito saber quiero ver como estuve de entrenamiento este mes por favor,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.6449,0.0812,0.6449,0.0568,0.1416,0.0755
+1673,che quiero ver como estuve de actividad física este mes,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5631,0.0865,0.5631,0.057,0.1874,0.106
+1677,quiero saber que objetivo de ejercicio tengo definido para saber cómo voy,consultar_metas_activas,test,que objetivo de {habito} tengo definido,guardar_meta,0.5849,0.027,0.0253,0.3523,0.5849,0.0106
+1686,buenas que es la inteligencia artificial eh,ninguna,test,que es la inteligencia artificial,ninguna,0.9553,0.0221,0.0056,0.0125,0.0046,0.9553
+1687,dime cuales son los objetivos que tengo cargados para saber cómo voy,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.981,0.0078,0.0028,0.981,0.0031,0.0054
+1689,quiero saber que numeros tengo de comida ultimamente,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4838,0.0801,0.2832,0.4838,0.0656,0.0873
+1693,perdona cual es la capital de Francia,ninguna,test,cual es la capital de Francia,ninguna,0.7944,0.0375,0.0165,0.1452,0.0064,0.7944
+1694,"che registra 7 como objetivo de descanso, ¿va?",guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.4063,0.0449,0.2905,0.2007,0.4063,0.0577
+1697,"mira tengo dolor de estomago, que puedo tomar oye",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.9124,0.016,0.0127,0.0306,0.0284,0.9124
+1699,che quiero cambiar el objetivo de ejercicio a 45 gracias,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.9181,0.0123,0.0108,0.025,0.9181,0.0338
+1706,oye recordarme cual es el objetivo que tengo de ejercicio y nada más,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9399,0.0087,0.005,0.9399,0.0162,0.0302
+1709,oye quiero saber si tengo una tendencia fea en hidratación gracias,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.7972,0.7972,0.0187,0.057,0.0308,0.0963
+1716,oye recordarme cual es el objetivo que tengo de hidratación para saber cómo voy,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9618,0.0104,0.0078,0.9618,0.0063,0.0137
+1735,hola cual es la capital de Francia pues,ninguna,test,cual es la capital de Francia,ninguna,0.7968,0.034,0.0137,0.1498,0.0057,0.7968
+1754,"dime quiero cambiar el objetivo de descanso a 7.5, ¿va?",guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.72,0.0642,0.0367,0.1426,0.72,0.0365
+1756,oye a partir de ahora mi meta de alimentación sera 5,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9201,0.0102,0.0117,0.0366,0.9201,0.0214
+1758,me cuentas algo interesante gracias,ninguna,test,me cuentas algo interesante,ninguna,0.8193,0.0641,0.0374,0.0496,0.0296,0.8193
+1759,che dime un dato curioso,ninguna,test,dime un dato curioso,ninguna,0.7396,0.1007,0.0795,0.052,0.0282,0.7396
+1768,"necesito saber fijate si mi descanso viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8267,0.8267,0.0747,0.0405,0.0414,0.0168
+1769,"hola, ves alguna anomalia en mi agua",analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.8336,0.8336,0.0254,0.0163,0.0539,0.0708
+1772,dime me puedes analizar como viene mi comida,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.7677,0.7677,0.0749,0.0323,0.0539,0.0711
+1779,perdona cual es la capital de Francia oye,ninguna,test,cual es la capital de Francia,ninguna,0.8702,0.0242,0.0111,0.0896,0.0048,0.8702
+1788,recomiendame una serie eh,ninguna,test,recomiendame una serie,ninguna,0.9095,0.0407,0.0232,0.014,0.0125,0.9095
+1791,"hola, detectame patrones raros en mi entrenamiento para saber cómo voy",analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8621,0.8621,0.0578,0.0331,0.0315,0.0154
+1793,"tengo dolor de estomago, que puedo tomar gracias",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.7986,0.0336,0.0298,0.0777,0.0603,0.7986
+1795,"hola, me gustaria fijar 20 de entrenamiento como meta y nada más",guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3747,0.09,0.1984,0.229,0.3747,0.1079
+1803,"quiero saber anota que mi nueva meta de agua es 4, ¿va?",guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.6941,0.0306,0.0163,0.2426,0.6941,0.0163
+1808,"hola, che, que tal viene mi comidas en los ultimos 5 dias y nada más",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6021,0.2161,0.6021,0.0296,0.0662,0.0859
+1812,"hola, a partir de ahora mi meta de sueño sera 6 y nada más",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9484,0.0095,0.0079,0.027,0.9484,0.0072
+1816,"necesito saber que valor debo alcanzar en hidratación segun mis metas, ¿va?",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9587,0.0107,0.0191,0.9587,0.0065,0.0051
+1822,dime que valor debo alcanzar en descanso segun mis metas por favor,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9648,0.0102,0.0079,0.9648,0.005,0.0121
+1826,"hola, quiero ver como estuve de agua este mes cuando puedas",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5114,0.0716,0.5114,0.0442,0.3006,0.0723
+1828,"necesito saber detectame patrones raros en mi horas de sueño, ¿va?",analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.7982,0.7982,0.0787,0.0439,0.0678,0.0114
+1837,dime fijate si mi hidratación viene en picada para saber cómo voy,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8586,0.8586,0.0645,0.0423,0.0248,0.0099
+1839,che hazme un repaso de mis datos de agua cuando puedas,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6884,0.0555,0.6884,0.103,0.0779,0.0753
+1843,necesito saber quiero cambiar el objetivo de sueño a 8 gracias,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8433,0.0242,0.0293,0.0835,0.8433,0.0197
+1846,puedes decirme me gustaria fijar 3 de comida como meta gracias,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.5106,0.0574,0.169,0.1828,0.5106,0.0802
+1848,necesito saber quiero ver como estuve de actividad física este mes para saber cómo voy,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.6367,0.0987,0.6367,0.0822,0.1607,0.0218
+1851,che a partir de ahora mi meta de comida sera 3 cuando puedas,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9404,0.0104,0.0115,0.0306,0.9404,0.0071
+1854,oye hazme un repaso de mis datos de agua gracias,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.5508,0.0378,0.5508,0.0778,0.0618,0.2718
+1856,cuales son los objetivos que tengo cargados y nada más,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9833,0.0038,0.0015,0.9833,0.0022,0.0091
+1872,che recomiendame una serie oye,ninguna,test,recomiendame una serie,ninguna,0.8936,0.0463,0.0271,0.0169,0.0161,0.8936
+1877,quiero saber actualizame el objetivo de descanso a 7.5 cuando puedas,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.7463,0.0478,0.0363,0.1566,0.7463,0.013
+1879,mira dime un dato curioso oye,ninguna,test,dime un dato curioso,ninguna,0.9182,0.0294,0.0252,0.0153,0.0119,0.9182
+1888,che consulta que meta tengo para hidratación gracias,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8056,0.0398,0.0271,0.8056,0.037,0.0906
+1897,quiero ver como estuve de comidas este mes cuando puedas,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5683,0.0607,0.5683,0.0369,0.283,0.0512
+1899,que valor debo alcanzar en agua segun mis metas por favor,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9655,0.0063,0.0061,0.9655,0.0066,0.0154
+1901,che a partir de ahora mi meta de actividad física sera 75 y nada más,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.8649,0.0262,0.0227,0.0713,0.8649,0.0148
+1902,dime a partir de ahora mi meta de comidas sera 4 para saber cómo voy,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.939,0.014,0.0107,0.0333,0.939,0.003
+1907,"necesito saber recordarme cual es el objetivo que tengo de litros de agua, ¿va?",consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9631,0.0083,0.0072,0.9631,0.0151,0.0063
+1917,oye registra 3 como objetivo de agua cuando puedas,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.6089,0.0232,0.2061,0.1311,0.6089,0.0307
+1931,"quiero cambiar el objetivo de actividad física a 30, ¿va?",guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7586,0.0485,0.0414,0.1252,0.7586,0.0263
+1934,oye registra 4 como objetivo de agua cuando puedas,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.6092,0.0236,0.2031,0.1327,0.6092,0.0313
+1935,quiero saber registra 4 como objetivo de hidratación por favor,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.5198,0.0427,0.238,0.1655,0.5198,0.034
+1939,necesito saber detectame patrones raros en mi descanso cuando puedas,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8223,0.8223,0.0777,0.0425,0.0456,0.0119
+1945,"puedes decirme quiero ver como estuve de entrenamiento este mes, ¿va?",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.6075,0.0929,0.6075,0.0592,0.1789,0.0616
+1946,"necesito saber fijate si mi alimentación viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8182,0.8182,0.0829,0.0432,0.0365,0.0192
+1948,perdona que es la inteligencia artificial por favor,ninguna,test,que es la inteligencia artificial,ninguna,0.9185,0.0402,0.0105,0.0233,0.0075,0.9185
+1949,cuales son los objetivos que tengo cargados,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9833,0.0023,0.0009,0.9833,0.0015,0.0119
+1955,cuéntame detectame patrones raros en mi sueño por favor,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8895,0.8895,0.0261,0.0205,0.0317,0.0322
+1957,cuéntame que objetivo de actividad física tengo definido para saber cómo voy,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.7327,0.0455,0.0468,0.7327,0.1617,0.0133
+1959,"che cuales son los objetivos que tengo cargados, ¿va?",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9706,0.0051,0.0021,0.9706,0.0037,0.0185
+1964,cuéntame que valor debo alcanzar en sueño segun mis metas para saber cómo voy,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9666,0.0102,0.0115,0.9666,0.0077,0.0039
+1965,che que valor debo alcanzar en alimentación segun mis metas cuando puedas,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9593,0.0098,0.0134,0.9593,0.0067,0.0107
+1966,"actualizame el objetivo de agua a 1.5, ¿va?",guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.785,0.0344,0.0169,0.1414,0.785,0.0223
+1971,"buenas tengo dolor de estomago, que puedo tomar oye",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.9258,0.0134,0.0111,0.0258,0.024,0.9258
+1977,"hola, podrias decirme mis metas vigentes",consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7894,0.0346,0.0624,0.7894,0.037,0.0766
+1985,necesito saber me puedes analizar como viene mi sueño,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.655,0.655,0.1501,0.0473,0.0909,0.0567
+1991,che cual es la capital de Francia,ninguna,test,cual es la capital de Francia,consultar_metas_activas,0.4518,0.082,0.0276,0.4518,0.0094,0.4292
+1992,"hola, quiero ver como estuve de comidas este mes gracias",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.4478,0.0564,0.4478,0.031,0.2992,0.1656
+2002,puedes decirme que objetivo de horas de sueño tengo definido cuando puedas,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5402,0.0339,0.0471,0.5402,0.3594,0.0193
+2010,me ayudas con esto: hazme un repaso de mis datos de ejercicio y nada más,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6401,0.0959,0.6401,0.0948,0.1253,0.0439
+2011,detectame patrones raros en mi sueño por favor,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.9121,0.9121,0.0188,0.0131,0.0249,0.0311
+2013,"che buenas noches, hasta manana oye",ninguna,test,"buenas noches, hasta manana",ninguna,0.956,0.0111,0.0184,0.0061,0.0084,0.956
+2014,me ayudas con esto: que objetivo de actividad física tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6723,0.0525,0.0417,0.6723,0.2055,0.028
+2015,"necesito saber que numeros tengo de comidas ultimamente, ¿va?",consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4977,0.0566,0.361,0.4977,0.044,0.0408
+2016,"hola, me puedes analizar como viene mi descanso para saber cómo voy",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6459,0.6459,0.1451,0.0674,0.0795,0.0621
+2017,"a partir de ahora mi meta de descanso sera 8, ¿va?",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9429,0.009,0.0083,0.0335,0.9429,0.0063
+2020,che que valor debo alcanzar en hidratación segun mis metas cuando puedas,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9587,0.01,0.0148,0.9587,0.0069,0.0096
+2033,oye recomiendame una serie amigo,ninguna,test,recomiendame una serie,ninguna,0.9552,0.019,0.0113,0.0073,0.0071,0.9552
+2035,"puedes decirme che, que tal viene mi hidratación en los ultimos 5 dias para saber cómo voy",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6712,0.2123,0.6712,0.0449,0.0418,0.0298
+2048,"hola, podrias mostrarme cuanto actividad física registre ayer para saber cómo voy",consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9425,0.016,0.9425,0.0292,0.0052,0.0071
+2049,puedes decirme ves alguna anomalia en mi ejercicio gracias,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7035,0.7035,0.0672,0.033,0.1197,0.0766
+2053,"necesito saber che, que tal viene mi agua en los ultimos 5 dias y nada más",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6902,0.1797,0.6902,0.0342,0.0557,0.0402
+2059,"hola, consulta que meta tengo para comida, ¿va?",consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.7936,0.0526,0.0217,0.7936,0.0678,0.0643
+2063,necesito saber que objetivo de litros de agua tengo definido para saber cómo voy,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5673,0.0297,0.0491,0.5673,0.3463,0.0077
+2065,oye recordarme cual es el objetivo que tengo de descanso para saber cómo voy,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9638,0.0094,0.0062,0.9638,0.0071,0.0136
+2069,cuéntame podrias mostrarme cuanto horas de sueño registre ayer gracias,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9533,0.0078,0.9533,0.018,0.0072,0.0136
+2076,perdona como me puedo relajar del estres amigo,ninguna,test,como me puedo relajar del estres,ninguna,0.9462,0.0121,0.0263,0.0065,0.0088,0.9462
+2078,cuéntame me puedes analizar como viene mi alimentación para saber cómo voy,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6464,0.6464,0.1648,0.0802,0.0647,0.0438
+2085,"cuéntame anota que mi nueva meta de actividad física es 20, ¿va?",guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4823,0.0929,0.0703,0.4823,0.2943,0.0601
+2087,oye quiero cambiar el objetivo de horas de sueño a 7 cuando puedas,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8727,0.0227,0.0248,0.0625,0.8727,0.0174
+2088,"hola, registra 1.5 como objetivo de hidratación",guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.4893,0.0321,0.2662,0.1569,0.4893,0.0555
+2089,puedes decirme registra 45 como objetivo de entrenamiento y nada más,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.3882,0.0549,0.3352,0.191,0.3882,0.0306
+2098,"oye me siento triste, que hago oye",ninguna,test,"me siento triste, que hago",ninguna,0.9666,0.0101,0.0097,0.0082,0.0054,0.9666
+2107,"puedes decirme que numeros tengo de horas de sueño ultimamente, ¿va?",consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4554,0.0751,0.353,0.4554,0.0645,0.052
+2115,buenas recomiendame una serie pues,ninguna,test,recomiendame una serie,ninguna,0.9637,0.0148,0.0096,0.0062,0.0057,0.9637
+2118,me ayudas con esto: detectame patrones raros en mi horas de sueño para saber cómo voy,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.831,0.831,0.0632,0.0336,0.0664,0.0058
+2120,oye quiero saber si tengo una tendencia fea en sueño cuando puedas,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8585,0.8585,0.013,0.0488,0.0396,0.0401
+2121,que es la inteligencia artificial gracias,ninguna,test,que es la inteligencia artificial,ninguna,0.782,0.1027,0.0235,0.0759,0.0158,0.782
+2130,quiero saber ves alguna anomalia en mi comida para saber cómo voy,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7678,0.7678,0.0569,0.0335,0.1246,0.0172
+2137,disculpa recomiendame una serie oye,ninguna,test,recomiendame una serie,ninguna,0.9588,0.017,0.0108,0.0067,0.0068,0.9588
+2138,"hola, podrias decirme mis metas vigentes y nada más",consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7654,0.0538,0.0828,0.7654,0.0467,0.0514
+2143,che ves alguna anomalia en mi alimentación gracias,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7216,0.7216,0.0553,0.0358,0.0429,0.1444
+2146,oye dime un dato curioso gracias,ninguna,test,dime un dato curioso,ninguna,0.835,0.0553,0.0538,0.034,0.0218,0.835
+2147,"hola, me puedes analizar como viene mi entrenamiento, ¿va?",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6307,0.6307,0.1269,0.0545,0.0701,0.1177
+2149,"cuéntame che, que tal viene mi litros de agua en los ultimos 3 dias gracias",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5968,0.1794,0.5968,0.0359,0.1218,0.0662
+2151,me ayudas con esto: cuales son los objetivos que tengo cargados y nada más,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9687,0.0111,0.0046,0.9687,0.0059,0.0098
+2154,buenas cual es la capital de Francia amigo,ninguna,test,cual es la capital de Francia,ninguna,0.9119,0.0175,0.0077,0.0592,0.0036,0.9119
+2157,dime anota que mi nueva meta de entrenamiento es 60,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.5146,0.0799,0.0502,0.5146,0.274,0.0813
+2160,quiero saber necesito un resumen de mi descanso de la semana gracias,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7717,0.0647,0.7717,0.0305,0.0824,0.0508
+2163,me ayudas con esto: podrias mostrarme cuanto agua registre ayer gracias,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9477,0.0113,0.9477,0.019,0.0059,0.016
+2175,me ayudas con esto: actualizame el objetivo de comidas a 3 por favor,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.7167,0.0638,0.0357,0.1555,0.7167,0.0284
+2186,oye podrias mostrarme cuanto ejercicio registre ayer y nada más,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9518,0.0081,0.9518,0.0138,0.0063,0.0201
+2188,che consulta que meta tengo para actividad física cuando puedas,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8499,0.0516,0.0295,0.8499,0.0443,0.0248
+2192,"hola, me puedes analizar como viene mi agua y nada más",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6338,0.6338,0.1093,0.0464,0.1012,0.1093
+2194,que valor debo alcanzar en comida segun mis metas por favor,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9584,0.0086,0.0084,0.9584,0.0072,0.0173
+2196,recomiendame una serie gracias,ninguna,test,recomiendame una serie,ninguna,0.8168,0.0796,0.048,0.0307,0.0249,0.8168
+2197,cuéntame podrias mostrarme cuanto comidas registre ayer gracias,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9532,0.0072,0.9532,0.0149,0.0052,0.0195
+2200,disculpa como me puedo relajar del estres pues,ninguna,test,como me puedo relajar del estres,ninguna,0.9328,0.015,0.0331,0.0082,0.0109,0.9328
+2205,quiero saber quiero cambiar el objetivo de comida a 3 por favor,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8777,0.0274,0.0177,0.0535,0.8777,0.0238
+2207,oye recordarme cual es el objetivo que tengo de litros de agua y nada más,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9575,0.0072,0.0044,0.9575,0.0161,0.0148
+2213,buenas como me puedo relajar del estres pues,ninguna,test,como me puedo relajar del estres,ninguna,0.929,0.0157,0.0352,0.0085,0.0116,0.929
+2223,dime anota que mi nueva meta de litros de agua es 2 gracias,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.4981,0.0519,0.0334,0.3608,0.4981,0.0558
+2224,podrias mostrarme cuanto descanso registre ayer y nada más,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9596,0.0085,0.9596,0.0176,0.003,0.0114
+2232,dime quiero cambiar el objetivo de ejercicio a 45 cuando puedas,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.9148,0.0208,0.0143,0.0404,0.9148,0.0098
+2248,"hola, necesito un resumen de mi ejercicio de la semana",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7832,0.0536,0.7832,0.0195,0.0732,0.0705
+2250,necesito saber hazme un repaso de mis datos de agua por favor,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7225,0.0531,0.7225,0.0943,0.0608,0.0693
+2255,che podrias mostrarme cuanto litros de agua registre ayer cuando puedas,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9531,0.0085,0.9531,0.0183,0.0124,0.0077
+2268,cuéntame recordarme cual es el objetivo que tengo de comidas por favor,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9537,0.0076,0.0043,0.9537,0.0097,0.0246
+2273,oye consulta que meta tengo para litros de agua por favor,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.7127,0.0406,0.0205,0.7127,0.1528,0.0735
+2275,oye recordarme cual es el objetivo que tengo de entrenamiento para saber cómo voy,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9561,0.0117,0.0089,0.9561,0.0073,0.0159
+2280,puedes decirme detectame patrones raros en mi descanso gracias,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8381,0.8381,0.0483,0.0331,0.046,0.0345
+2282,"hola tengo dolor de estomago, que puedo tomar gracias",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.8655,0.0235,0.0205,0.0483,0.0421,0.8655
+2285,dime hazme un analisis de la evolucion de mi alimentación por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5366,0.5366,0.1516,0.0836,0.0585,0.1696
+2287,quiero saber podrias decirme mis metas vigentes y nada más,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7146,0.0641,0.0812,0.7146,0.118,0.0222
+2292,"hola, a partir de ahora mi meta de hidratación sera 4",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9086,0.0143,0.0158,0.0446,0.9086,0.0167
+2295,buenas dime un dato curioso oye,ninguna,test,dime un dato curioso,ninguna,0.9336,0.0232,0.0206,0.0126,0.01,0.9336
+2296,que objetivo de comidas tengo definido por favor,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.5335,0.017,0.0151,0.5335,0.3675,0.0669
+2311,"perdona buenas noches, hasta manana",ninguna,test,"buenas noches, hasta manana",ninguna,0.9704,0.0078,0.012,0.0044,0.0054,0.9704
+2313,anota que mi nueva meta de agua es 2.5,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.6244,0.0194,0.0121,0.2922,0.6244,0.0519
+2316,me puedes analizar como viene mi sueño para saber cómo voy,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.7105,0.7105,0.1151,0.0511,0.0807,0.0426
+2317,oye me gustaria fijar 7 de descanso como meta por favor,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3264,0.0625,0.1308,0.1938,0.3264,0.2865
+2318,"perdona buenas noches, hasta manana eh",ninguna,test,"buenas noches, hasta manana",ninguna,0.9851,0.0039,0.0059,0.0022,0.0028,0.9851
+2321,oye consulta que meta tengo para agua por favor,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.7606,0.034,0.0127,0.7606,0.0545,0.1383
+2322,oye dime un dato curioso amigo,ninguna,test,dime un dato curioso,ninguna,0.9303,0.0249,0.021,0.0141,0.0097,0.9303
+2330,cuéntame detectame patrones raros en mi horas de sueño gracias,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8076,0.8076,0.0532,0.0345,0.0749,0.0298
+2340,"hola, ves alguna anomalia en mi alimentación cuando puedas",analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7685,0.7685,0.0757,0.0471,0.0532,0.0555
+2341,"cuéntame anota que mi nueva meta de litros de agua es 3.5, ¿va?",guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.5685,0.0388,0.0339,0.3369,0.5685,0.0219
+2342,che que objetivo de ejercicio tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,guardar_meta,0.4645,0.0159,0.0154,0.4289,0.4645,0.0752
+2346,che a partir de ahora mi meta de alimentación sera 4 y nada más,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.8838,0.019,0.0199,0.0609,0.8838,0.0165
+2353,necesito saber registra 60 como objetivo de ejercicio,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.7116,0.0179,0.1809,0.0749,0.7116,0.0146
+2358,oye cual es la capital de Francia pues,ninguna,test,cual es la capital de Francia,ninguna,0.7707,0.0355,0.014,0.1742,0.0057,0.7707
+2370,dime hazme un analisis de la evolucion de mi sueño y nada más,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.6587,0.6587,0.1287,0.0732,0.0778,0.0616
+2376,hazme un analisis de la evolucion de mi litros de agua por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4618,0.4618,0.1458,0.0609,0.2191,0.1124
+2386,quiero saber que valor debo alcanzar en comidas segun mis metas por favor,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9444,0.0115,0.0103,0.9444,0.0227,0.0112
+2389,necesito saber fijate si mi ejercicio viene en picada gracias,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7616,0.7616,0.0837,0.0347,0.086,0.0339
+2393,dime podrias mostrarme cuanto sueño registre ayer para saber cómo voy,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9561,0.0127,0.9561,0.0219,0.0037,0.0056
+2394,"perdona buenas noches, hasta manana amigo",ninguna,test,"buenas noches, hasta manana",ninguna,0.9869,0.0035,0.005,0.002,0.0025,0.9869
+2398,necesito saber a partir de ahora mi meta de horas de sueño sera 6 gracias,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9333,0.0098,0.0165,0.0343,0.9333,0.0061
+2415,disculpa recomiendame una serie por favor,ninguna,test,recomiendame una serie,ninguna,0.9229,0.0338,0.0195,0.0131,0.0107,0.9229
+2422,quiero cambiar el objetivo de entrenamiento a 75 para saber cómo voy,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7159,0.0587,0.0601,0.1457,0.7159,0.0196
+2438,cuéntame que objetivo de agua tengo definido cuando puedas,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6403,0.0223,0.024,0.6403,0.2924,0.021
+2446,oye hazme un analisis de la evolucion de mi comidas cuando puedas,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4495,0.4495,0.1976,0.0672,0.1646,0.1211
+2447,me ayudas con esto: podrias mostrarme cuanto comidas registre ayer cuando puedas,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9476,0.0154,0.9476,0.0203,0.0091,0.0077
+2451,cuéntame hazme un analisis de la evolucion de mi horas de sueño por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4628,0.4628,0.1867,0.0781,0.1576,0.1149
+2456,oye hazme un repaso de mis datos de ejercicio gracias,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.5492,0.0436,0.5492,0.0591,0.1031,0.245
+2460,"hola, que tal tu dia por favor",ninguna,test,"hola, que tal tu dia",ninguna,0.7517,0.0638,0.0549,0.0836,0.0461,0.7517
+2461,disculpa me cuentas algo interesante oye,ninguna,test,me cuentas algo interesante,ninguna,0.9489,0.0183,0.0108,0.0124,0.0095,0.9489
+2468,che quiero ver como estuve de alimentación este mes por favor,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.519,0.0791,0.519,0.0486,0.1363,0.2169
+2469,puedes decirme detectame patrones raros en mi comida por favor,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8579,0.8579,0.0416,0.0241,0.0433,0.0331
+2476,quiero saber ves alguna anomalia en mi comida,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.8193,0.8193,0.0287,0.0177,0.1082,0.0261
+2480,buenas dime un dato curioso,ninguna,test,dime un dato curioso,ninguna,0.8949,0.0377,0.033,0.02,0.0143,0.8949
+2481,"perdona buenas noches, hasta manana oye",ninguna,test,"buenas noches, hasta manana",ninguna,0.9818,0.0047,0.0072,0.0027,0.0037,0.9818
+2483,puedes decirme me gustaria fijar 7.5 de descanso como meta y nada más,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.4257,0.0869,0.1939,0.2443,0.4257,0.0492
+2485,"oye buenas noches, hasta manana por favor",ninguna,test,"buenas noches, hasta manana",ninguna,0.9421,0.0167,0.0226,0.0085,0.0101,0.9421
+2497,puedes decirme me puedes analizar como viene mi entrenamiento y nada más,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6174,0.6174,0.1702,0.0702,0.0785,0.0636
+2500,me ayudas con esto: que objetivo de hidratación tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6886,0.0553,0.0503,0.6886,0.1797,0.0261
+2503,"hola, fijate si mi ejercicio viene en picada por favor",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7874,0.7874,0.0447,0.0225,0.0737,0.0717
+2516,"hola, a partir de ahora mi meta de comidas sera 5 y nada más",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9605,0.0073,0.0069,0.0197,0.9605,0.0055
+2517,necesito saber que objetivo de hidratación tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.7592,0.0338,0.0507,0.7592,0.1375,0.0187
+2521,oye consulta que meta tengo para alimentación cuando puedas,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.84,0.042,0.0287,0.84,0.0392,0.0501
+2525,"hola, quiero ver como estuve de alimentación este mes por favor",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5303,0.0826,0.5303,0.0498,0.1448,0.1925
+2526,me puedes analizar como viene mi horas de sueño gracias,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5559,0.5559,0.1435,0.0487,0.1474,0.1045
+2528,dime me puedes analizar como viene mi sueño por favor,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.734,0.734,0.0734,0.038,0.057,0.0976
+2531,"me ayudas con esto: consulta que meta tengo para horas de sueño, ¿va?",consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.7833,0.0658,0.0384,0.7833,0.0926,0.0199
+2546,disculpa dime un dato curioso,ninguna,test,dime un dato curioso,ninguna,0.9031,0.0345,0.0304,0.0186,0.0134,0.9031
+2551,"dime hazme un repaso de mis datos de entrenamiento, ¿va?",consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6351,0.107,0.6351,0.135,0.0424,0.0805
+2555,"buenas tengo dolor de estomago, que puedo tomar eh",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.9349,0.012,0.0099,0.0227,0.0205,0.9349
+2557,"dime a partir de ahora mi meta de horas de sueño sera 9, ¿va?",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9376,0.0132,0.0092,0.0353,0.9376,0.0047
+2563,"hola, hazme un analisis de la evolucion de mi sueño gracias",analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4344,0.4344,0.1595,0.0635,0.1132,0.2294
+2564,quiero saber si tengo una tendencia fea en sueño cuando puedas,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8938,0.8938,0.0111,0.0454,0.0292,0.0204
+2565,"dime me gustaria fijar 4 de hidratación como meta, ¿va?",guardar_meta,test,me gustaria fijar {n} de {habito} como meta,consultar_metas_activas,0.3395,0.1219,0.2153,0.3395,0.2694,0.0538
+2566,"che tengo dolor de estomago, que puedo tomar por favor",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.815,0.0365,0.0273,0.0679,0.0533,0.815
+2567,buenas cual es la capital de Francia oye,ninguna,test,cual es la capital de Francia,ninguna,0.863,0.0261,0.011,0.0947,0.0051,0.863
+2568,che me puedes analizar como viene mi comida gracias,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5581,0.5581,0.1058,0.0373,0.0819,0.2169
+2570,buenas recomiendame una serie eh,ninguna,test,recomiendame una serie,ninguna,0.9649,0.0146,0.0092,0.0057,0.0056,0.9649
+2577,puedes decirme quiero saber si tengo una tendencia fea en comidas y nada más,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8464,0.8464,0.0186,0.0551,0.0565,0.0234
+2578,ves alguna anomalia en mi actividad física y nada más,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.8313,0.8313,0.05,0.0428,0.0438,0.0321
+2580,me gustaria fijar 6 de horas de sueño como meta cuando puedas,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.5896,0.0481,0.1575,0.1812,0.5896,0.0236
+2581,mira como me puedo relajar del estres eh,ninguna,test,como me puedo relajar del estres,ninguna,0.9125,0.0196,0.0443,0.0095,0.0141,0.9125
+2583,"che buenas noches, hasta manana eh",ninguna,test,"buenas noches, hasta manana",ninguna,0.9649,0.0091,0.0148,0.0049,0.0063,0.9649
+2586,disculpa cual es la capital de Francia amigo,ninguna,test,cual es la capital de Francia,ninguna,0.9178,0.0165,0.0079,0.0543,0.0035,0.9178
+2587,me ayudas con esto: detectame patrones raros en mi ejercicio por favor,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8458,0.8458,0.0414,0.0228,0.0617,0.0282
+2595,cuales son los objetivos que tengo cargados cuando puedas,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9817,0.0044,0.0022,0.9817,0.0031,0.0086
+2599,puedes decirme que numeros tengo de litros de agua ultimamente y nada más,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4811,0.0842,0.3042,0.4811,0.0856,0.0448
+2600,me ayudas con esto: me gustaria fijar 5 de comidas como meta y nada más,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.5474,0.0881,0.1565,0.1797,0.5474,0.0283
+2602,che fijate si mi litros de agua viene en picada y nada más,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7584,0.7584,0.0579,0.0349,0.1272,0.0216
+2603,quiero saber ves alguna anomalia en mi alimentación,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.8139,0.8139,0.0417,0.0281,0.0805,0.0358
+2604,dime necesito un resumen de mi hidratación de la semana gracias,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8164,0.0659,0.8164,0.0321,0.0275,0.0582
+2605,me ayudas con esto: registra 30 como objetivo de ejercicio gracias,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.5877,0.0383,0.2473,0.0956,0.5877,0.0311
+2612,necesito saber hazme un repaso de mis datos de agua cuando puedas,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7609,0.0476,0.7609,0.1026,0.0651,0.0238
+2613,cual es la capital de Francia pues,ninguna,test,cual es la capital de Francia,ninguna,0.6198,0.0475,0.0175,0.3094,0.0059,0.6198
+2627,"dime che, que tal viene mi horas de sueño en los ultimos 14 dias",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6244,0.2063,0.6244,0.0295,0.0746,0.0652
+2640,che anota que mi nueva meta de actividad física es 60,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4612,0.0639,0.0469,0.4612,0.343,0.085
+2646,"hola, hazme un analisis de la evolucion de mi ejercicio por favor",analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4095,0.4095,0.1504,0.0499,0.1641,0.226
+2659,cuéntame detectame patrones raros en mi sueño para saber cómo voy,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8878,0.8878,0.0392,0.0283,0.0352,0.0095
+2662,"me ayudas con esto: actualizame el objetivo de entrenamiento a 75, ¿va?",guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.5318,0.1037,0.0715,0.2666,0.5318,0.0264
+2665,che ves alguna anomalia en mi alimentación y nada más,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7892,0.7892,0.0571,0.0418,0.0416,0.0703
+2669,"dime quiero cambiar el objetivo de descanso a 9, ¿va?",guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7544,0.0535,0.0298,0.137,0.7544,0.0254
+2678,me ayudas con esto: recordarme cual es el objetivo que tengo de litros de agua cuando puedas,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9411,0.0152,0.0104,0.9411,0.0265,0.0068
+2684,"oye buenas noches, hasta manana pues",ninguna,test,"buenas noches, hasta manana",ninguna,0.9774,0.0056,0.0093,0.0033,0.0043,0.9774
+2693,che quiero ver como estuve de comidas este mes,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.4713,0.0494,0.4713,0.0252,0.3234,0.1307
+2695,"necesito saber que valor debo alcanzar en comida segun mis metas, ¿va?",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9577,0.0107,0.0169,0.9577,0.0089,0.0058
+2696,che cuales son los objetivos que tengo cargados por favor,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9508,0.0057,0.0023,0.9508,0.0036,0.0376
+2705,quiero saber que numeros tengo de agua ultimamente y nada más,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.5305,0.0857,0.2437,0.5305,0.0867,0.0534
+2707,necesito saber quiero cambiar el objetivo de descanso a 6 para saber cómo voy,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7223,0.0521,0.0683,0.1451,0.7223,0.0123
+2714,che me gustaria fijar 8 de descanso como meta gracias,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.3622,0.0571,0.1474,0.2144,0.3622,0.2189
+2715,mira cual es la capital de Francia oye,ninguna,test,cual es la capital de Francia,ninguna,0.8173,0.0354,0.0132,0.1279,0.0062,0.8173
+2717,"che necesito un resumen de mi comida de la semana, ¿va?",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7879,0.0677,0.7879,0.0276,0.0517,0.0652
+2730,che que objetivo de ejercicio tengo definido por favor,consultar_metas_activas,test,que objetivo de {habito} tengo definido,guardar_meta,0.4233,0.0225,0.0193,0.4204,0.4233,0.1144
+2741,che que es la inteligencia artificial,ninguna,test,que es la inteligencia artificial,ninguna,0.7751,0.1168,0.0231,0.0687,0.0163,0.7751
+2742,"quiero saber fijate si mi agua viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8171,0.8171,0.0343,0.0231,0.1095,0.0161
+2751,quiero saber podrias mostrarme cuanto litros de agua registre ayer por favor,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9278,0.0119,0.9278,0.0223,0.0271,0.0108
+2756,hola cual es la capital de Francia,ninguna,test,cual es la capital de Francia,ninguna,0.6011,0.0626,0.0217,0.3064,0.0083,0.6011
+2757,disculpa dime un dato curioso eh,ninguna,test,dime un dato curioso,ninguna,0.9473,0.0185,0.0165,0.01,0.0077,0.9473
+2764,cuéntame podrias mostrarme cuanto alimentación registre ayer para saber cómo voy,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9547,0.0114,0.9547,0.024,0.0035,0.0064
+2765,oye me puedes analizar como viene mi comidas por favor,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5203,0.5203,0.0901,0.0335,0.1009,0.2552
+2775,quiero saber necesito un resumen de mi entrenamiento de la semana gracias,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7782,0.0699,0.7782,0.0317,0.0699,0.0503
+2780,quiero saber registra 90 como objetivo de entrenamiento y nada más,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.5556,0.0434,0.2327,0.1487,0.5556,0.0197
+2788,buenas dime un dato curioso eh,ninguna,test,dime un dato curioso,ninguna,0.944,0.0198,0.0176,0.0106,0.0081,0.944
+2790,dime un dato curioso gracias,ninguna,test,dime un dato curioso,ninguna,0.7644,0.0831,0.0754,0.0499,0.0273,0.7644
+2795,quiero saber registra 1.5 como objetivo de litros de agua y nada más,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.829,0.0159,0.0868,0.0637,0.829,0.0046
+2798,necesito saber podrias mostrarme cuanto entrenamiento registre ayer,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9614,0.0086,0.9614,0.0177,0.0031,0.0093
+2807,me ayudas con esto: podrias mostrarme cuanto entrenamiento registre ayer por favor,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9247,0.0211,0.9247,0.028,0.0059,0.0203
+2808,"che me siento triste, que hago gracias",ninguna,test,"me siento triste, que hago",ninguna,0.9474,0.0151,0.0161,0.0137,0.0077,0.9474
+2821,dime quiero saber si tengo una tendencia fea en sueño cuando puedas,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8982,0.8982,0.0105,0.0482,0.0262,0.017
+2823,necesito saber que objetivo de alimentación tengo definido para saber cómo voy,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.7328,0.0377,0.0677,0.7328,0.1468,0.015
+2825,cuéntame anota que mi nueva meta de ejercicio es 45 para saber cómo voy,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.5612,0.0654,0.0564,0.2917,0.5612,0.0253
+2826,"cuéntame hazme un analisis de la evolucion de mi comida, ¿va?",analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5267,0.5267,0.1797,0.0772,0.1142,0.1022
+2830,cuéntame quiero cambiar el objetivo de sueño a 9 por favor,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8336,0.0313,0.0212,0.0795,0.8336,0.0345
+2838,me ayudas con esto: que objetivo de descanso tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6683,0.0514,0.0409,0.6683,0.2137,0.0258
+2841,hola como me puedo relajar del estres pues,ninguna,test,como me puedo relajar del estres,ninguna,0.8756,0.0253,0.0691,0.0122,0.0178,0.8756
+2844,"quiero saber fijate si mi descanso viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8353,0.8353,0.042,0.029,0.0776,0.016
+2848,che recomiendame una serie pues,ninguna,test,recomiendame una serie,ninguna,0.9146,0.0361,0.0225,0.0147,0.0121,0.9146
+2853,"hola, necesito un resumen de mi hidratación de la semana",consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8257,0.0555,0.8257,0.0257,0.032,0.0611
+2859,oye registra 4 como objetivo de comida cuando puedas,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.4905,0.0329,0.2828,0.1528,0.4905,0.0409
+2860,que valor debo alcanzar en ejercicio segun mis metas cuando puedas,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9578,0.0092,0.0116,0.9578,0.0138,0.0077
+2867,dime necesito un resumen de mi ejercicio de la semana cuando puedas,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8126,0.0688,0.8126,0.0288,0.0615,0.0282
+2880,"oye detectame patrones raros en mi comida, ¿va?",analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8831,0.8831,0.0251,0.0161,0.034,0.0416
+2885,oye que numeros tengo de agua ultimamente y nada más,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.485,0.0643,0.232,0.485,0.0399,0.1788
+2887,che que es la inteligencia artificial amigo,ninguna,test,que es la inteligencia artificial,ninguna,0.9177,0.0398,0.0097,0.0257,0.0071,0.9177
+2888,"disculpa tengo dolor de estomago, que puedo tomar",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.9041,0.0179,0.0151,0.0339,0.029,0.9041
+2892,oye que es la inteligencia artificial por favor,ninguna,test,que es la inteligencia artificial,ninguna,0.8415,0.0821,0.0167,0.0471,0.0126,0.8415
+2895,"necesito saber podrias mostrarme cuanto entrenamiento registre ayer, ¿va?",consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9547,0.011,0.9547,0.0228,0.0038,0.0077
+2905,dime consulta que meta tengo para entrenamiento por favor,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8215,0.0643,0.0239,0.8215,0.0298,0.0606
+2906,che que valor debo alcanzar en agua segun mis metas y nada más,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9657,0.0073,0.0077,0.9657,0.0076,0.0117
+2908,quiero saber anota que mi nueva meta de descanso es 7 y nada más,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.4894,0.0565,0.0386,0.3935,0.4894,0.022
+2917,actualizame el objetivo de comida a 5 gracias,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.7147,0.0419,0.0274,0.1637,0.7147,0.0523
+2919,puedes decirme me puedes analizar como viene mi comida y nada más,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6314,0.6314,0.1464,0.056,0.1004,0.0658
+2928,quiero saber quiero cambiar el objetivo de entrenamiento a 90 para saber cómo voy,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8035,0.0466,0.0434,0.094,0.8035,0.0125
+2931,mira recomiendame una serie por favor,ninguna,test,recomiendame una serie,ninguna,0.9046,0.0433,0.0232,0.0159,0.013,0.9046
+2934,oye hazme un repaso de mis datos de comida para saber cómo voy,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7177,0.0698,0.7177,0.0925,0.0579,0.062
+2939,"quiero saber que valor debo alcanzar en comida segun mis metas, ¿va?",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9497,0.0124,0.0121,0.9497,0.019,0.0069
+2940,che recordarme cual es el objetivo que tengo de entrenamiento para saber cómo voy,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9596,0.0119,0.009,0.9596,0.007,0.0125
+2942,quiero saber fijate si mi ejercicio viene en picada cuando puedas,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.729,0.729,0.0564,0.0294,0.1721,0.0131
+2956,puedes decirme consulta que meta tengo para agua cuando puedas,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8189,0.0475,0.0299,0.8189,0.08,0.0237
+2957,dime cuales son los objetivos que tengo cargados por favor,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9685,0.0065,0.0019,0.9685,0.0026,0.0205
+2961,detectame patrones raros en mi descanso para saber cómo voy,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8924,0.8924,0.0417,0.0272,0.0281,0.0106
+2965,me ayudas con esto: necesito un resumen de mi sueño de la semana y nada más,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8146,0.0794,0.8146,0.0306,0.0505,0.0249
+2966,necesito saber quiero cambiar el objetivo de descanso a 7 y nada más,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.7477,0.045,0.0521,0.1388,0.7477,0.0163
+2970,oye anota que mi nueva meta de actividad física es 60 y nada más,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4706,0.0748,0.0533,0.4706,0.3286,0.0727
+2972,oye recordarme cual es el objetivo que tengo de actividad física gracias,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9455,0.0084,0.0056,0.9455,0.0068,0.0338
+2974,che recomiendame una serie por favor,ninguna,test,recomiendame una serie,ninguna,0.8072,0.0889,0.0474,0.0323,0.0243,0.8072
+2977,me ayudas con esto: quiero cambiar el objetivo de hidratación a 1.5 para saber cómo voy,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.712,0.0722,0.065,0.1381,0.712,0.0126
+2979,che como me puedo relajar del estres eh,ninguna,test,como me puedo relajar del estres,ninguna,0.8227,0.0342,0.1016,0.017,0.0244,0.8227
+2980,cuéntame me gustaria fijar 9 de descanso como meta,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.4333,0.0594,0.1642,0.2705,0.4333,0.0726
+2988,"dime fijate si mi comidas viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8978,0.8978,0.0279,0.0191,0.039,0.0163
+2996,"oye tengo dolor de estomago, que puedo tomar gracias",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.8605,0.0237,0.0211,0.0509,0.0439,0.8605
+3000,"dime che, que tal viene mi comidas en los ultimos 7 dias por favor",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5251,0.2637,0.5251,0.0317,0.0526,0.1268
+3002,puedes decirme podrias decirme mis metas vigentes por favor,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.6236,0.0772,0.1137,0.6236,0.0665,0.119
+3007,quiero saber consulta que meta tengo para comidas gracias,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.6894,0.0436,0.0201,0.6894,0.2049,0.042
+3008,cuéntame que numeros tengo de actividad física ultimamente y nada más,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.547,0.0908,0.2833,0.547,0.0285,0.0503
+3009,me ayudas con esto: hazme un analisis de la evolucion de mi alimentación por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5123,0.5123,0.202,0.0882,0.0832,0.1143
+3015,dime un dato curioso amigo,ninguna,test,dime un dato curioso,ninguna,0.9098,0.0339,0.0268,0.0182,0.0112,0.9098
+3016,"oye fijate si mi alimentación viene en picada, ¿va?",analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8361,0.8361,0.0469,0.0285,0.0317,0.0569
+3021,cuéntame detectame patrones raros en mi sueño cuando puedas,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8776,0.8776,0.0379,0.0266,0.043,0.0149
+3032,ves alguna anomalia en mi comidas por favor,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7907,0.7907,0.0336,0.0206,0.0655,0.0896
+3058,consulta que meta tengo para comidas y nada más,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8465,0.0391,0.0165,0.8465,0.0691,0.0289
+3060,"hola, podrias decirme mis metas vigentes para saber cómo voy",consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.7374,0.067,0.1166,0.7374,0.0533,0.0257
+3064,oye que numeros tengo de litros de agua ultimamente,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4534,0.0575,0.252,0.4534,0.071,0.1661
+3067,anota que mi nueva meta de entrenamiento es 75 gracias,guardar_meta,test,anota que mi nueva meta de {habito} es {n},consultar_metas_activas,0.4452,0.0612,0.0629,0.4452,0.2742,0.1565
+3084,oye cual es la capital de Francia eh,ninguna,test,cual es la capital de Francia,ninguna,0.7588,0.0385,0.0137,0.1833,0.0057,0.7588
+3092,"consulta que meta tengo para actividad física, ¿va?",consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8726,0.0471,0.0187,0.8726,0.0358,0.0258
+3096,oye como me puedo relajar del estres,ninguna,test,como me puedo relajar del estres,ninguna,0.7413,0.0491,0.1512,0.0231,0.0353,0.7413
+3097,cuéntame hazme un analisis de la evolucion de mi hidratación cuando puedas,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4473,0.4473,0.2733,0.115,0.093,0.0714
+3102,buenas cual es la capital de Francia eh,ninguna,test,cual es la capital de Francia,ninguna,0.8843,0.023,0.0096,0.0788,0.0043,0.8843
+3105,che registra 30 como objetivo de entrenamiento y nada más,guardar_meta,test,registra {n} como objetivo de {habito},consultar_historial,0.3883,0.0477,0.3883,0.1892,0.3238,0.0509
+3112,cuéntame que objetivo de alimentación tengo definido y nada más,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.7488,0.0323,0.0367,0.7488,0.1472,0.035
+3118,che registra 9 como objetivo de sueño por favor,guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.5178,0.0331,0.2266,0.1433,0.5178,0.0792
+3124,cuéntame detectame patrones raros en mi sueño y nada más,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.9043,0.9043,0.0271,0.0224,0.0312,0.0149
+3135,che que numeros tengo de horas de sueño ultimamente cuando puedas,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.4441,0.0707,0.35,0.4441,0.0578,0.0774
+3137,me ayudas con esto: fijate si mi sueño viene en picada gracias,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8267,0.8267,0.0562,0.0316,0.0541,0.0314
+3140,che hazme un repaso de mis datos de descanso para saber cómo voy,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7067,0.0754,0.7067,0.1188,0.0493,0.0498
+3150,"cuéntame actualizame el objetivo de entrenamiento a 45, ¿va?",guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.5492,0.0855,0.0656,0.2423,0.5492,0.0574
+3154,"que valor debo alcanzar en alimentación segun mis metas, ¿va?",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9679,0.0083,0.0099,0.9679,0.0052,0.0088
+3158,quiero saber quiero ver como estuve de comidas este mes cuando puedas,consultar_historial,test,quiero ver como estuve de {habito} este mes,guardar_meta,0.4324,0.0716,0.4181,0.0409,0.4324,0.0369
+3159,"hola me siento triste, que hago gracias",ninguna,test,"me siento triste, que hago",ninguna,0.9642,0.0104,0.0108,0.009,0.0057,0.9642
+3162,me ayudas con esto: ves alguna anomalia en mi alimentación cuando puedas,analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7757,0.7757,0.088,0.0546,0.0542,0.0275
+3165,"quiero saber me gustaria fijar 5 de comida como meta, ¿va?",guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.6958,0.0528,0.1053,0.1257,0.6958,0.0204
+3169,dime hazme un analisis de la evolucion de mi ejercicio por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5263,0.5263,0.1333,0.0574,0.1282,0.1549
+3183,me ayudas con esto: a partir de ahora mi meta de actividad física sera 90 para saber cómo voy,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.8226,0.0444,0.0397,0.0878,0.8226,0.0054
+3185,"mira hola, que tal tu dia pues",ninguna,test,"hola, que tal tu dia",ninguna,0.9403,0.0146,0.0141,0.0181,0.0129,0.9403
+3187,cuéntame hazme un repaso de mis datos de comidas gracias,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.6629,0.0502,0.6629,0.0879,0.0822,0.1168
+3188,che quiero cambiar el objetivo de ejercicio a 30 y nada más,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.9179,0.0161,0.0152,0.0329,0.9179,0.0178
+3193,que numeros tengo de actividad física ultimamente por favor,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.5031,0.0818,0.2626,0.5031,0.0267,0.1258
+3196,dime que numeros tengo de sueño ultimamente,consultar_historial,test,que numeros tengo de {habito} ultimamente,consultar_metas_activas,0.5664,0.0754,0.222,0.5664,0.0254,0.1109
+3199,me ayudas con esto: registra 4 como objetivo de alimentación y nada más,guardar_meta,test,registra {n} como objetivo de {habito},consultar_historial,0.3608,0.068,0.3608,0.2333,0.3136,0.0243
+3203,"hola, que valor debo alcanzar en sueño segun mis metas gracias",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9581,0.007,0.008,0.9581,0.0076,0.0192
+3205,necesito saber necesito un resumen de mi agua de la semana por favor,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.7975,0.0623,0.7975,0.0302,0.0483,0.0617
+3207,me ayudas con esto: podrias mostrarme cuanto litros de agua registre ayer y nada más,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9385,0.0153,0.9385,0.026,0.0147,0.0054
+3209,che dime un dato curioso oye,ninguna,test,dime un dato curioso,ninguna,0.8425,0.0591,0.0477,0.0312,0.0196,0.8425
+3211,"podrias mostrarme cuanto ejercicio registre ayer, ¿va?",consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9643,0.0067,0.9643,0.0121,0.0052,0.0117
+3213,"dime que objetivo de comidas tengo definido, ¿va?",consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6545,0.0253,0.0164,0.6545,0.2779,0.0259
+3220,necesito saber registra 3 como objetivo de hidratación para saber cómo voy,guardar_meta,test,registra {n} como objetivo de {habito},consultar_historial,0.4494,0.0525,0.4494,0.2277,0.2571,0.0133
+3225,"hola, cuales son los objetivos que tengo cargados y nada más",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9724,0.0059,0.0025,0.9724,0.0038,0.0155
+3237,dime quiero ver como estuve de horas de sueño este mes cuando puedas,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5339,0.0979,0.5339,0.0591,0.2707,0.0384
+3238,puedes decirme quiero ver como estuve de agua este mes por favor,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.4586,0.083,0.4586,0.0449,0.2969,0.1167
+3241,mira me cuentas algo interesante,ninguna,test,me cuentas algo interesante,ninguna,0.9085,0.0351,0.0177,0.0232,0.0155,0.9085
+3247,necesito un resumen de mi actividad física de la semana gracias,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.797,0.07,0.797,0.035,0.0403,0.0578
+3250,me ayudas con esto: podrias mostrarme cuanto entrenamiento registre ayer cuando puedas,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9366,0.0201,0.9366,0.0274,0.0067,0.0092
+3252,"che, que tal viene mi descanso en los ultimos 30 dias para saber cómo voy",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6803,0.2004,0.6803,0.0347,0.0416,0.0429
+3256,buenas recomiendame una serie por favor,ninguna,test,recomiendame una serie,ninguna,0.9181,0.0363,0.0203,0.0138,0.0115,0.9181
+3269,che consulta que meta tengo para hidratación para saber cómo voy,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8166,0.0624,0.045,0.8166,0.044,0.0321
+3276,dime recordarme cual es el objetivo que tengo de sueño y nada más,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.978,0.0069,0.0024,0.978,0.0045,0.0082
+3285,puedes decirme podrias mostrarme cuanto alimentación registre ayer y nada más,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9485,0.0122,0.9485,0.0239,0.0045,0.0109
+3286,"cuéntame ves alguna anomalia en mi hidratación, ¿va?",analizar_patron_cumplimiento,test,ves alguna anomalia en mi {habito},analizar_patron_cumplimiento,0.7765,0.7765,0.069,0.0499,0.0493,0.0553
+3301,"dime che, que tal viene mi actividad física en los ultimos 7 dias",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5236,0.3172,0.5236,0.0483,0.0399,0.071
+3308,perdona cual es la capital de Francia por favor,ninguna,test,cual es la capital de Francia,ninguna,0.8115,0.0396,0.0168,0.1253,0.0068,0.8115
+3317,cuéntame a partir de ahora mi meta de agua sera 3.5 para saber cómo voy,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9426,0.011,0.0108,0.032,0.9426,0.0035
+3323,quiero saber fijate si mi alimentación viene en picada cuando puedas,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.7949,0.7949,0.0674,0.0419,0.0811,0.0147
+3337,me gustaria fijar 9 de sueño como meta cuando puedas,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.6124,0.0434,0.1327,0.1837,0.6124,0.0278
+3340,"me siento triste, que hago pues",ninguna,test,"me siento triste, que hago",ninguna,0.9652,0.0104,0.0101,0.0093,0.0049,0.9652
+3341,"dime detectame patrones raros en mi litros de agua, ¿va?",analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8804,0.8804,0.0238,0.0252,0.0613,0.0093
+3349,puedes decirme fijate si mi sueño viene en picada para saber cómo voy,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8124,0.8124,0.0748,0.0408,0.0607,0.0113
+3352,puedes decirme hazme un analisis de la evolucion de mi comida por favor,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4795,0.4795,0.1952,0.071,0.1198,0.1345
+3360,cuéntame hazme un analisis de la evolucion de mi hidratación,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.4713,0.4713,0.2364,0.088,0.0806,0.1237
+3361,oye actualizame el objetivo de comida a 4 por favor,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.6643,0.0474,0.0279,0.1611,0.6643,0.0993
+3363,quiero saber me gustaria fijar 6 de horas de sueño como meta para saber cómo voy,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.6865,0.0529,0.1122,0.1379,0.6865,0.0105
+3373,me ayudas con esto: que objetivo de comida tengo definido,consultar_metas_activas,test,que objetivo de {habito} tengo definido,consultar_metas_activas,0.6045,0.0414,0.0326,0.6045,0.2845,0.037
+3374,puedes decirme me gustaria fijar 1.5 de agua como meta y nada más,guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.6614,0.0504,0.1075,0.1521,0.6614,0.0286
+3377,"perdona hola, que tal tu dia oye",ninguna,test,"hola, que tal tu dia",ninguna,0.9441,0.0135,0.0139,0.0158,0.0127,0.9441
+3378,"mira me siento triste, que hago eh",ninguna,test,"me siento triste, que hago",ninguna,0.9822,0.0055,0.0051,0.0044,0.0028,0.9822
+3386,"hola, quiero ver como estuve de sueño este mes para saber cómo voy",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.54,0.0977,0.54,0.0537,0.2542,0.0544
+3387,oye podrias mostrarme cuanto alimentación registre ayer cuando puedas,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9522,0.0088,0.9522,0.0175,0.0037,0.0178
+3407,dime podrias decirme mis metas vigentes,consultar_metas_activas,test,podrias decirme mis metas vigentes,consultar_metas_activas,0.8629,0.04,0.0426,0.8629,0.0211,0.0335
+3417,hola como me puedo relajar del estres por favor,ninguna,test,como me puedo relajar del estres,ninguna,0.7838,0.0495,0.1161,0.0213,0.0293,0.7838
+3426,disculpa que es la inteligencia artificial,ninguna,test,que es la inteligencia artificial,ninguna,0.9224,0.0373,0.0101,0.0227,0.0075,0.9224
+3430,dime hazme un repaso de mis datos de comidas,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7121,0.0594,0.7121,0.0843,0.0672,0.0771
+3437,che me puedes analizar como viene mi actividad física y nada más,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6544,0.6544,0.1273,0.0667,0.0725,0.0792
+3438,"puedes decirme que valor debo alcanzar en comida segun mis metas, ¿va?",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9462,0.014,0.0169,0.9462,0.0132,0.0098
+3442,quiero saber recordarme cual es el objetivo que tengo de hidratación y nada más,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9608,0.0109,0.0065,0.9608,0.0121,0.0097
+3455,"mira me siento triste, que hago gracias",ninguna,test,"me siento triste, que hago",ninguna,0.9705,0.0086,0.0088,0.0075,0.0046,0.9705
+3459,necesito saber cuales son los objetivos que tengo cargados cuando puedas,consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.978,0.0064,0.0049,0.978,0.0046,0.0061
+3469,me ayudas con esto: a partir de ahora mi meta de sueño sera 8 para saber cómo voy,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.8951,0.0269,0.023,0.0509,0.8951,0.0041
+3475,hazme un analisis de la evolucion de mi comida para saber cómo voy,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5707,0.5707,0.2114,0.0721,0.1018,0.0441
+3479,"perdona me siento triste, que hago amigo",ninguna,test,"me siento triste, que hago",ninguna,0.9867,0.004,0.0039,0.0033,0.0022,0.9867
+3488,quiero saber actualizame el objetivo de comidas a 3 para saber cómo voy,guardar_meta,test,actualizame el objetivo de {habito} a {n},guardar_meta,0.848,0.0303,0.0221,0.0944,0.848,0.0053
+3495,quiero saber a partir de ahora mi meta de sueño sera 7.5 gracias,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9792,0.0038,0.0032,0.0105,0.9792,0.0033
+3499,"me ayudas con esto: me gustaria fijar 8 de horas de sueño como meta, ¿va?",guardar_meta,test,me gustaria fijar {n} de {habito} como meta,guardar_meta,0.4749,0.1055,0.2053,0.1881,0.4749,0.0262
+3501,"hola, anota que mi nueva meta de agua es 3 cuando puedas",guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.4968,0.038,0.0322,0.3993,0.4968,0.0338
+3504,"hola, me puedes analizar como viene mi comida cuando puedas",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6199,0.6199,0.1393,0.0518,0.0998,0.0892
+3507,cuéntame detectame patrones raros en mi alimentación para saber cómo voy,analizar_patron_cumplimiento,test,detectame patrones raros en mi {habito},analizar_patron_cumplimiento,0.8562,0.8562,0.06,0.0398,0.0308,0.0131
+3509,me ayudas con esto: quiero saber si tengo una tendencia fea en actividad física,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8737,0.8737,0.0178,0.0588,0.032,0.0177
+3511,puedes decirme me puedes analizar como viene mi agua y nada más,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6313,0.6313,0.1309,0.0564,0.1146,0.0668
+3527,puedes decirme hazme un repaso de mis datos de horas de sueño y nada más,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.665,0.0796,0.665,0.112,0.1001,0.0433
+3528,necesito un resumen de mi litros de agua de la semana cuando puedas,consultar_historial,test,necesito un resumen de mi {habito} de la semana,consultar_historial,0.8102,0.0541,0.8102,0.0267,0.0893,0.0197
+3530,"hola, a partir de ahora mi meta de comida sera 4",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9579,0.007,0.0065,0.0194,0.9579,0.0093
+3537,disculpa cual es la capital de Francia,ninguna,test,cual es la capital de Francia,ninguna,0.8062,0.0367,0.0165,0.1339,0.0067,0.8062
+3538,buenas cual es la capital de Francia pues,ninguna,test,cual es la capital de Francia,ninguna,0.8856,0.0219,0.0098,0.0783,0.0043,0.8856
+3539,"dime quiero saber si tengo una tendencia fea en actividad física, ¿va?",analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8832,0.8832,0.0121,0.0645,0.0215,0.0187
+3542,"hola, recordarme cual es el objetivo que tengo de horas de sueño para saber cómo voy",consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.956,0.0116,0.0085,0.956,0.015,0.0088
+3546,"dime quiero ver como estuve de ejercicio este mes, ¿va?",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.445,0.0956,0.445,0.0406,0.3489,0.0699
+3554,"hola, cuales son los objetivos que tengo cargados cuando puedas",consultar_metas_activas,test,cuales son los objetivos que tengo cargados,consultar_metas_activas,0.9707,0.0066,0.0034,0.9707,0.0049,0.0143
+3558,"dime che, que tal viene mi agua en los ultimos 5 dias, ¿va?",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5649,0.2605,0.5649,0.036,0.0586,0.08
+3568,necesito saber fijate si mi horas de sueño viene en picada gracias,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.704,0.704,0.1182,0.0472,0.1055,0.0252
+3577,"tengo dolor de estomago, que puedo tomar por favor",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.7921,0.0396,0.0296,0.079,0.0597,0.7921
+3578,fijate si mi agua viene en picada gracias,analizar_patron_cumplimiento,test,fijate si mi {habito} viene en picada,analizar_patron_cumplimiento,0.8407,0.8407,0.0357,0.0208,0.0453,0.0575
+3584,puedes decirme consulta que meta tengo para sueño gracias,consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.8169,0.0407,0.024,0.8169,0.0661,0.0522
+3589,che hazme un repaso de mis datos de hidratación,consultar_historial,test,hazme un repaso de mis datos de {habito},consultar_historial,0.7242,0.0456,0.7242,0.0841,0.0302,0.1159
+3591,"me ayudas con esto: registra 8 como objetivo de horas de sueño, ¿va?",guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.4378,0.0545,0.3009,0.1897,0.4378,0.0171
+3592,"me ayudas con esto: me puedes analizar como viene mi litros de agua, ¿va?",analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6139,0.6139,0.1229,0.0572,0.1779,0.028
+3594,"me ayudas con esto: quiero ver como estuve de actividad física este mes, ¿va?",consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.5405,0.1338,0.5405,0.0768,0.2083,0.0407
+3597,"dime a partir de ahora mi meta de alimentación sera 3, ¿va?",guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.871,0.0245,0.0187,0.0729,0.871,0.013
+3599,quiero saber podrias mostrarme cuanto entrenamiento registre ayer para saber cómo voy,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9409,0.0166,0.9409,0.0261,0.0096,0.0067
+3603,perdona dime un dato curioso,ninguna,test,dime un dato curioso,ninguna,0.8992,0.0357,0.0323,0.0194,0.0135,0.8992
+3620,me puedes analizar como viene mi horas de sueño cuando puedas,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.5823,0.5823,0.1627,0.0533,0.1566,0.045
+3637,"hola, consulta que meta tengo para descanso cuando puedas",consultar_metas_activas,test,consulta que meta tengo para {habito},consultar_metas_activas,0.828,0.0494,0.0303,0.828,0.0558,0.0365
+3649,perdona que es la inteligencia artificial gracias,ninguna,test,que es la inteligencia artificial,ninguna,0.9284,0.0317,0.0103,0.0224,0.0072,0.9284
+3654,que es la inteligencia artificial eh,ninguna,test,que es la inteligencia artificial,ninguna,0.8729,0.0672,0.0123,0.0384,0.0093,0.8729
+3657,"hola, registra 3.5 como objetivo de hidratación gracias",guardar_meta,test,registra {n} como objetivo de {habito},guardar_meta,0.4286,0.0378,0.2834,0.1652,0.4286,0.085
+3658,necesito saber a partir de ahora mi meta de comida sera 5 y nada más,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9249,0.0128,0.0178,0.0403,0.9249,0.0041
+3665,me ayudas con esto: anota que mi nueva meta de ejercicio es 75 gracias,guardar_meta,test,anota que mi nueva meta de {habito} es {n},guardar_meta,0.5756,0.0671,0.0518,0.2434,0.5756,0.0622
+3666,che podrias mostrarme cuanto hidratación registre ayer para saber cómo voy,consultar_historial,test,podrias mostrarme cuanto {habito} registre ayer,consultar_historial,0.9627,0.0094,0.9627,0.0184,0.0028,0.0067
+3673,me ayudas con esto: quiero cambiar el objetivo de sueño a 9 y nada más,guardar_meta,test,quiero cambiar el objetivo de {habito} a {n},guardar_meta,0.8238,0.0471,0.0286,0.0871,0.8238,0.0134
+3681,oye hazme un analisis de la evolucion de mi actividad física para saber cómo voy,analizar_patron_cumplimiento,test,hazme un analisis de la evolucion de mi {habito},analizar_patron_cumplimiento,0.5251,0.5251,0.2163,0.1079,0.0929,0.0578
+3688,oye recordarme cual es el objetivo que tengo de ejercicio,consultar_metas_activas,test,recordarme cual es el objetivo que tengo de {habito},consultar_metas_activas,0.9466,0.0046,0.0027,0.9466,0.011,0.0351
+3691,"hola, que valor debo alcanzar en agua segun mis metas cuando puedas",consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9636,0.0078,0.0099,0.9636,0.0095,0.0091
+3694,"dime che, que tal viene mi litros de agua en los ultimos 5 dias cuando puedas",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.5864,0.2327,0.5864,0.041,0.1089,0.031
+3700,"tengo dolor de estomago, que puedo tomar amigo",ninguna,test,"tengo dolor de estomago, que puedo tomar",ninguna,0.8881,0.02,0.0163,0.0415,0.0341,0.8881
+3709,puedes decirme a partir de ahora mi meta de sueño sera 9 gracias,guardar_meta,test,a partir de ahora mi meta de {habito} sera {n},guardar_meta,0.9404,0.0099,0.0106,0.0291,0.9404,0.01
+3732,disculpa como me puedo relajar del estres gracias,ninguna,test,como me puedo relajar del estres,ninguna,0.8904,0.023,0.0559,0.0131,0.0175,0.8904
+3734,puedes decirme me puedes analizar como viene mi agua para saber cómo voy,analizar_patron_cumplimiento,test,me puedes analizar como viene mi {habito},analizar_patron_cumplimiento,0.6321,0.6321,0.1465,0.0662,0.1148,0.0404
+3737,buenas recomiendame una serie oye,ninguna,test,recomiendame una serie,ninguna,0.9568,0.018,0.0111,0.0069,0.0072,0.9568
+3740,che quiero ver como estuve de agua este mes para saber cómo voy,consultar_historial,test,quiero ver como estuve de {habito} este mes,consultar_historial,0.513,0.0924,0.513,0.0542,0.2752,0.0652
+3745,quiero saber si tengo una tendencia fea en alimentación gracias,analizar_patron_cumplimiento,test,quiero saber si tengo una tendencia fea en {habito},analizar_patron_cumplimiento,0.8506,0.8506,0.0145,0.0536,0.0221,0.0592
+3747,necesito saber que valor debo alcanzar en comidas segun mis metas,consultar_metas_activas,test,que valor debo alcanzar en {habito} segun mis metas,consultar_metas_activas,0.9656,0.0074,0.0119,0.9656,0.009,0.006
+3748,"quiero saber che, que tal viene mi comidas en los ultimos 14 dias cuando puedas",consultar_historial,test,"che, que tal viene mi {habito} en los ultimos {dias} dias",consultar_historial,0.6289,0.1872,0.6289,0.031,0.1126,0.0403

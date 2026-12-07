@@ -19,6 +19,7 @@ from anthropic import Anthropic
 
 from database import guardar_recomendaciones, obtener_perfil_usuario
 from personalidad import mensaje_recomendacion
+from recommender import rank_habits
 from tools import consultar_historial, consultar_metas_activas
 
 MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")
@@ -76,24 +77,42 @@ def generar_recomendaciones(id_usuario: str) -> list[dict]:
     historial = consultar_historial(id_usuario, dias=7)
     metas = consultar_metas_activas(id_usuario)
 
+    # RF-DL-03: ranking de hábitos según el modelo two-tower + MLP.
+    # Si los artefactos no están disponibles devuelve [] y el flujo sigue
+    # exactamente como antes (el modelo es un prior, no un requisito).
+    ranking = rank_habits(id_usuario)
+
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if api_key:
         try:
-            return _generar_con_claude(api_key, perfil, historial, metas, id_usuario)
+            return _generar_con_claude(api_key, perfil, historial, metas, id_usuario, ranking)
         except Exception:
             pass  # cae al respaldo de personalidad
 
-    return _generar_respaldo(perfil, historial, metas, id_usuario)
+    return _generar_respaldo(perfil, historial, metas, id_usuario, ranking)
 
 
-def _generar_con_claude(api_key, perfil, historial, metas, id_usuario) -> list[dict]:
+def _resumen_ranking(ranking: list[dict]) -> str:
+    """Convierte el score del modelo en una línea legible para el prompt."""
+    if not ranking:
+        return "No disponible (el modelo de ranking no cargó)."
+    orden = ", ".join(
+        f"{r['habito']} ({r['probabilidad']:.2f})" for r in ranking
+    )
+    return f"Prioridad estimada por el modelo RF-DL-03, de mayor a menor: {orden}."
+
+
+def _generar_con_claude(api_key, perfil, historial, metas, id_usuario, ranking=None) -> list[dict]:
     client = Anthropic(api_key=api_key)
 
     prompt = (
         f"Perfil del usuario: {perfil}\n"
         f"Historial últimos 7 días: {historial}\n"
-        f"Metas activas: {metas}\n\n"
+        f"Metas activas: {metas}\n"
+        f"{_resumen_ranking(ranking or [])}\n\n"
         "Basándote en esto, generá recomendaciones personalizadas de hábitos saludables.\n"
+        "Cuando el modelo de ranking proponga un orden, respetá ese orden de prioridad\n"
+        "salvo que el historial muestre una razón fuerte para cambiarlo.\n"
         f"Tono obligatorio: cálido y cercano, y CADA recomendación debe citar un dato concreto "
         f"del historial. Ejemplo de estilo: {_EJEMPLO_TONO}"
     )
@@ -113,10 +132,13 @@ def _generar_con_claude(api_key, perfil, historial, metas, id_usuario) -> list[d
     return recomendaciones
 
 
-def _generar_respaldo(perfil, historial, metas, id_usuario) -> list[dict]:
+def _generar_respaldo(perfil, historial, metas, id_usuario, ranking=None) -> list[dict]:
     """
     Recomendaciones con la voz de personalidad.py, construidas con los
     datos reales del historial. Usada cuando Claude no está disponible.
+
+    Si el modelo RF-DL-03 está cargado, el orden de los hábitos lo decide
+    su probabilidad estimada; si no, se usa el déficit contra la meta.
     """
     nombre = (perfil.get("nombre") or "amigo").split()[0]
     regs = historial.get("registros", [])
@@ -127,28 +149,38 @@ def _generar_respaldo(perfil, historial, metas, id_usuario) -> list[dict]:
         return round(sum(vals) / len(vals), 2) if vals else None
 
     datos = {
-        "agua":      (prom("agua_litros"), "agua_litros"),
-        "ejercicio": (prom("minutos_ejercicio"), "minutos_ejercicio"),
-        "sueno":     (prom("horas_sueno"), "horas_sueno"),
+        "agua":      (prom("agua_litros"), "L"),
+        "ejercicio": (prom("minutos_ejercicio"), "min"),
+        "sueno":     (prom("horas_sueno"), "h"),
+        "comida":    (prom("comidas_realizadas"), "comidas"),
     }
 
-    recs = []
-    # prioriza el hábito con peor desempeño contra su meta
-    huecos = []
-    for hab, (promedio, _col) in datos.items():
-        meta = metas_dict.get(habito_a_meta(hab))
-        if promedio is not None and meta:
-            huecos.append((promedio / meta, hab, promedio))
-    huecos.sort()
+    # Orden: ranking del modelo si existe; si no, déficit contra la meta.
+    orden = [r["habito"] for r in (ranking or []) if r.get("habito") in datos]
+    if not orden:
+        huecos = []
+        for hab, (promedio, _unidad) in datos.items():
+            meta = metas_dict.get(habito_a_meta(hab))
+            if promedio is not None and meta:
+                huecos.append((promedio / meta, hab))
+        huecos.sort()
+        orden = [hab for _ratio, hab in huecos]
 
-    for _ratio, hab, promedio in huecos[:3]:
-        unidad = {"agua": "L", "ejercicio": "min", "sueno": "h"}[hab]
-        dato = f"un promedio de {promedio} {unidad} esta semana"
+    recs = []
+    for hab in orden:
+        promedio, unidad = datos[hab]
+        if promedio is None:
+            continue
+        dato = f"un promedio de {promedio} {unidad}".strip()
         recs.append({
-            "tipo_habito": hab if hab != "sueno" else "sueno",
-            "descripcion": mensaje_recomendacion(hab, nombre=nombre, dato=dato,
-                                                 meta=f"{metas_dict.get(habito_a_meta(hab))} {unidad}"),
+            "tipo_habito": hab,
+            "descripcion": mensaje_recomendacion(
+                habito_a_template(hab), nombre=nombre, dato=dato,
+                meta=f"{metas_dict.get(habito_a_meta(hab), '')} {unidad}".strip(),
+            ),
         })
+        if len(recs) == 3:
+            break
 
     if not recs:  # usuario sin historial: consejo general con voz propia
         recs = [
@@ -163,5 +195,10 @@ def _generar_respaldo(perfil, historial, metas, id_usuario) -> list[dict]:
 
 
 def habito_a_meta(hab: str) -> str:
-    """Las claves de metas coinciden con los hábitos de personalidad."""
-    return "sueno" if hab == "sueno" else hab
+    """El modelo usa 'comida'; la tabla de metas usa 'comidas'."""
+    return {"comida": "comidas"}.get(hab, hab)
+
+
+def habito_a_template(hab: str) -> str:
+    """Las plantillas de personalidad usan 'comidas' en plural."""
+    return {"comida": "comidas"}.get(hab, hab)

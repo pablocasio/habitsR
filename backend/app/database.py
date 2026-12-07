@@ -539,6 +539,19 @@ def marcar_recomendacion_aplicada(id_recomendacion: int):
     conn.close()
 
 
+def marcar_recomendacion_ignorada(id_recomendacion: int):
+    """Feedback negativo explícito: el usuario vio la recomendación y no la aplicó.
+    Es la etiqueta que permitiría reentrenar el recomendador con datos reales."""
+    conn = get_connection()
+    cur = conn.cursor()
+    cur.execute(
+        "UPDATE recomendaciones SET estado_aplicacion = 'ignorada' WHERE id_recomendacion = ?",
+        (id_recomendacion,),
+    )
+    conn.commit()
+    conn.close()
+
+
 def guardar_analisis_foto_comida(id_usuario: str, analisis: dict):
     conn = get_connection()
     cur = conn.cursor()

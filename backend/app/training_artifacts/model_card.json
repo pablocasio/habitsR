@@ -1,0 +1,51 @@
+{
+  "nombre": "AgentSync Recommender RF-DL-03",
+  "version": "1.0.0",
+  "tipo": "Two-Tower + ranking MLP",
+  "tarea": "Rankear hábitos candidatos (agua, ejercicio, sueño, comida) y estimar probabilidad de que el usuario aplique la recomendación.",
+  "datos": {
+    "origen": "Sintético reproducible generado por training/generate_dataset.py",
+    "usuarios": 400,
+    "filas": 36800,
+    "semilla": 42,
+    "split": "temporal: días 8-21 train, 22-26 val, 27-30 test",
+    "advertencia": "No son datos reales de usuarios. El informe debe declararlo así. No se usó Food-101 ni ningún dataset público para este modelo."
+  },
+  "metricas_test": {
+    "n": 4800,
+    "positivos_reales": 3046,
+    "tasa_positiva_real": 0.6346,
+    "tasa_positiva_predicha": 0.5831,
+    "bce": 0.3325,
+    "brier": 0.1063,
+    "auc_roc": 0.9322,
+    "accuracy": 0.8452,
+    "precision": 0.9114,
+    "recall": 0.8375,
+    "f1": 0.8729,
+    "precision_at_3": 0.6346,
+    "ndcg_at_3": 0.925,
+    "matriz_confusion": [
+      [
+        1506,
+        248
+      ],
+      [
+        495,
+        2551
+      ]
+    ]
+  },
+  "metricas_ranking": {
+    "precision_at_3": 0.6654,
+    "ndcg_at_3": 0.9192,
+    "auc_roc": 0.9412
+  },
+  "limitaciones": [
+    "El dataset es sintético; las métricas demuestran el pipeline, no el rendimiento en producción.",
+    "Con usuarios reales haría falta recolectar feedback aplicada/ignorada durante varias semanas.",
+    "El modelo rankea 4 hábitos; no genera el texto de la recomendación (eso lo hace el LLM).",
+    "No se debe presentar como un modelo entrenado con datos reales de salud."
+  ],
+  "uso": "app/recommender.py carga estos artefactos y expone rank_habits(). recommendations.py usa el ranking como prioridad para el LLM."
+}

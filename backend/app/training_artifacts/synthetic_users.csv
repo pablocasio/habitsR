@@ -1,0 +1,401 @@
+id_usuario,username,nombre,genero,edad,rutina,dieta,objetivo,peso,altura,horas_sueno_objetivo,alergias,nivel_estres,horario_ejercicio,tipo_ejercicio,experiencia_ejercicio,comidas_por_dia
+synth-0001,synth-0001,Usuario Sintético 0001,masculino,27,Activa,balanceada,mantener,62.4,1.74,7.3,,1,noche,mixto,intermedio,4
+synth-0002,synth-0002,Usuario Sintético 0002,masculino,24,Muy activa,balanceada,mantener,66.5,1.8,7.4,,3,noche,cardio,intermedio,4
+synth-0003,synth-0003,Usuario Sintético 0003,femenino,53,Sedentaria,vegetariana,perder_peso,85.4,1.58,7.1,,7,mañana,ninguno,intermedio,5
+synth-0004,synth-0004,Usuario Sintético 0004,masculino,35,Sedentaria,alta_proteina,perder_peso,63.9,1.77,7.7,,8,tarde,cardio,principiante,5
+synth-0005,synth-0005,Usuario Sintético 0005,masculino,40,Activa,balanceada,perder_peso,74.2,1.69,7.1,,8,tarde,mixto,intermedio,3
+synth-0006,synth-0006,Usuario Sintético 0006,masculino,24,Muy activa,alta_proteina,mantener,87.5,1.7,8.1,,4,mañana,fuerza,principiante,4
+synth-0007,synth-0007,Usuario Sintético 0007,masculino,42,Sedentaria,balanceada,perder_peso,85.5,1.71,7.8,,8,tarde,fuerza,intermedio,3
+synth-0008,synth-0008,Usuario Sintético 0008,masculino,26,Sedentaria,vegetariana,perder_peso,86.0,1.72,7.4,,3,mañana,ninguno,avanzado,3
+synth-0009,synth-0009,Usuario Sintético 0009,masculino,30,Activa,alta_proteina,mejorar_sueno,86.9,1.66,7.4,,8,mañana,cardio,principiante,3
+synth-0010,synth-0010,Usuario Sintético 0010,masculino,22,Sedentaria,balanceada,ganar_musculo,71.6,1.75,8.6,,4,tarde,mixto,principiante,4
+synth-0011,synth-0011,Usuario Sintético 0011,femenino,26,Sedentaria,balanceada,ganar_musculo,57.6,1.55,7.2,,6,noche,ninguno,intermedio,4
+synth-0012,synth-0012,Usuario Sintético 0012,femenino,34,Activa,balanceada,mantener,68.1,1.54,7.7,,6,tarde,fuerza,principiante,4
+synth-0013,synth-0013,Usuario Sintético 0013,masculino,33,Muy activa,baja_carbohidratos,mantener,72.2,1.73,8.7,,2,mañana,ninguno,principiante,5
+synth-0014,synth-0014,Usuario Sintético 0014,masculino,54,Muy activa,balanceada,ganar_musculo,67.2,1.8,7.4,,7,mañana,mixto,principiante,3
+synth-0015,synth-0015,Usuario Sintético 0015,masculino,58,Activa,baja_carbohidratos,ganar_musculo,76.6,1.75,8.4,,9,mañana,mixto,intermedio,3
+synth-0016,synth-0016,Usuario Sintético 0016,femenino,55,Sedentaria,baja_carbohidratos,perder_peso,81.2,1.6,8.5,,8,mañana,cardio,intermedio,3
+synth-0017,synth-0017,Usuario Sintético 0017,femenino,26,Activa,vegetariana,mejorar_sueno,64.9,1.66,6.1,,3,mañana,ninguno,intermedio,3
+synth-0018,synth-0018,Usuario Sintético 0018,femenino,42,Muy activa,alta_proteina,mantener,68.9,1.58,8.2,,10,mañana,ninguno,avanzado,3
+synth-0019,synth-0019,Usuario Sintético 0019,femenino,52,Activa,vegetariana,perder_peso,66.3,1.79,8.8,,2,tarde,fuerza,principiante,3
+synth-0020,synth-0020,Usuario Sintético 0020,femenino,62,Activa,alta_proteina,perder_peso,62.4,1.54,9.0,,10,tarde,mixto,intermedio,5
+synth-0021,synth-0021,Usuario Sintético 0021,femenino,65,Muy activa,vegetariana,mejorar_sueno,82.4,1.81,6.7,,8,mañana,cardio,principiante,4
+synth-0022,synth-0022,Usuario Sintético 0022,femenino,46,Activa,balanceada,mejorar_sueno,50.3,1.59,7.7,,8,tarde,cardio,principiante,3
+synth-0023,synth-0023,Usuario Sintético 0023,masculino,43,Activa,vegetariana,perder_peso,76.8,1.9,8.6,,1,tarde,mixto,principiante,5
+synth-0024,synth-0024,Usuario Sintético 0024,femenino,37,Activa,balanceada,mantener,73.3,1.64,7.2,,3,tarde,mixto,principiante,5
+synth-0025,synth-0025,Usuario Sintético 0025,femenino,55,Sedentaria,vegetariana,ganar_musculo,65.8,1.63,7.2,,4,mañana,mixto,principiante,4
+synth-0026,synth-0026,Usuario Sintético 0026,femenino,40,Muy activa,balanceada,perder_peso,77.0,1.65,8.3,,9,tarde,fuerza,intermedio,4
+synth-0027,synth-0027,Usuario Sintético 0027,masculino,19,Sedentaria,alta_proteina,ganar_musculo,87.4,1.71,8.3,,3,noche,cardio,principiante,4
+synth-0028,synth-0028,Usuario Sintético 0028,masculino,22,Activa,alta_proteina,mejorar_sueno,69.6,1.65,6.6,,1,mañana,fuerza,intermedio,3
+synth-0029,synth-0029,Usuario Sintético 0029,masculino,62,Sedentaria,vegetariana,ganar_musculo,97.4,1.56,7.1,,8,tarde,fuerza,principiante,5
+synth-0030,synth-0030,Usuario Sintético 0030,masculino,23,Sedentaria,alta_proteina,mantener,80.8,1.75,7.4,,8,noche,cardio,principiante,4
+synth-0031,synth-0031,Usuario Sintético 0031,masculino,35,Sedentaria,alta_proteina,ganar_musculo,88.1,1.73,8.4,,8,noche,fuerza,intermedio,3
+synth-0032,synth-0032,Usuario Sintético 0032,femenino,52,Sedentaria,vegetariana,perder_peso,77.1,1.5,6.4,,5,noche,fuerza,intermedio,3
+synth-0033,synth-0033,Usuario Sintético 0033,femenino,55,Sedentaria,baja_carbohidratos,perder_peso,71.0,1.62,8.0,,9,mañana,mixto,intermedio,5
+synth-0034,synth-0034,Usuario Sintético 0034,femenino,61,Muy activa,baja_carbohidratos,perder_peso,62.8,1.67,6.6,,9,mañana,fuerza,intermedio,4
+synth-0035,synth-0035,Usuario Sintético 0035,masculino,39,Activa,alta_proteina,mejorar_sueno,68.8,1.84,7.6,,1,mañana,fuerza,principiante,3
+synth-0036,synth-0036,Usuario Sintético 0036,femenino,58,Sedentaria,baja_carbohidratos,mantener,53.6,1.64,6.2,,3,mañana,fuerza,avanzado,5
+synth-0037,synth-0037,Usuario Sintético 0037,masculino,39,Muy activa,alta_proteina,ganar_musculo,93.8,1.7,6.5,,2,mañana,fuerza,intermedio,4
+synth-0038,synth-0038,Usuario Sintético 0038,femenino,51,Activa,vegetariana,ganar_musculo,65.6,1.69,7.7,,7,tarde,ninguno,principiante,4
+synth-0039,synth-0039,Usuario Sintético 0039,femenino,40,Activa,balanceada,mantener,75.1,1.54,7.7,,5,mañana,ninguno,intermedio,4
+synth-0040,synth-0040,Usuario Sintético 0040,femenino,51,Activa,balanceada,ganar_musculo,66.2,1.71,7.9,,6,tarde,fuerza,principiante,5
+synth-0041,synth-0041,Usuario Sintético 0041,femenino,59,Activa,vegetariana,mantener,67.7,1.59,7.8,,9,mañana,ninguno,intermedio,4
+synth-0042,synth-0042,Usuario Sintético 0042,masculino,26,Sedentaria,balanceada,mejorar_sueno,60.0,1.55,9.2,,6,tarde,ninguno,intermedio,5
+synth-0043,synth-0043,Usuario Sintético 0043,femenino,54,Muy activa,alta_proteina,ganar_musculo,70.7,1.56,8.1,,6,noche,ninguno,principiante,5
+synth-0044,synth-0044,Usuario Sintético 0044,masculino,65,Sedentaria,balanceada,ganar_musculo,81.1,1.86,6.8,,10,mañana,ninguno,principiante,3
+synth-0045,synth-0045,Usuario Sintético 0045,femenino,30,Sedentaria,vegetariana,ganar_musculo,55.7,1.63,7.4,,3,mañana,fuerza,intermedio,4
+synth-0046,synth-0046,Usuario Sintético 0046,masculino,50,Sedentaria,alta_proteina,perder_peso,102.4,1.72,7.0,,5,tarde,fuerza,intermedio,5
+synth-0047,synth-0047,Usuario Sintético 0047,masculino,36,Sedentaria,balanceada,perder_peso,88.8,1.79,7.4,,2,tarde,mixto,principiante,4
+synth-0048,synth-0048,Usuario Sintético 0048,otro,62,Muy activa,alta_proteina,perder_peso,86.0,1.78,7.8,,10,tarde,fuerza,avanzado,5
+synth-0049,synth-0049,Usuario Sintético 0049,masculino,64,Sedentaria,alta_proteina,perder_peso,97.3,1.63,7.7,,7,mañana,cardio,principiante,5
+synth-0050,synth-0050,Usuario Sintético 0050,femenino,53,Muy activa,vegetariana,mantener,46.3,1.65,8.4,,1,noche,mixto,intermedio,5
+synth-0051,synth-0051,Usuario Sintético 0051,femenino,62,Sedentaria,balanceada,perder_peso,49.8,1.64,6.9,,7,mañana,ninguno,intermedio,5
+synth-0052,synth-0052,Usuario Sintético 0052,masculino,53,Muy activa,balanceada,mejorar_sueno,83.7,1.69,8.5,,7,mañana,fuerza,avanzado,5
+synth-0053,synth-0053,Usuario Sintético 0053,femenino,44,Muy activa,vegetariana,perder_peso,52.9,1.65,7.9,,9,mañana,cardio,principiante,4
+synth-0054,synth-0054,Usuario Sintético 0054,masculino,52,Activa,vegetariana,perder_peso,57.2,1.74,8.8,,5,mañana,mixto,principiante,5
+synth-0055,synth-0055,Usuario Sintético 0055,femenino,39,Sedentaria,vegetariana,perder_peso,47.1,1.61,6.9,,5,mañana,fuerza,avanzado,5
+synth-0056,synth-0056,Usuario Sintético 0056,masculino,31,Sedentaria,alta_proteina,ganar_musculo,69.4,1.62,7.7,,3,tarde,fuerza,intermedio,3
+synth-0057,synth-0057,Usuario Sintético 0057,otro,46,Muy activa,balanceada,mantener,64.8,1.64,8.1,,7,tarde,cardio,principiante,3
+synth-0058,synth-0058,Usuario Sintético 0058,femenino,22,Sedentaria,baja_carbohidratos,perder_peso,42.0,1.54,7.4,,10,mañana,ninguno,principiante,4
+synth-0059,synth-0059,Usuario Sintético 0059,femenino,41,Activa,alta_proteina,perder_peso,70.5,1.61,8.0,,4,tarde,cardio,principiante,4
+synth-0060,synth-0060,Usuario Sintético 0060,femenino,59,Sedentaria,alta_proteina,ganar_musculo,75.3,1.45,6.9,,10,noche,mixto,principiante,4
+synth-0061,synth-0061,Usuario Sintético 0061,femenino,33,Activa,alta_proteina,ganar_musculo,66.8,1.62,8.0,,2,mañana,ninguno,intermedio,5
+synth-0062,synth-0062,Usuario Sintético 0062,masculino,19,Muy activa,alta_proteina,mantener,99.6,1.77,6.9,,9,tarde,ninguno,intermedio,5
+synth-0063,synth-0063,Usuario Sintético 0063,femenino,44,Sedentaria,balanceada,mejorar_sueno,68.4,1.7,7.9,,8,mañana,mixto,principiante,4
+synth-0064,synth-0064,Usuario Sintético 0064,masculino,33,Activa,alta_proteina,perder_peso,94.3,1.75,7.5,,2,mañana,fuerza,intermedio,4
+synth-0065,synth-0065,Usuario Sintético 0065,otro,45,Sedentaria,balanceada,mejorar_sueno,70.1,1.7,7.5,,6,mañana,ninguno,intermedio,4
+synth-0066,synth-0066,Usuario Sintético 0066,femenino,43,Activa,alta_proteina,perder_peso,74.0,1.68,7.5,,9,mañana,mixto,intermedio,5
+synth-0067,synth-0067,Usuario Sintético 0067,otro,25,Sedentaria,vegetariana,mantener,72.6,1.66,7.1,,5,noche,fuerza,principiante,4
+synth-0068,synth-0068,Usuario Sintético 0068,femenino,42,Activa,balanceada,mantener,78.4,1.53,6.2,,4,tarde,mixto,intermedio,4
+synth-0069,synth-0069,Usuario Sintético 0069,femenino,55,Sedentaria,alta_proteina,mantener,56.5,1.55,7.3,,10,noche,fuerza,principiante,3
+synth-0070,synth-0070,Usuario Sintético 0070,femenino,27,Activa,baja_carbohidratos,mantener,95.8,1.67,8.2,,4,mañana,cardio,principiante,4
+synth-0071,synth-0071,Usuario Sintético 0071,masculino,20,Sedentaria,balanceada,ganar_musculo,86.0,1.65,6.5,,4,mañana,ninguno,principiante,4
+synth-0072,synth-0072,Usuario Sintético 0072,femenino,54,Sedentaria,vegetariana,ganar_musculo,53.9,1.66,6.2,,3,mañana,cardio,intermedio,4
+synth-0073,synth-0073,Usuario Sintético 0073,otro,35,Muy activa,baja_carbohidratos,mejorar_sueno,56.9,1.7,8.4,,10,tarde,mixto,intermedio,3
+synth-0074,synth-0074,Usuario Sintético 0074,masculino,44,Activa,balanceada,perder_peso,69.9,1.66,6.4,,8,tarde,ninguno,principiante,3
+synth-0075,synth-0075,Usuario Sintético 0075,femenino,36,Activa,balanceada,mejorar_sueno,53.2,1.56,7.8,,3,noche,mixto,avanzado,3
+synth-0076,synth-0076,Usuario Sintético 0076,femenino,39,Activa,vegetariana,perder_peso,60.8,1.55,7.1,,1,tarde,cardio,intermedio,5
+synth-0077,synth-0077,Usuario Sintético 0077,masculino,22,Sedentaria,balanceada,ganar_musculo,97.8,1.75,7.9,,5,mañana,ninguno,avanzado,5
+synth-0078,synth-0078,Usuario Sintético 0078,femenino,27,Activa,vegetariana,perder_peso,60.4,1.63,7.8,,9,mañana,cardio,avanzado,5
+synth-0079,synth-0079,Usuario Sintético 0079,masculino,49,Activa,balanceada,ganar_musculo,78.0,1.76,8.6,,7,mañana,cardio,avanzado,3
+synth-0080,synth-0080,Usuario Sintético 0080,femenino,62,Activa,balanceada,perder_peso,61.2,1.6,7.9,,5,tarde,cardio,intermedio,4
+synth-0081,synth-0081,Usuario Sintético 0081,femenino,44,Activa,vegetariana,mantener,71.4,1.64,7.9,,2,noche,mixto,intermedio,5
+synth-0082,synth-0082,Usuario Sintético 0082,femenino,39,Muy activa,balanceada,mantener,77.1,1.6,8.0,,9,tarde,mixto,intermedio,4
+synth-0083,synth-0083,Usuario Sintético 0083,femenino,57,Sedentaria,balanceada,ganar_musculo,70.7,1.58,8.0,,1,tarde,cardio,avanzado,3
+synth-0084,synth-0084,Usuario Sintético 0084,femenino,18,Activa,alta_proteina,perder_peso,60.6,1.65,7.7,,3,tarde,ninguno,avanzado,5
+synth-0085,synth-0085,Usuario Sintético 0085,femenino,52,Activa,balanceada,mantener,66.0,1.57,7.8,,10,tarde,fuerza,avanzado,4
+synth-0086,synth-0086,Usuario Sintético 0086,femenino,37,Muy activa,balanceada,mejorar_sueno,65.0,1.56,7.1,,9,noche,fuerza,intermedio,3
+synth-0087,synth-0087,Usuario Sintético 0087,femenino,51,Sedentaria,alta_proteina,mantener,65.5,1.64,7.6,,3,noche,fuerza,avanzado,4
+synth-0088,synth-0088,Usuario Sintético 0088,masculino,46,Muy activa,balanceada,perder_peso,95.3,1.72,6.7,,7,mañana,cardio,principiante,5
+synth-0089,synth-0089,Usuario Sintético 0089,otro,48,Sedentaria,vegetariana,ganar_musculo,68.2,1.71,7.5,,1,noche,mixto,principiante,4
+synth-0090,synth-0090,Usuario Sintético 0090,masculino,60,Activa,vegetariana,ganar_musculo,80.2,1.68,7.5,,1,noche,fuerza,principiante,5
+synth-0091,synth-0091,Usuario Sintético 0091,masculino,54,Activa,balanceada,ganar_musculo,86.4,1.62,6.9,,4,noche,ninguno,intermedio,5
+synth-0092,synth-0092,Usuario Sintético 0092,femenino,37,Activa,balanceada,mejorar_sueno,60.4,1.63,7.8,,3,tarde,mixto,principiante,3
+synth-0093,synth-0093,Usuario Sintético 0093,femenino,21,Activa,alta_proteina,mantener,55.1,1.59,7.0,,9,mañana,ninguno,intermedio,3
+synth-0094,synth-0094,Usuario Sintético 0094,femenino,22,Sedentaria,alta_proteina,ganar_musculo,44.0,1.57,8.0,,7,mañana,cardio,intermedio,5
+synth-0095,synth-0095,Usuario Sintético 0095,masculino,26,Sedentaria,baja_carbohidratos,ganar_musculo,79.3,1.73,8.5,,5,tarde,ninguno,principiante,5
+synth-0096,synth-0096,Usuario Sintético 0096,masculino,59,Sedentaria,vegetariana,mantener,99.6,1.7,6.7,,6,tarde,fuerza,intermedio,3
+synth-0097,synth-0097,Usuario Sintético 0097,femenino,24,Sedentaria,vegetariana,mantener,50.8,1.67,6.9,,6,noche,cardio,intermedio,5
+synth-0098,synth-0098,Usuario Sintético 0098,femenino,21,Activa,baja_carbohidratos,perder_peso,61.4,1.66,8.9,,4,mañana,cardio,principiante,3
+synth-0099,synth-0099,Usuario Sintético 0099,femenino,49,Activa,balanceada,perder_peso,57.3,1.56,6.9,,9,mañana,ninguno,avanzado,4
+synth-0100,synth-0100,Usuario Sintético 0100,femenino,35,Activa,balanceada,mejorar_sueno,42.0,1.53,7.5,,2,noche,ninguno,principiante,5
+synth-0101,synth-0101,Usuario Sintético 0101,masculino,61,Activa,balanceada,ganar_musculo,71.4,1.64,6.7,,9,mañana,mixto,intermedio,4
+synth-0102,synth-0102,Usuario Sintético 0102,femenino,41,Activa,balanceada,perder_peso,76.8,1.54,7.1,,6,noche,cardio,avanzado,4
+synth-0103,synth-0103,Usuario Sintético 0103,masculino,36,Sedentaria,balanceada,ganar_musculo,81.6,1.67,7.1,,5,mañana,cardio,intermedio,5
+synth-0104,synth-0104,Usuario Sintético 0104,masculino,34,Sedentaria,balanceada,ganar_musculo,76.6,1.66,8.0,,10,noche,fuerza,principiante,5
+synth-0105,synth-0105,Usuario Sintético 0105,femenino,62,Activa,vegetariana,mejorar_sueno,67.6,1.59,8.3,,7,mañana,ninguno,intermedio,3
+synth-0106,synth-0106,Usuario Sintético 0106,masculino,58,Muy activa,baja_carbohidratos,perder_peso,80.0,1.69,6.0,,5,noche,cardio,avanzado,5
+synth-0107,synth-0107,Usuario Sintético 0107,femenino,23,Activa,vegetariana,perder_peso,70.1,1.66,7.3,,2,mañana,mixto,principiante,4
+synth-0108,synth-0108,Usuario Sintético 0108,femenino,65,Activa,alta_proteina,perder_peso,69.7,1.74,7.8,,1,mañana,mixto,intermedio,3
+synth-0109,synth-0109,Usuario Sintético 0109,femenino,64,Muy activa,vegetariana,ganar_musculo,48.1,1.6,8.0,,6,tarde,ninguno,intermedio,4
+synth-0110,synth-0110,Usuario Sintético 0110,masculino,34,Muy activa,balanceada,mejorar_sueno,75.4,1.67,7.8,,2,noche,fuerza,principiante,4
+synth-0111,synth-0111,Usuario Sintético 0111,femenino,32,Muy activa,balanceada,mantener,51.1,1.63,8.8,,10,tarde,mixto,principiante,5
+synth-0112,synth-0112,Usuario Sintético 0112,femenino,25,Activa,balanceada,ganar_musculo,60.2,1.64,8.4,,2,noche,mixto,avanzado,5
+synth-0113,synth-0113,Usuario Sintético 0113,masculino,32,Activa,baja_carbohidratos,mantener,80.1,1.75,8.5,,6,mañana,ninguno,principiante,4
+synth-0114,synth-0114,Usuario Sintético 0114,masculino,51,Sedentaria,balanceada,ganar_musculo,67.0,1.68,7.1,,9,noche,ninguno,principiante,4
+synth-0115,synth-0115,Usuario Sintético 0115,femenino,45,Activa,baja_carbohidratos,ganar_musculo,62.0,1.58,7.1,,1,tarde,mixto,principiante,3
+synth-0116,synth-0116,Usuario Sintético 0116,masculino,45,Activa,vegetariana,mantener,94.4,1.66,8.2,,5,tarde,mixto,intermedio,3
+synth-0117,synth-0117,Usuario Sintético 0117,masculino,25,Sedentaria,balanceada,perder_peso,89.1,1.78,8.0,,5,tarde,fuerza,intermedio,5
+synth-0118,synth-0118,Usuario Sintético 0118,femenino,62,Activa,balanceada,ganar_musculo,75.2,1.56,6.5,,10,mañana,mixto,avanzado,3
+synth-0119,synth-0119,Usuario Sintético 0119,femenino,56,Activa,baja_carbohidratos,ganar_musculo,62.9,1.58,8.5,,9,mañana,cardio,intermedio,4
+synth-0120,synth-0120,Usuario Sintético 0120,femenino,48,Activa,baja_carbohidratos,mantener,73.9,1.61,6.5,,1,mañana,cardio,principiante,5
+synth-0121,synth-0121,Usuario Sintético 0121,femenino,45,Muy activa,alta_proteina,mantener,49.4,1.58,8.7,,2,tarde,mixto,intermedio,4
+synth-0122,synth-0122,Usuario Sintético 0122,femenino,31,Sedentaria,balanceada,perder_peso,65.8,1.57,7.1,,4,tarde,cardio,intermedio,3
+synth-0123,synth-0123,Usuario Sintético 0123,masculino,31,Activa,alta_proteina,mantener,93.9,1.76,7.4,,3,mañana,cardio,principiante,4
+synth-0124,synth-0124,Usuario Sintético 0124,femenino,36,Muy activa,balanceada,perder_peso,47.2,1.62,8.4,,1,noche,cardio,intermedio,5
+synth-0125,synth-0125,Usuario Sintético 0125,femenino,54,Activa,baja_carbohidratos,mejorar_sueno,62.3,1.46,7.9,,1,noche,mixto,principiante,4
+synth-0126,synth-0126,Usuario Sintético 0126,otro,37,Activa,alta_proteina,perder_peso,88.2,1.66,7.7,,2,noche,mixto,principiante,3
+synth-0127,synth-0127,Usuario Sintético 0127,femenino,53,Sedentaria,balanceada,ganar_musculo,58.2,1.58,6.5,,1,noche,ninguno,principiante,3
+synth-0128,synth-0128,Usuario Sintético 0128,masculino,50,Activa,balanceada,mejorar_sueno,66.7,1.68,7.6,,4,mañana,fuerza,intermedio,5
+synth-0129,synth-0129,Usuario Sintético 0129,femenino,50,Muy activa,balanceada,mantener,74.3,1.46,7.7,,1,mañana,mixto,principiante,3
+synth-0130,synth-0130,Usuario Sintético 0130,femenino,27,Muy activa,balanceada,mantener,59.4,1.51,7.4,,8,tarde,cardio,principiante,5
+synth-0131,synth-0131,Usuario Sintético 0131,masculino,64,Activa,balanceada,mejorar_sueno,93.2,1.62,7.3,,1,noche,fuerza,intermedio,4
+synth-0132,synth-0132,Usuario Sintético 0132,femenino,40,Sedentaria,balanceada,perder_peso,57.2,1.65,6.3,,10,mañana,cardio,intermedio,3
+synth-0133,synth-0133,Usuario Sintético 0133,masculino,29,Activa,balanceada,mantener,97.1,1.76,8.3,,9,mañana,mixto,intermedio,4
+synth-0134,synth-0134,Usuario Sintético 0134,masculino,32,Sedentaria,alta_proteina,mejorar_sueno,75.6,1.61,5.8,,1,tarde,cardio,intermedio,5
+synth-0135,synth-0135,Usuario Sintético 0135,masculino,56,Muy activa,balanceada,mantener,84.4,1.7,7.3,,3,tarde,mixto,avanzado,5
+synth-0136,synth-0136,Usuario Sintético 0136,femenino,27,Activa,balanceada,mejorar_sueno,75.9,1.56,7.5,,6,mañana,fuerza,avanzado,4
+synth-0137,synth-0137,Usuario Sintético 0137,femenino,29,Activa,balanceada,mejorar_sueno,67.6,1.56,7.3,,7,tarde,fuerza,principiante,4
+synth-0138,synth-0138,Usuario Sintético 0138,femenino,28,Activa,alta_proteina,ganar_musculo,72.7,1.57,7.4,,4,noche,ninguno,principiante,5
+synth-0139,synth-0139,Usuario Sintético 0139,femenino,37,Activa,alta_proteina,ganar_musculo,52.7,1.58,7.6,,1,tarde,cardio,intermedio,4
+synth-0140,synth-0140,Usuario Sintético 0140,femenino,53,Sedentaria,baja_carbohidratos,perder_peso,70.4,1.6,7.6,,3,mañana,mixto,principiante,5
+synth-0141,synth-0141,Usuario Sintético 0141,otro,22,Muy activa,balanceada,perder_peso,71.2,1.6,7.1,,1,tarde,ninguno,intermedio,3
+synth-0142,synth-0142,Usuario Sintético 0142,femenino,55,Muy activa,balanceada,mantener,62.1,1.55,7.2,,8,mañana,cardio,intermedio,3
+synth-0143,synth-0143,Usuario Sintético 0143,femenino,54,Activa,balanceada,mejorar_sueno,56.3,1.57,7.0,,3,tarde,fuerza,intermedio,5
+synth-0144,synth-0144,Usuario Sintético 0144,masculino,45,Sedentaria,balanceada,mantener,70.4,1.65,7.4,,8,tarde,fuerza,intermedio,4
+synth-0145,synth-0145,Usuario Sintético 0145,masculino,64,Activa,alta_proteina,perder_peso,98.5,1.82,7.7,,5,tarde,fuerza,principiante,5
+synth-0146,synth-0146,Usuario Sintético 0146,femenino,41,Sedentaria,vegetariana,ganar_musculo,76.1,1.69,7.7,,6,mañana,mixto,principiante,4
+synth-0147,synth-0147,Usuario Sintético 0147,masculino,64,Activa,alta_proteina,mantener,71.2,1.69,7.5,,2,tarde,ninguno,principiante,3
+synth-0148,synth-0148,Usuario Sintético 0148,masculino,33,Activa,vegetariana,mejorar_sueno,54.6,1.57,7.5,,8,noche,fuerza,avanzado,3
+synth-0149,synth-0149,Usuario Sintético 0149,masculino,33,Muy activa,alta_proteina,ganar_musculo,85.7,1.66,8.0,,3,noche,mixto,intermedio,5
+synth-0150,synth-0150,Usuario Sintético 0150,masculino,39,Sedentaria,balanceada,perder_peso,79.1,1.75,8.5,,5,mañana,fuerza,principiante,4
+synth-0151,synth-0151,Usuario Sintético 0151,masculino,65,Sedentaria,balanceada,mejorar_sueno,73.4,1.78,7.1,,6,mañana,cardio,intermedio,3
+synth-0152,synth-0152,Usuario Sintético 0152,masculino,49,Sedentaria,alta_proteina,perder_peso,85.9,1.64,8.2,,4,mañana,ninguno,avanzado,3
+synth-0153,synth-0153,Usuario Sintético 0153,masculino,24,Activa,balanceada,ganar_musculo,63.7,1.64,6.2,,8,mañana,cardio,principiante,4
+synth-0154,synth-0154,Usuario Sintético 0154,femenino,32,Sedentaria,alta_proteina,ganar_musculo,66.7,1.54,6.4,,7,tarde,ninguno,intermedio,5
+synth-0155,synth-0155,Usuario Sintético 0155,femenino,25,Sedentaria,balanceada,perder_peso,59.5,1.53,7.1,,5,noche,cardio,avanzado,4
+synth-0156,synth-0156,Usuario Sintético 0156,masculino,27,Activa,alta_proteina,perder_peso,68.6,1.77,5.5,,8,tarde,mixto,intermedio,3
+synth-0157,synth-0157,Usuario Sintético 0157,masculino,26,Activa,alta_proteina,perder_peso,91.5,1.73,6.7,,9,mañana,ninguno,principiante,5
+synth-0158,synth-0158,Usuario Sintético 0158,femenino,64,Muy activa,baja_carbohidratos,ganar_musculo,80.0,1.61,7.0,,2,mañana,fuerza,intermedio,5
+synth-0159,synth-0159,Usuario Sintético 0159,masculino,59,Muy activa,balanceada,mejorar_sueno,67.5,1.89,7.5,,4,tarde,ninguno,intermedio,3
+synth-0160,synth-0160,Usuario Sintético 0160,femenino,31,Sedentaria,baja_carbohidratos,ganar_musculo,65.6,1.57,7.3,,3,mañana,fuerza,principiante,3
+synth-0161,synth-0161,Usuario Sintético 0161,femenino,38,Sedentaria,balanceada,ganar_musculo,81.0,1.52,8.0,,1,tarde,fuerza,principiante,5
+synth-0162,synth-0162,Usuario Sintético 0162,masculino,23,Activa,balanceada,mantener,74.5,1.75,6.9,,8,noche,fuerza,principiante,4
+synth-0163,synth-0163,Usuario Sintético 0163,masculino,42,Sedentaria,alta_proteina,mantener,71.6,1.91,7.2,,7,mañana,cardio,avanzado,4
+synth-0164,synth-0164,Usuario Sintético 0164,femenino,39,Sedentaria,vegetariana,perder_peso,51.4,1.73,7.5,,3,tarde,mixto,principiante,4
+synth-0165,synth-0165,Usuario Sintético 0165,masculino,64,Activa,baja_carbohidratos,ganar_musculo,77.2,1.62,6.5,,3,tarde,fuerza,avanzado,3
+synth-0166,synth-0166,Usuario Sintético 0166,femenino,31,Activa,balanceada,perder_peso,71.4,1.58,6.8,,5,mañana,ninguno,intermedio,3
+synth-0167,synth-0167,Usuario Sintético 0167,masculino,30,Sedentaria,balanceada,ganar_musculo,79.2,1.64,8.0,,3,tarde,mixto,principiante,4
+synth-0168,synth-0168,Usuario Sintético 0168,masculino,41,Activa,baja_carbohidratos,mantener,64.9,1.61,7.7,,5,mañana,fuerza,intermedio,4
+synth-0169,synth-0169,Usuario Sintético 0169,femenino,63,Activa,baja_carbohidratos,perder_peso,44.2,1.59,7.5,,2,mañana,cardio,principiante,3
+synth-0170,synth-0170,Usuario Sintético 0170,masculino,27,Activa,balanceada,perder_peso,90.3,1.79,7.2,,1,tarde,cardio,intermedio,4
+synth-0171,synth-0171,Usuario Sintético 0171,masculino,54,Activa,balanceada,mejorar_sueno,68.3,1.59,8.6,,4,mañana,fuerza,intermedio,4
+synth-0172,synth-0172,Usuario Sintético 0172,femenino,54,Activa,vegetariana,mantener,66.1,1.64,8.1,,9,tarde,mixto,avanzado,3
+synth-0173,synth-0173,Usuario Sintético 0173,femenino,53,Activa,baja_carbohidratos,perder_peso,55.9,1.61,7.5,,6,tarde,cardio,intermedio,3
+synth-0174,synth-0174,Usuario Sintético 0174,masculino,25,Activa,baja_carbohidratos,perder_peso,68.4,1.7,8.1,,10,mañana,mixto,avanzado,4
+synth-0175,synth-0175,Usuario Sintético 0175,femenino,34,Sedentaria,vegetariana,perder_peso,73.4,1.58,7.6,,6,noche,fuerza,avanzado,3
+synth-0176,synth-0176,Usuario Sintético 0176,masculino,30,Muy activa,balanceada,perder_peso,69.1,1.69,8.4,,8,mañana,fuerza,principiante,3
+synth-0177,synth-0177,Usuario Sintético 0177,femenino,50,Sedentaria,baja_carbohidratos,mejorar_sueno,61.0,1.52,7.7,,5,mañana,cardio,intermedio,5
+synth-0178,synth-0178,Usuario Sintético 0178,masculino,30,Activa,alta_proteina,perder_peso,57.1,1.73,7.2,,5,mañana,ninguno,principiante,3
+synth-0179,synth-0179,Usuario Sintético 0179,femenino,51,Activa,balanceada,ganar_musculo,64.1,1.59,6.9,,3,tarde,cardio,avanzado,5
+synth-0180,synth-0180,Usuario Sintético 0180,femenino,43,Activa,baja_carbohidratos,ganar_musculo,59.7,1.67,8.4,,6,mañana,mixto,intermedio,5
+synth-0181,synth-0181,Usuario Sintético 0181,masculino,62,Sedentaria,alta_proteina,ganar_musculo,79.0,1.67,6.7,,7,noche,mixto,intermedio,3
+synth-0182,synth-0182,Usuario Sintético 0182,masculino,19,Sedentaria,balanceada,ganar_musculo,66.9,1.65,7.4,,5,noche,cardio,intermedio,5
+synth-0183,synth-0183,Usuario Sintético 0183,femenino,21,Activa,balanceada,mantener,56.6,1.61,8.3,,8,tarde,cardio,principiante,5
+synth-0184,synth-0184,Usuario Sintético 0184,masculino,63,Activa,vegetariana,perder_peso,84.6,1.55,7.6,,9,mañana,cardio,principiante,3
+synth-0185,synth-0185,Usuario Sintético 0185,femenino,63,Sedentaria,vegetariana,mantener,70.3,1.67,7.6,,1,tarde,mixto,intermedio,4
+synth-0186,synth-0186,Usuario Sintético 0186,femenino,65,Sedentaria,balanceada,mantener,68.6,1.64,9.1,,3,mañana,mixto,principiante,5
+synth-0187,synth-0187,Usuario Sintético 0187,femenino,65,Sedentaria,balanceada,mantener,56.5,1.57,7.3,,9,tarde,fuerza,principiante,5
+synth-0188,synth-0188,Usuario Sintético 0188,otro,20,Activa,vegetariana,mantener,73.1,1.75,8.5,,10,tarde,fuerza,principiante,3
+synth-0189,synth-0189,Usuario Sintético 0189,femenino,38,Activa,balanceada,ganar_musculo,75.4,1.61,5.8,,4,mañana,fuerza,intermedio,3
+synth-0190,synth-0190,Usuario Sintético 0190,femenino,25,Sedentaria,balanceada,mantener,59.1,1.62,8.1,,2,tarde,ninguno,intermedio,5
+synth-0191,synth-0191,Usuario Sintético 0191,otro,64,Activa,balanceada,ganar_musculo,61.7,1.8,8.0,,3,noche,fuerza,intermedio,4
+synth-0192,synth-0192,Usuario Sintético 0192,femenino,46,Activa,vegetariana,perder_peso,79.7,1.72,7.3,,10,mañana,cardio,principiante,5
+synth-0193,synth-0193,Usuario Sintético 0193,femenino,22,Activa,balanceada,ganar_musculo,62.9,1.72,7.3,,2,tarde,mixto,intermedio,5
+synth-0194,synth-0194,Usuario Sintético 0194,femenino,52,Activa,alta_proteina,mantener,70.8,1.57,8.0,,1,noche,fuerza,principiante,4
+synth-0195,synth-0195,Usuario Sintético 0195,masculino,20,Activa,vegetariana,perder_peso,75.8,1.68,7.9,,1,tarde,fuerza,intermedio,4
+synth-0196,synth-0196,Usuario Sintético 0196,femenino,49,Sedentaria,vegetariana,ganar_musculo,60.5,1.45,6.9,,6,tarde,ninguno,intermedio,5
+synth-0197,synth-0197,Usuario Sintético 0197,femenino,58,Sedentaria,vegetariana,mantener,45.4,1.59,8.6,,9,mañana,cardio,avanzado,3
+synth-0198,synth-0198,Usuario Sintético 0198,femenino,20,Activa,balanceada,ganar_musculo,53.8,1.62,6.8,,9,noche,ninguno,principiante,5
+synth-0199,synth-0199,Usuario Sintético 0199,masculino,65,Muy activa,baja_carbohidratos,perder_peso,86.9,1.8,9.3,,6,noche,mixto,principiante,3
+synth-0200,synth-0200,Usuario Sintético 0200,masculino,19,Sedentaria,baja_carbohidratos,perder_peso,79.1,1.81,6.2,,7,noche,mixto,principiante,4
+synth-0201,synth-0201,Usuario Sintético 0201,femenino,37,Muy activa,vegetariana,perder_peso,70.6,1.61,7.2,,6,noche,cardio,intermedio,4
+synth-0202,synth-0202,Usuario Sintético 0202,femenino,25,Activa,alta_proteina,mantener,82.2,1.55,7.5,,2,tarde,fuerza,principiante,5
+synth-0203,synth-0203,Usuario Sintético 0203,femenino,20,Activa,balanceada,perder_peso,57.0,1.66,7.0,,10,noche,fuerza,principiante,4
+synth-0204,synth-0204,Usuario Sintético 0204,femenino,44,Activa,balanceada,mantener,68.8,1.7,8.6,,7,mañana,cardio,principiante,5
+synth-0205,synth-0205,Usuario Sintético 0205,femenino,49,Muy activa,alta_proteina,perder_peso,64.1,1.71,7.9,,6,mañana,mixto,avanzado,3
+synth-0206,synth-0206,Usuario Sintético 0206,femenino,47,Activa,alta_proteina,perder_peso,63.3,1.58,7.1,,9,tarde,ninguno,avanzado,4
+synth-0207,synth-0207,Usuario Sintético 0207,masculino,41,Activa,balanceada,mantener,85.4,1.78,7.8,,1,tarde,cardio,principiante,4
+synth-0208,synth-0208,Usuario Sintético 0208,masculino,37,Sedentaria,vegetariana,perder_peso,57.9,1.72,6.0,,10,tarde,cardio,principiante,5
+synth-0209,synth-0209,Usuario Sintético 0209,masculino,61,Sedentaria,alta_proteina,mejorar_sueno,98.2,1.82,6.8,,10,mañana,mixto,principiante,3
+synth-0210,synth-0210,Usuario Sintético 0210,masculino,38,Sedentaria,vegetariana,perder_peso,82.6,1.66,8.4,,3,tarde,mixto,intermedio,4
+synth-0211,synth-0211,Usuario Sintético 0211,masculino,34,Muy activa,alta_proteina,ganar_musculo,81.7,1.78,6.9,,8,tarde,cardio,intermedio,3
+synth-0212,synth-0212,Usuario Sintético 0212,femenino,65,Activa,balanceada,mejorar_sueno,58.6,1.71,7.6,,7,noche,fuerza,avanzado,4
+synth-0213,synth-0213,Usuario Sintético 0213,masculino,45,Muy activa,vegetariana,perder_peso,73.3,1.58,7.0,,5,tarde,cardio,principiante,3
+synth-0214,synth-0214,Usuario Sintético 0214,masculino,42,Activa,alta_proteina,mantener,76.1,1.84,6.9,,4,noche,ninguno,principiante,3
+synth-0215,synth-0215,Usuario Sintético 0215,femenino,56,Activa,baja_carbohidratos,mejorar_sueno,60.7,1.6,8.0,,9,noche,mixto,intermedio,5
+synth-0216,synth-0216,Usuario Sintético 0216,femenino,51,Sedentaria,baja_carbohidratos,ganar_musculo,66.9,1.78,6.2,,1,tarde,cardio,avanzado,3
+synth-0217,synth-0217,Usuario Sintético 0217,masculino,30,Activa,vegetariana,perder_peso,69.6,1.7,6.5,,4,noche,fuerza,principiante,5
+synth-0218,synth-0218,Usuario Sintético 0218,femenino,55,Sedentaria,vegetariana,perder_peso,68.9,1.59,8.6,,1,noche,cardio,principiante,4
+synth-0219,synth-0219,Usuario Sintético 0219,femenino,55,Sedentaria,balanceada,mantener,46.4,1.59,8.4,,2,noche,mixto,intermedio,3
+synth-0220,synth-0220,Usuario Sintético 0220,masculino,52,Muy activa,alta_proteina,mejorar_sueno,82.7,1.66,6.7,,7,tarde,fuerza,intermedio,3
+synth-0221,synth-0221,Usuario Sintético 0221,masculino,28,Sedentaria,baja_carbohidratos,mantener,86.5,1.72,6.7,,9,mañana,ninguno,principiante,4
+synth-0222,synth-0222,Usuario Sintético 0222,femenino,49,Muy activa,alta_proteina,perder_peso,65.8,1.57,6.9,,8,mañana,cardio,intermedio,4
+synth-0223,synth-0223,Usuario Sintético 0223,masculino,58,Activa,alta_proteina,mejorar_sueno,66.7,1.71,9.2,,4,mañana,fuerza,principiante,3
+synth-0224,synth-0224,Usuario Sintético 0224,femenino,41,Sedentaria,alta_proteina,perder_peso,62.3,1.66,7.2,,5,tarde,cardio,principiante,3
+synth-0225,synth-0225,Usuario Sintético 0225,femenino,60,Activa,balanceada,mejorar_sueno,47.8,1.57,8.1,,10,mañana,fuerza,intermedio,3
+synth-0226,synth-0226,Usuario Sintético 0226,masculino,28,Activa,alta_proteina,ganar_musculo,76.0,1.7,7.9,,6,tarde,fuerza,principiante,4
+synth-0227,synth-0227,Usuario Sintético 0227,femenino,21,Activa,vegetariana,perder_peso,64.1,1.61,7.1,,8,noche,cardio,intermedio,3
+synth-0228,synth-0228,Usuario Sintético 0228,femenino,57,Activa,alta_proteina,ganar_musculo,61.4,1.65,7.3,,6,tarde,cardio,avanzado,3
+synth-0229,synth-0229,Usuario Sintético 0229,femenino,38,Sedentaria,vegetariana,perder_peso,58.3,1.57,7.2,,3,mañana,cardio,principiante,3
+synth-0230,synth-0230,Usuario Sintético 0230,femenino,37,Muy activa,balanceada,ganar_musculo,67.0,1.66,7.5,,4,tarde,fuerza,intermedio,3
+synth-0231,synth-0231,Usuario Sintético 0231,femenino,59,Activa,balanceada,mejorar_sueno,68.9,1.6,7.9,,7,tarde,mixto,avanzado,3
+synth-0232,synth-0232,Usuario Sintético 0232,masculino,25,Sedentaria,baja_carbohidratos,perder_peso,71.2,1.68,8.2,,2,noche,fuerza,principiante,5
+synth-0233,synth-0233,Usuario Sintético 0233,femenino,23,Activa,baja_carbohidratos,mantener,55.1,1.51,7.9,,7,tarde,ninguno,principiante,4
+synth-0234,synth-0234,Usuario Sintético 0234,femenino,46,Sedentaria,baja_carbohidratos,ganar_musculo,57.2,1.53,7.6,,10,noche,fuerza,principiante,3
+synth-0235,synth-0235,Usuario Sintético 0235,masculino,19,Activa,balanceada,perder_peso,78.0,1.75,7.9,,10,mañana,cardio,principiante,3
+synth-0236,synth-0236,Usuario Sintético 0236,masculino,25,Sedentaria,balanceada,perder_peso,70.1,1.63,7.6,,8,mañana,mixto,intermedio,4
+synth-0237,synth-0237,Usuario Sintético 0237,femenino,30,Muy activa,vegetariana,perder_peso,64.2,1.53,7.9,,10,tarde,fuerza,principiante,5
+synth-0238,synth-0238,Usuario Sintético 0238,femenino,52,Muy activa,vegetariana,perder_peso,73.1,1.56,6.6,,10,mañana,ninguno,intermedio,3
+synth-0239,synth-0239,Usuario Sintético 0239,femenino,59,Sedentaria,vegetariana,ganar_musculo,75.8,1.68,7.0,,10,tarde,fuerza,intermedio,4
+synth-0240,synth-0240,Usuario Sintético 0240,femenino,29,Muy activa,balanceada,perder_peso,62.7,1.63,7.8,,5,mañana,fuerza,principiante,5
+synth-0241,synth-0241,Usuario Sintético 0241,femenino,23,Activa,balanceada,perder_peso,69.3,1.62,7.6,,6,tarde,fuerza,principiante,5
+synth-0242,synth-0242,Usuario Sintético 0242,masculino,59,Muy activa,balanceada,perder_peso,102.4,1.73,7.5,,4,tarde,mixto,principiante,3
+synth-0243,synth-0243,Usuario Sintético 0243,masculino,50,Activa,baja_carbohidratos,mantener,105.6,1.72,8.6,,10,tarde,cardio,intermedio,5
+synth-0244,synth-0244,Usuario Sintético 0244,masculino,49,Activa,balanceada,perder_peso,85.7,1.86,9.2,,2,mañana,cardio,intermedio,5
+synth-0245,synth-0245,Usuario Sintético 0245,masculino,43,Sedentaria,balanceada,ganar_musculo,59.4,1.71,7.2,,8,mañana,mixto,principiante,3
+synth-0246,synth-0246,Usuario Sintético 0246,femenino,47,Muy activa,alta_proteina,mantener,58.3,1.57,7.8,,8,noche,fuerza,avanzado,4
+synth-0247,synth-0247,Usuario Sintético 0247,femenino,47,Activa,balanceada,ganar_musculo,58.6,1.66,6.5,,3,tarde,ninguno,principiante,3
+synth-0248,synth-0248,Usuario Sintético 0248,femenino,64,Sedentaria,balanceada,mantener,63.0,1.55,8.4,,6,tarde,mixto,principiante,4
+synth-0249,synth-0249,Usuario Sintético 0249,femenino,55,Muy activa,balanceada,perder_peso,74.0,1.54,6.9,,5,tarde,cardio,avanzado,3
+synth-0250,synth-0250,Usuario Sintético 0250,masculino,24,Sedentaria,balanceada,perder_peso,107.7,1.74,7.5,,1,noche,fuerza,principiante,5
+synth-0251,synth-0251,Usuario Sintético 0251,masculino,25,Sedentaria,alta_proteina,mantener,67.7,1.73,6.3,,9,mañana,fuerza,principiante,3
+synth-0252,synth-0252,Usuario Sintético 0252,otro,34,Sedentaria,baja_carbohidratos,perder_peso,59.1,1.69,8.4,,1,mañana,cardio,principiante,5
+synth-0253,synth-0253,Usuario Sintético 0253,masculino,44,Activa,baja_carbohidratos,mantener,65.8,1.69,8.0,,10,noche,fuerza,principiante,5
+synth-0254,synth-0254,Usuario Sintético 0254,femenino,35,Sedentaria,balanceada,ganar_musculo,80.2,1.66,8.0,,2,tarde,ninguno,intermedio,3
+synth-0255,synth-0255,Usuario Sintético 0255,femenino,45,Muy activa,balanceada,mantener,69.6,1.61,7.8,,2,tarde,fuerza,principiante,5
+synth-0256,synth-0256,Usuario Sintético 0256,femenino,62,Activa,balanceada,perder_peso,74.7,1.65,7.4,,10,mañana,ninguno,principiante,4
+synth-0257,synth-0257,Usuario Sintético 0257,masculino,31,Activa,balanceada,perder_peso,80.9,1.75,6.9,,7,tarde,mixto,principiante,4
+synth-0258,synth-0258,Usuario Sintético 0258,femenino,27,Activa,balanceada,ganar_musculo,69.5,1.65,7.0,,3,noche,ninguno,principiante,4
+synth-0259,synth-0259,Usuario Sintético 0259,masculino,47,Sedentaria,vegetariana,perder_peso,87.3,1.59,8.1,,9,noche,cardio,principiante,4
+synth-0260,synth-0260,Usuario Sintético 0260,femenino,31,Sedentaria,vegetariana,perder_peso,54.2,1.56,6.5,,1,tarde,ninguno,avanzado,4
+synth-0261,synth-0261,Usuario Sintético 0261,masculino,51,Sedentaria,baja_carbohidratos,perder_peso,73.0,1.68,8.3,,8,tarde,fuerza,principiante,4
+synth-0262,synth-0262,Usuario Sintético 0262,masculino,43,Activa,balanceada,perder_peso,77.3,1.79,8.2,,1,tarde,cardio,intermedio,3
+synth-0263,synth-0263,Usuario Sintético 0263,femenino,59,Activa,baja_carbohidratos,ganar_musculo,66.6,1.57,6.9,,5,mañana,fuerza,principiante,4
+synth-0264,synth-0264,Usuario Sintético 0264,masculino,30,Activa,vegetariana,perder_peso,72.2,1.77,8.0,,8,mañana,ninguno,principiante,4
+synth-0265,synth-0265,Usuario Sintético 0265,masculino,24,Sedentaria,balanceada,perder_peso,61.8,1.8,7.6,,9,noche,cardio,principiante,3
+synth-0266,synth-0266,Usuario Sintético 0266,femenino,58,Muy activa,balanceada,perder_peso,60.6,1.62,7.7,,9,mañana,cardio,principiante,3
+synth-0267,synth-0267,Usuario Sintético 0267,masculino,60,Activa,alta_proteina,ganar_musculo,75.9,1.7,6.2,,8,mañana,mixto,intermedio,5
+synth-0268,synth-0268,Usuario Sintético 0268,femenino,19,Activa,alta_proteina,ganar_musculo,56.6,1.68,8.3,,9,tarde,fuerza,principiante,4
+synth-0269,synth-0269,Usuario Sintético 0269,masculino,18,Muy activa,baja_carbohidratos,ganar_musculo,77.3,1.69,7.6,,2,mañana,ninguno,avanzado,4
+synth-0270,synth-0270,Usuario Sintético 0270,masculino,61,Activa,vegetariana,mejorar_sueno,72.7,1.69,7.4,,6,noche,cardio,principiante,4
+synth-0271,synth-0271,Usuario Sintético 0271,femenino,21,Muy activa,baja_carbohidratos,mantener,65.7,1.66,8.1,,7,noche,ninguno,intermedio,4
+synth-0272,synth-0272,Usuario Sintético 0272,masculino,43,Activa,vegetariana,perder_peso,78.7,1.71,7.8,,6,tarde,ninguno,principiante,3
+synth-0273,synth-0273,Usuario Sintético 0273,masculino,23,Muy activa,alta_proteina,mejorar_sueno,80.1,1.77,6.9,,5,tarde,cardio,intermedio,5
+synth-0274,synth-0274,Usuario Sintético 0274,masculino,60,Sedentaria,balanceada,mejorar_sueno,65.8,1.74,5.9,,5,mañana,ninguno,principiante,3
+synth-0275,synth-0275,Usuario Sintético 0275,masculino,30,Muy activa,balanceada,mejorar_sueno,59.6,1.61,7.1,,4,tarde,fuerza,avanzado,4
+synth-0276,synth-0276,Usuario Sintético 0276,femenino,18,Activa,balanceada,mejorar_sueno,57.3,1.6,7.5,,4,mañana,mixto,principiante,3
+synth-0277,synth-0277,Usuario Sintético 0277,masculino,40,Activa,balanceada,mejorar_sueno,67.2,1.71,6.2,,5,tarde,cardio,intermedio,4
+synth-0278,synth-0278,Usuario Sintético 0278,masculino,61,Activa,vegetariana,mantener,73.6,1.86,7.5,,8,mañana,fuerza,intermedio,3
+synth-0279,synth-0279,Usuario Sintético 0279,masculino,61,Activa,alta_proteina,mantener,92.7,1.73,7.4,,5,noche,cardio,intermedio,5
+synth-0280,synth-0280,Usuario Sintético 0280,otro,52,Activa,baja_carbohidratos,perder_peso,86.8,1.65,6.6,,9,tarde,fuerza,intermedio,5
+synth-0281,synth-0281,Usuario Sintético 0281,masculino,65,Sedentaria,balanceada,mejorar_sueno,91.3,1.7,7.2,,5,tarde,cardio,principiante,5
+synth-0282,synth-0282,Usuario Sintético 0282,masculino,41,Sedentaria,alta_proteina,mantener,80.8,1.65,8.0,,4,mañana,cardio,intermedio,5
+synth-0283,synth-0283,Usuario Sintético 0283,masculino,40,Activa,baja_carbohidratos,ganar_musculo,89.2,1.61,7.3,,9,noche,ninguno,intermedio,3
+synth-0284,synth-0284,Usuario Sintético 0284,masculino,32,Muy activa,alta_proteina,ganar_musculo,88.7,1.81,8.1,,4,mañana,fuerza,intermedio,5
+synth-0285,synth-0285,Usuario Sintético 0285,femenino,46,Activa,balanceada,perder_peso,78.4,1.61,8.2,,4,tarde,cardio,intermedio,3
+synth-0286,synth-0286,Usuario Sintético 0286,femenino,21,Sedentaria,alta_proteina,mejorar_sueno,62.2,1.64,6.8,,5,mañana,cardio,avanzado,5
+synth-0287,synth-0287,Usuario Sintético 0287,femenino,50,Sedentaria,baja_carbohidratos,mejorar_sueno,63.4,1.61,8.0,,3,mañana,mixto,principiante,4
+synth-0288,synth-0288,Usuario Sintético 0288,masculino,62,Sedentaria,alta_proteina,perder_peso,76.7,1.85,8.4,,6,noche,cardio,intermedio,5
+synth-0289,synth-0289,Usuario Sintético 0289,masculino,34,Muy activa,vegetariana,perder_peso,76.2,1.76,7.3,,6,tarde,mixto,principiante,3
+synth-0290,synth-0290,Usuario Sintético 0290,femenino,27,Sedentaria,balanceada,mantener,73.3,1.59,7.8,,7,mañana,mixto,intermedio,3
+synth-0291,synth-0291,Usuario Sintético 0291,masculino,54,Sedentaria,balanceada,ganar_musculo,63.7,1.77,8.1,,3,tarde,cardio,avanzado,5
+synth-0292,synth-0292,Usuario Sintético 0292,masculino,33,Activa,balanceada,perder_peso,84.7,1.62,8.9,,3,tarde,mixto,principiante,4
+synth-0293,synth-0293,Usuario Sintético 0293,masculino,55,Sedentaria,balanceada,mantener,94.2,1.87,7.8,,9,tarde,cardio,intermedio,5
+synth-0294,synth-0294,Usuario Sintético 0294,masculino,20,Activa,balanceada,perder_peso,95.5,1.74,6.3,,7,tarde,cardio,principiante,3
+synth-0295,synth-0295,Usuario Sintético 0295,femenino,53,Sedentaria,balanceada,perder_peso,45.5,1.67,8.3,,9,tarde,ninguno,principiante,4
+synth-0296,synth-0296,Usuario Sintético 0296,otro,20,Muy activa,alta_proteina,mantener,70.6,1.61,7.9,,9,tarde,fuerza,intermedio,5
+synth-0297,synth-0297,Usuario Sintético 0297,masculino,55,Muy activa,alta_proteina,ganar_musculo,61.8,1.61,8.7,,8,tarde,cardio,intermedio,3
+synth-0298,synth-0298,Usuario Sintético 0298,masculino,54,Activa,baja_carbohidratos,perder_peso,81.1,1.8,7.9,,7,mañana,cardio,intermedio,3
+synth-0299,synth-0299,Usuario Sintético 0299,femenino,59,Sedentaria,baja_carbohidratos,perder_peso,62.3,1.5,7.5,,1,mañana,cardio,avanzado,4
+synth-0300,synth-0300,Usuario Sintético 0300,femenino,40,Activa,baja_carbohidratos,perder_peso,53.5,1.65,7.6,,5,tarde,cardio,avanzado,5
+synth-0301,synth-0301,Usuario Sintético 0301,masculino,35,Muy activa,alta_proteina,mejorar_sueno,94.2,1.79,7.4,,5,noche,mixto,principiante,3
+synth-0302,synth-0302,Usuario Sintético 0302,femenino,64,Sedentaria,baja_carbohidratos,ganar_musculo,55.1,1.56,7.9,,1,tarde,mixto,intermedio,3
+synth-0303,synth-0303,Usuario Sintético 0303,femenino,24,Activa,alta_proteina,mantener,56.2,1.55,8.0,,1,tarde,cardio,avanzado,3
+synth-0304,synth-0304,Usuario Sintético 0304,masculino,18,Activa,vegetariana,mantener,80.7,1.78,7.7,,4,noche,ninguno,intermedio,4
+synth-0305,synth-0305,Usuario Sintético 0305,masculino,35,Activa,vegetariana,mantener,72.3,1.6,7.0,,6,tarde,ninguno,intermedio,4
+synth-0306,synth-0306,Usuario Sintético 0306,femenino,47,Activa,balanceada,perder_peso,57.7,1.6,7.3,,4,noche,fuerza,intermedio,5
+synth-0307,synth-0307,Usuario Sintético 0307,femenino,43,Muy activa,alta_proteina,mantener,67.0,1.65,7.5,,5,tarde,cardio,intermedio,4
+synth-0308,synth-0308,Usuario Sintético 0308,masculino,46,Activa,vegetariana,perder_peso,91.1,1.66,7.8,,6,tarde,ninguno,principiante,3
+synth-0309,synth-0309,Usuario Sintético 0309,otro,48,Muy activa,balanceada,perder_peso,70.5,1.82,7.2,,5,tarde,ninguno,intermedio,5
+synth-0310,synth-0310,Usuario Sintético 0310,masculino,38,Activa,balanceada,mejorar_sueno,88.1,1.73,7.0,,6,noche,mixto,intermedio,3
+synth-0311,synth-0311,Usuario Sintético 0311,femenino,38,Muy activa,balanceada,perder_peso,61.0,1.57,7.3,,2,noche,ninguno,intermedio,3
+synth-0312,synth-0312,Usuario Sintético 0312,masculino,35,Activa,vegetariana,mantener,77.2,1.71,7.3,,2,tarde,cardio,principiante,3
+synth-0313,synth-0313,Usuario Sintético 0313,femenino,33,Activa,balanceada,mejorar_sueno,66.8,1.65,7.4,,6,tarde,mixto,principiante,3
+synth-0314,synth-0314,Usuario Sintético 0314,masculino,61,Activa,balanceada,ganar_musculo,110.9,1.8,7.9,,4,mañana,cardio,avanzado,3
+synth-0315,synth-0315,Usuario Sintético 0315,femenino,23,Muy activa,balanceada,perder_peso,51.9,1.66,6.7,,5,noche,mixto,principiante,3
+synth-0316,synth-0316,Usuario Sintético 0316,masculino,21,Sedentaria,balanceada,ganar_musculo,72.1,1.63,7.8,,4,noche,ninguno,principiante,3
+synth-0317,synth-0317,Usuario Sintético 0317,femenino,61,Activa,balanceada,ganar_musculo,64.6,1.54,7.2,,1,mañana,ninguno,principiante,4
+synth-0318,synth-0318,Usuario Sintético 0318,otro,22,Sedentaria,balanceada,perder_peso,91.5,1.63,7.9,,6,mañana,cardio,principiante,4
+synth-0319,synth-0319,Usuario Sintético 0319,masculino,30,Sedentaria,balanceada,ganar_musculo,94.2,1.92,7.2,,4,mañana,cardio,intermedio,4
+synth-0320,synth-0320,Usuario Sintético 0320,femenino,26,Activa,balanceada,perder_peso,53.0,1.66,8.1,,7,mañana,mixto,principiante,3
+synth-0321,synth-0321,Usuario Sintético 0321,masculino,38,Activa,baja_carbohidratos,perder_peso,80.5,1.83,7.8,,7,tarde,mixto,principiante,4
+synth-0322,synth-0322,Usuario Sintético 0322,femenino,42,Activa,balanceada,ganar_musculo,77.1,1.47,7.5,,6,mañana,mixto,principiante,5
+synth-0323,synth-0323,Usuario Sintético 0323,masculino,26,Muy activa,balanceada,perder_peso,70.5,1.66,8.4,,7,mañana,fuerza,intermedio,3
+synth-0324,synth-0324,Usuario Sintético 0324,masculino,58,Sedentaria,alta_proteina,mejorar_sueno,59.2,1.75,8.7,,7,mañana,ninguno,intermedio,3
+synth-0325,synth-0325,Usuario Sintético 0325,femenino,38,Activa,balanceada,ganar_musculo,50.3,1.55,7.1,,7,mañana,ninguno,intermedio,3
+synth-0326,synth-0326,Usuario Sintético 0326,femenino,35,Sedentaria,vegetariana,mejorar_sueno,57.2,1.68,7.0,,8,mañana,fuerza,intermedio,5
+synth-0327,synth-0327,Usuario Sintético 0327,femenino,46,Activa,alta_proteina,mantener,55.6,1.69,7.8,,7,noche,mixto,intermedio,5
+synth-0328,synth-0328,Usuario Sintético 0328,masculino,22,Activa,alta_proteina,perder_peso,80.3,1.76,6.4,,9,noche,fuerza,intermedio,4
+synth-0329,synth-0329,Usuario Sintético 0329,femenino,19,Activa,balanceada,mejorar_sueno,69.9,1.56,7.6,,6,tarde,mixto,intermedio,4
+synth-0330,synth-0330,Usuario Sintético 0330,masculino,53,Activa,vegetariana,perder_peso,76.2,1.72,7.4,,1,mañana,mixto,principiante,4
+synth-0331,synth-0331,Usuario Sintético 0331,femenino,41,Sedentaria,balanceada,mantener,72.7,1.66,7.9,,6,tarde,cardio,principiante,3
+synth-0332,synth-0332,Usuario Sintético 0332,femenino,18,Activa,balanceada,ganar_musculo,63.1,1.45,7.4,,8,noche,mixto,intermedio,3
+synth-0333,synth-0333,Usuario Sintético 0333,masculino,34,Activa,balanceada,mejorar_sueno,88.3,1.74,7.2,,7,tarde,mixto,avanzado,3
+synth-0334,synth-0334,Usuario Sintético 0334,femenino,52,Sedentaria,balanceada,mantener,52.2,1.65,7.9,,5,tarde,ninguno,principiante,5
+synth-0335,synth-0335,Usuario Sintético 0335,femenino,21,Sedentaria,balanceada,mejorar_sueno,42.0,1.7,8.5,,9,tarde,ninguno,principiante,5
+synth-0336,synth-0336,Usuario Sintético 0336,femenino,54,Activa,balanceada,mantener,56.9,1.56,8.0,,1,mañana,cardio,principiante,5
+synth-0337,synth-0337,Usuario Sintético 0337,masculino,52,Activa,balanceada,perder_peso,68.8,1.76,7.5,,7,tarde,cardio,principiante,5
+synth-0338,synth-0338,Usuario Sintético 0338,masculino,64,Activa,balanceada,perder_peso,81.4,1.7,6.2,,10,mañana,mixto,avanzado,5
+synth-0339,synth-0339,Usuario Sintético 0339,femenino,31,Activa,balanceada,perder_peso,58.4,1.64,8.4,,2,noche,mixto,principiante,5
+synth-0340,synth-0340,Usuario Sintético 0340,masculino,21,Activa,baja_carbohidratos,mejorar_sueno,65.7,1.72,8.2,,4,noche,cardio,intermedio,4
+synth-0341,synth-0341,Usuario Sintético 0341,femenino,42,Activa,alta_proteina,mantener,43.0,1.56,8.3,,5,mañana,cardio,avanzado,5
+synth-0342,synth-0342,Usuario Sintético 0342,otro,18,Muy activa,baja_carbohidratos,perder_peso,82.0,1.75,6.8,,3,tarde,cardio,principiante,3
+synth-0343,synth-0343,Usuario Sintético 0343,femenino,30,Sedentaria,vegetariana,mantener,85.2,1.71,7.3,,8,noche,fuerza,intermedio,3
+synth-0344,synth-0344,Usuario Sintético 0344,masculino,24,Activa,alta_proteina,ganar_musculo,78.6,1.84,7.8,,5,noche,cardio,intermedio,5
+synth-0345,synth-0345,Usuario Sintético 0345,masculino,33,Sedentaria,balanceada,mantener,101.4,1.68,8.1,,1,tarde,cardio,intermedio,5
+synth-0346,synth-0346,Usuario Sintético 0346,masculino,22,Activa,balanceada,perder_peso,85.7,1.73,6.7,,1,noche,ninguno,intermedio,3
+synth-0347,synth-0347,Usuario Sintético 0347,femenino,65,Sedentaria,vegetariana,mejorar_sueno,61.3,1.58,7.8,,1,tarde,mixto,intermedio,3
+synth-0348,synth-0348,Usuario Sintético 0348,masculino,51,Sedentaria,vegetariana,perder_peso,72.4,1.8,7.2,,8,mañana,fuerza,intermedio,4
+synth-0349,synth-0349,Usuario Sintético 0349,masculino,53,Activa,vegetariana,perder_peso,73.4,1.79,7.3,,2,noche,ninguno,avanzado,5
+synth-0350,synth-0350,Usuario Sintético 0350,masculino,33,Activa,balanceada,perder_peso,69.8,1.72,7.2,,3,mañana,fuerza,intermedio,4
+synth-0351,synth-0351,Usuario Sintético 0351,masculino,42,Muy activa,alta_proteina,perder_peso,72.7,1.82,7.0,,1,mañana,mixto,principiante,4
+synth-0352,synth-0352,Usuario Sintético 0352,femenino,62,Sedentaria,alta_proteina,perder_peso,64.4,1.63,7.5,,3,tarde,ninguno,principiante,3
+synth-0353,synth-0353,Usuario Sintético 0353,femenino,24,Activa,balanceada,mantener,59.6,1.68,7.8,,3,tarde,cardio,intermedio,5
+synth-0354,synth-0354,Usuario Sintético 0354,femenino,57,Activa,balanceada,perder_peso,59.3,1.61,6.1,,7,tarde,cardio,intermedio,5
+synth-0355,synth-0355,Usuario Sintético 0355,masculino,61,Muy activa,alta_proteina,perder_peso,75.6,1.64,7.6,,7,tarde,mixto,principiante,5
+synth-0356,synth-0356,Usuario Sintético 0356,femenino,46,Sedentaria,baja_carbohidratos,perder_peso,60.3,1.57,8.2,,10,tarde,ninguno,principiante,5
+synth-0357,synth-0357,Usuario Sintético 0357,femenino,49,Muy activa,alta_proteina,ganar_musculo,42.0,1.5,7.4,,9,mañana,fuerza,intermedio,5
+synth-0358,synth-0358,Usuario Sintético 0358,masculino,55,Activa,balanceada,perder_peso,85.3,1.6,7.6,,8,tarde,fuerza,avanzado,3
+synth-0359,synth-0359,Usuario Sintético 0359,masculino,55,Sedentaria,balanceada,mantener,77.4,1.69,7.0,,5,tarde,cardio,intermedio,5
+synth-0360,synth-0360,Usuario Sintético 0360,femenino,27,Activa,balanceada,mejorar_sueno,71.5,1.56,6.9,,7,tarde,ninguno,avanzado,5
+synth-0361,synth-0361,Usuario Sintético 0361,masculino,58,Activa,vegetariana,mantener,86.7,1.74,6.5,,3,mañana,fuerza,intermedio,4
+synth-0362,synth-0362,Usuario Sintético 0362,femenino,49,Muy activa,balanceada,mejorar_sueno,59.8,1.67,6.8,,7,mañana,cardio,intermedio,4
+synth-0363,synth-0363,Usuario Sintético 0363,femenino,40,Activa,balanceada,perder_peso,64.1,1.56,7.3,,7,noche,fuerza,principiante,4
+synth-0364,synth-0364,Usuario Sintético 0364,masculino,52,Muy activa,alta_proteina,perder_peso,77.4,1.82,8.2,,7,mañana,ninguno,principiante,4
+synth-0365,synth-0365,Usuario Sintético 0365,femenino,58,Activa,balanceada,mantener,57.2,1.65,7.7,,5,tarde,mixto,intermedio,5
+synth-0366,synth-0366,Usuario Sintético 0366,femenino,58,Activa,alta_proteina,mejorar_sueno,80.9,1.54,7.3,,1,mañana,mixto,principiante,3
+synth-0367,synth-0367,Usuario Sintético 0367,otro,35,Muy activa,vegetariana,ganar_musculo,64.0,1.56,8.3,,7,noche,mixto,principiante,5
+synth-0368,synth-0368,Usuario Sintético 0368,femenino,28,Muy activa,vegetariana,mantener,62.3,1.7,7.6,,6,tarde,cardio,avanzado,4
+synth-0369,synth-0369,Usuario Sintético 0369,femenino,40,Activa,vegetariana,perder_peso,62.6,1.62,8.2,,2,mañana,mixto,principiante,4
+synth-0370,synth-0370,Usuario Sintético 0370,femenino,33,Muy activa,balanceada,mantener,63.9,1.64,7.7,,5,mañana,cardio,principiante,3
+synth-0371,synth-0371,Usuario Sintético 0371,femenino,50,Sedentaria,alta_proteina,ganar_musculo,61.0,1.7,7.6,,2,tarde,mixto,avanzado,3
+synth-0372,synth-0372,Usuario Sintético 0372,femenino,23,Sedentaria,balanceada,ganar_musculo,71.9,1.52,7.3,,4,mañana,fuerza,principiante,5
+synth-0373,synth-0373,Usuario Sintético 0373,femenino,51,Sedentaria,balanceada,mantener,68.5,1.6,8.6,,1,tarde,ninguno,avanzado,5
+synth-0374,synth-0374,Usuario Sintético 0374,masculino,65,Activa,vegetariana,mantener,87.1,1.7,7.6,,4,tarde,cardio,avanzado,5
+synth-0375,synth-0375,Usuario Sintético 0375,femenino,58,Sedentaria,balanceada,ganar_musculo,79.5,1.63,7.3,,3,tarde,cardio,avanzado,3
+synth-0376,synth-0376,Usuario Sintético 0376,masculino,34,Activa,balanceada,ganar_musculo,78.5,1.73,7.4,,5,mañana,cardio,principiante,4
+synth-0377,synth-0377,Usuario Sintético 0377,femenino,25,Activa,balanceada,mantener,58.5,1.73,5.5,,4,mañana,fuerza,principiante,5
+synth-0378,synth-0378,Usuario Sintético 0378,masculino,61,Muy activa,balanceada,mantener,71.5,1.79,6.8,,3,mañana,cardio,principiante,3
+synth-0379,synth-0379,Usuario Sintético 0379,masculino,28,Activa,balanceada,ganar_musculo,70.7,1.85,7.1,,6,noche,fuerza,intermedio,5
+synth-0380,synth-0380,Usuario Sintético 0380,masculino,62,Activa,balanceada,ganar_musculo,89.9,1.76,7.6,,1,mañana,fuerza,principiante,4
+synth-0381,synth-0381,Usuario Sintético 0381,masculino,44,Sedentaria,balanceada,ganar_musculo,108.2,1.8,8.4,,4,tarde,cardio,principiante,4
+synth-0382,synth-0382,Usuario Sintético 0382,femenino,64,Muy activa,vegetariana,mantener,77.2,1.64,6.8,,3,tarde,ninguno,principiante,3
+synth-0383,synth-0383,Usuario Sintético 0383,masculino,64,Activa,balanceada,perder_peso,75.7,1.68,8.3,,8,tarde,cardio,avanzado,4
+synth-0384,synth-0384,Usuario Sintético 0384,masculino,45,Activa,balanceada,ganar_musculo,87.5,1.69,7.7,,4,tarde,cardio,principiante,5
+synth-0385,synth-0385,Usuario Sintético 0385,masculino,26,Sedentaria,balanceada,perder_peso,67.4,1.68,8.6,,6,mañana,mixto,principiante,3
+synth-0386,synth-0386,Usuario Sintético 0386,femenino,33,Sedentaria,baja_carbohidratos,perder_peso,75.3,1.59,7.7,,1,tarde,cardio,principiante,3
+synth-0387,synth-0387,Usuario Sintético 0387,femenino,24,Muy activa,alta_proteina,mantener,72.1,1.61,7.3,,10,mañana,ninguno,intermedio,4
+synth-0388,synth-0388,Usuario Sintético 0388,femenino,31,Activa,balanceada,mantener,72.7,1.63,6.5,,4,tarde,cardio,intermedio,4
+synth-0389,synth-0389,Usuario Sintético 0389,femenino,46,Sedentaria,alta_proteina,perder_peso,80.1,1.69,7.8,,2,tarde,cardio,principiante,5
+synth-0390,synth-0390,Usuario Sintético 0390,femenino,59,Muy activa,balanceada,mejorar_sueno,61.6,1.66,6.6,,3,tarde,cardio,intermedio,4
+synth-0391,synth-0391,Usuario Sintético 0391,masculino,65,Activa,balanceada,perder_peso,78.1,1.89,7.9,,6,mañana,mixto,avanzado,4
+synth-0392,synth-0392,Usuario Sintético 0392,masculino,28,Muy activa,alta_proteina,perder_peso,72.6,1.7,7.8,,10,tarde,fuerza,principiante,4
+synth-0393,synth-0393,Usuario Sintético 0393,femenino,43,Activa,vegetariana,perder_peso,64.7,1.58,7.5,,8,tarde,fuerza,intermedio,4
+synth-0394,synth-0394,Usuario Sintético 0394,masculino,48,Activa,alta_proteina,perder_peso,95.6,1.68,7.0,,6,tarde,ninguno,principiante,5
+synth-0395,synth-0395,Usuario Sintético 0395,femenino,63,Sedentaria,balanceada,mantener,56.7,1.47,6.8,,3,tarde,mixto,principiante,5
+synth-0396,synth-0396,Usuario Sintético 0396,femenino,52,Muy activa,balanceada,perder_peso,70.3,1.56,7.3,,6,tarde,cardio,principiante,4
+synth-0397,synth-0397,Usuario Sintético 0397,masculino,23,Activa,balanceada,ganar_musculo,58.8,1.78,8.0,,10,mañana,mixto,avanzado,3
+synth-0398,synth-0398,Usuario Sintético 0398,masculino,32,Activa,balanceada,perder_peso,61.8,1.63,7.2,,4,tarde,mixto,principiante,3
+synth-0399,synth-0399,Usuario Sintético 0399,femenino,49,Activa,alta_proteina,mantener,60.5,1.63,8.6,,5,mañana,ninguno,intermedio,5
+synth-0400,synth-0400,Usuario Sintético 0400,femenino,37,Activa,balanceada,perder_peso,76.6,1.63,6.0,,6,tarde,fuerza,intermedio,5

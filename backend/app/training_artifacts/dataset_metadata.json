@@ -1,0 +1,50 @@
+{
+  "generado_con_seed": 42,
+  "usuarios": 400,
+  "dias_por_usuario": 30,
+  "filas": 36800,
+  "filas_train": 22400,
+  "filas_val": 8000,
+  "filas_test": 6400,
+  "tasa_positiva_global": 0.5408,
+  "tasa_positiva_train": 0.5513,
+  "tasa_positiva_test": 0.5316,
+  "filas_mostradas": 27600,
+  "columnas_usuario_numericas": [
+    "edad",
+    "peso",
+    "altura",
+    "nivel_estres",
+    "horas_sueno_objetivo",
+    "comidas_por_dia",
+    "meta_agua",
+    "meta_ejercicio",
+    "meta_sueno",
+    "meta_comidas",
+    "adherencia_global_7",
+    "dias_con_registro_7"
+  ],
+  "columnas_usuario_categoricas": [
+    "genero",
+    "objetivo",
+    "dieta",
+    "tipo_ejercicio"
+  ],
+  "columnas_item_numericas": [
+    "deficit",
+    "tendencia",
+    "adherencia_7",
+    "ultimo_ratio",
+    "recomendadas_7",
+    "aplicadas_7",
+    "ratio_aplicacion_7",
+    "goal_align",
+    "estres_norm",
+    "fin_de_semana",
+    "dias_sin_registro"
+  ],
+  "columnas_item_categoricas": [
+    "habito"
+  ],
+  "nota": "Dataset 100% sintético y reproducible. No proviene de usuarios reales ni de Food-101. Las features de cada día usan solo días anteriores."
+}

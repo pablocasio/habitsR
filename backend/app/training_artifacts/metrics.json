@@ -1,0 +1,62 @@
+{
+  "fecha_entrenamiento": "2026-12-08T01:15:19",
+  "dataset": "/home/sergio/Downloads/agentsync-frontend/agentsync-frontend/backend/app/training_artifacts/recommender_dataset.csv",
+  "seed": 42,
+  "epocas_configuradas": 30,
+  "mejor_epoca": 4,
+  "mejor_auc_val": 0.9276,
+  "filas_train": 16800,
+  "filas_val": 6000,
+  "filas_test_mostradas": 4800,
+  "filas_test_ranking": 6400,
+  "test_mostradas": {
+    "n": 4800,
+    "positivos_reales": 3046,
+    "tasa_positiva_real": 0.6346,
+    "tasa_positiva_predicha": 0.5831,
+    "bce": 0.3325,
+    "brier": 0.1063,
+    "auc_roc": 0.9322,
+    "accuracy": 0.8452,
+    "precision": 0.9114,
+    "recall": 0.8375,
+    "f1": 0.8729,
+    "precision_at_3": 0.6346,
+    "ndcg_at_3": 0.925,
+    "matriz_confusion": [
+      [
+        1506,
+        248
+      ],
+      [
+        495,
+        2551
+      ]
+    ]
+  },
+  "test_ranking_contrafactual": {
+    "precision_at_3": 0.6654,
+    "ndcg_at_3": 0.9192,
+    "auc_roc": 0.9412
+  },
+  "baselines_ranking": {
+    "heuristica_deficit": {
+      "precision_at_3": 0.6562,
+      "auc_roc": 0.8963
+    },
+    "aleatorio": {
+      "precision_at_3": 0.5352,
+      "auc_roc": 0.5113
+    }
+  },
+  "hiperparametros": {
+    "arquitectura": "Two-Tower + ranking MLP (128-64-32)",
+    "optimizador": "Adam",
+    "lr": 0.001,
+    "batch_size": 64,
+    "dropout": 0.2,
+    "loss": "BCEWithLogitsLoss con pos_weight",
+    "epocas_max": 30,
+    "early_stopping_paciencia": 8
+  }
+}

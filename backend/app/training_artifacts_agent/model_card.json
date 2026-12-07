@@ -1,0 +1,103 @@
+{
+  "nombre": "AgentSync Tool Router RF-DL-02",
+  "version": "1.0.0",
+  "tipo": "TF-IDF (palabras + char n-gramas) + regresión logística",
+  "tarea": "Predecir qué herramienta del agente (tools.py) conviene usar para un mensaje: consultar_historial, consultar_metas_activas, guardar_meta, analizar_patron_cumplimiento o ninguna.",
+  "datos": {
+    "origen": "Sintético reproducible generado por training/generate_agent_dataset.py",
+    "semilla": 42,
+    "train": 2500,
+    "val": 500,
+    "test": 750,
+    "split": "plantillas de test reservadas, nunca vistas en entrenamiento",
+    "advertencia": "No son interacciones reales. No se usó LoRA ni fine-tuning de un LLM. El agente en producción sigue usando Claude vía API; este router es un prior de selección de herramienta."
+  },
+  "metricas_test": {
+    "n": 750,
+    "accuracy": 0.94,
+    "macro_f1": 0.9409,
+    "weighted_f1": 0.9409,
+    "top_3_accuracy": 1.0,
+    "por_clase": {
+      "analizar_patron_cumplimiento": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 150
+      },
+      "consultar_historial": {
+        "precision": 0.9769,
+        "recall": 0.8467,
+        "f1": 0.9071,
+        "soporte": 150
+      },
+      "consultar_metas_activas": {
+        "precision": 0.7978,
+        "recall": 0.9733,
+        "f1": 0.8769,
+        "soporte": 150
+      },
+      "guardar_meta": {
+        "precision": 0.9638,
+        "recall": 0.8867,
+        "f1": 0.9236,
+        "soporte": 150
+      },
+      "ninguna": {
+        "precision": 1.0,
+        "recall": 0.9933,
+        "f1": 0.9967,
+        "soporte": 150
+      }
+    },
+    "matriz_confusion": [
+      [
+        150,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        127,
+        22,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        146,
+        4,
+        0
+      ],
+      [
+        0,
+        3,
+        14,
+        133,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        149
+      ]
+    ]
+  },
+  "baseline_test": {
+    "clase_mayoritaria": "guardar_meta",
+    "accuracy": 0.2,
+    "macro_f1": 0.0667
+  },
+  "limitaciones": [
+    "Dataset sintético por plantillas; el lenguaje real es más diverso.",
+    "El router elige UNA herramienta; el agente real puede encadenar varias.",
+    "No reemplaza a Claude: es una señal adicional de enrutamiento.",
+    "No se hizo fine-tuning de un LLM (no hay LoRA ni GPU cloud)."
+  ],
+  "uso": "app/tool_router.py carga tool_router.joblib y expone predecir_tool(). agent.py lo usa como sugerencia blanda antes de llamar a Claude."
+}

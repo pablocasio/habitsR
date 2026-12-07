@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "total": 3750,
+  "por_split": {
+    "train": 2500,
+    "val": 500,
+    "test": 750
+  },
+  "clases": [
+    "analizar_patron_cumplimiento",
+    "consultar_historial",
+    "consultar_metas_activas",
+    "guardar_meta",
+    "ninguna"
+  ],
+  "conteos_por_split_y_clase": {
+    "test/guardar_meta": 150,
+    "val/analizar_patron_cumplimiento": 100,
+    "train/guardar_meta": 500,
+    "train/ninguna": 500,
+    "test/ninguna": 150,
+    "train/consultar_metas_activas": 500,
+    "train/analizar_patron_cumplimiento": 500,
+    "test/analizar_patron_cumplimiento": 150,
+    "train/consultar_historial": 500,
+    "test/consultar_metas_activas": 150,
+    "val/ninguna": 100,
+    "val/consultar_metas_activas": 100,
+    "test/consultar_historial": 150,
+    "val/consultar_historial": 100,
+    "val/guardar_meta": 100
+  },
+  "plantillas_train_por_clase": {
+    "consultar_historial": 10,
+    "consultar_metas_activas": 10,
+    "guardar_meta": 12,
+    "analizar_patron_cumplimiento": 12,
+    "ninguna": 30
+  },
+  "plantillas_test_por_clase": {
+    "consultar_historial": 6,
+    "consultar_metas_activas": 6,
+    "guardar_meta": 6,
+    "analizar_patron_cumplimiento": 6,
+    "ninguna": 10
+  },
+  "nota": "Dataset 100% sintético. Las plantillas de test son distintas de las de entrenamiento para medir generalización a frases nuevas. No proviene de usuarios reales."
+}

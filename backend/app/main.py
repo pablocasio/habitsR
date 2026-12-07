@@ -31,6 +31,7 @@ from database import (
     init_db,
     marcar_alerta_vista,
     marcar_recomendacion_aplicada,
+    marcar_recomendacion_ignorada,
     obtener_alertas_no_vistas,
     obtener_fotos_comida_recientes,
     obtener_perfil_usuario,
@@ -45,6 +46,8 @@ from ml_patrones import analizar_patron_ml
 from nutricion import calcular_metas_nutricionales
 from proactive import revisar_patrones_y_notificar
 from recommendations import generar_recomendaciones
+from recommender import metricas_modelo, rank_habits
+from tool_router import metricas_router, predecir_tool, router_disponible
 from tools import consultar_historial, consultar_metas_activas
 from vision import analizar_foto_comida
 
@@ -95,6 +98,7 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     respuesta: str
     herramientas_usadas: list[str]
+    herramienta_sugerida: str | None = None
 
 
 @app.post("/api/chat", response_model=ChatResponse)
@@ -112,6 +116,34 @@ def chat(req: ChatRequest):
     _conversaciones[req.id_usuario] = historial[-MAX_MENSAJES_HISTORIAL:]
 
     return resultado
+
+
+class RouterRequest(BaseModel):
+    mensaje: str
+
+
+@app.post("/api/agente/router")
+def agente_router(req: RouterRequest):
+    """RF-DL-02: predice qué herramienta del agente conviene para un mensaje.
+
+    No llama a Claude ni ejecuta la herramienta: solo devuelve la sugerencia del
+    clasificador de intención entrenado sobre los schemas reales de tools.py.
+    """
+    if not router_disponible():
+        return {"disponible": False}
+    resultado = predecir_tool(req.mensaje)
+    if resultado is None:
+        return {"disponible": False}
+    return {"disponible": True, **resultado}
+
+
+@app.get("/api/agente/router/metricas")
+def agente_router_metricas():
+    """RF-DL-02: métricas reales del router entrenado (val/test y baseline)."""
+    metricas = metricas_router()
+    if metricas is None:
+        return {"disponible": False}
+    return {"disponible": True, **metricas}
 
 
 @app.get("/api/usuarios/{id_usuario}/resumen")
@@ -285,6 +317,22 @@ def incrementar(req: IncrementoRequest):
 
 # ───────────── RF-01: Recomendaciones (salida JSON estructurada) ─────────────
 
+@app.get("/api/recomendaciones/modelo/metricas")
+def recomendaciones_modelo_metricas():
+    """Métricas reales del recomendador RF-DL-03 para la demo/sustentación."""
+    metricas = metricas_modelo()
+    if metricas is None:
+        return {"disponible": False}
+    return {"disponible": True, "metricas": metricas}
+
+
+@app.get("/api/recomendaciones/{id_usuario}/ranking")
+def recomendaciones_ranking(id_usuario: str):
+    """Ranking de hábitos del modelo two-tower + MLP (prioriza el Top-3)."""
+    ranking = rank_habits(id_usuario)
+    return {"id_usuario": id_usuario, "modelo_disponible": bool(ranking), "ranking": ranking}
+
+
 @app.get("/api/recomendaciones/{id_usuario}")
 def recomendaciones(id_usuario: str, forzar: bool = False):
     """
@@ -304,6 +352,13 @@ def recomendaciones(id_usuario: str, forzar: bool = False):
 @app.post("/api/recomendaciones/{id_recomendacion}/aplicar")
 def aplicar_recomendacion(id_recomendacion: int):
     marcar_recomendacion_aplicada(id_recomendacion)
+    return {"ok": True}
+
+
+@app.post("/api/recomendaciones/{id_recomendacion}/ignorar")
+def ignorar_recomendacion(id_recomendacion: int):
+    """Feedback negativo explícito: alimenta el futuro reentrenamiento real."""
+    marcar_recomendacion_ignorada(id_recomendacion)
     return {"ok": True}
 
 

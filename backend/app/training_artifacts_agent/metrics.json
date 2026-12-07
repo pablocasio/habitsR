@@ -1,0 +1,200 @@
+{
+  "fecha_entrenamiento": "2026-12-08T03:11:18",
+  "dataset": "/home/sergio/Downloads/agentsync-frontend/agentsync-frontend/backend/app/training_artifacts_agent/agent_dataset.jsonl",
+  "seed": 42,
+  "clases": [
+    "analizar_patron_cumplimiento",
+    "consultar_historial",
+    "consultar_metas_activas",
+    "guardar_meta",
+    "ninguna"
+  ],
+  "filas_train": 2500,
+  "filas_val": 500,
+  "filas_test": 750,
+  "mejor_C": 1.0,
+  "barrido_C": [
+    {
+      "C": 1.0,
+      "accuracy_train": 1.0,
+      "accuracy_val": 1.0,
+      "macro_f1_val": 1.0
+    },
+    {
+      "C": 3.0,
+      "accuracy_train": 1.0,
+      "accuracy_val": 1.0,
+      "macro_f1_val": 1.0
+    },
+    {
+      "C": 10.0,
+      "accuracy_train": 1.0,
+      "accuracy_val": 1.0,
+      "macro_f1_val": 1.0
+    },
+    {
+      "C": 30.0,
+      "accuracy_train": 1.0,
+      "accuracy_val": 1.0,
+      "macro_f1_val": 1.0
+    }
+  ],
+  "validacion": {
+    "n": 500,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "top_3_accuracy": 1.0,
+    "por_clase": {
+      "analizar_patron_cumplimiento": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 100
+      },
+      "consultar_historial": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 100
+      },
+      "consultar_metas_activas": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 100
+      },
+      "guardar_meta": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 100
+      },
+      "ninguna": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 100
+      }
+    },
+    "matriz_confusion": [
+      [
+        100,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        100,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        100,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        100
+      ]
+    ]
+  },
+  "test": {
+    "n": 750,
+    "accuracy": 0.94,
+    "macro_f1": 0.9409,
+    "weighted_f1": 0.9409,
+    "top_3_accuracy": 1.0,
+    "por_clase": {
+      "analizar_patron_cumplimiento": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "soporte": 150
+      },
+      "consultar_historial": {
+        "precision": 0.9769,
+        "recall": 0.8467,
+        "f1": 0.9071,
+        "soporte": 150
+      },
+      "consultar_metas_activas": {
+        "precision": 0.7978,
+        "recall": 0.9733,
+        "f1": 0.8769,
+        "soporte": 150
+      },
+      "guardar_meta": {
+        "precision": 0.9638,
+        "recall": 0.8867,
+        "f1": 0.9236,
+        "soporte": 150
+      },
+      "ninguna": {
+        "precision": 1.0,
+        "recall": 0.9933,
+        "f1": 0.9967,
+        "soporte": 150
+      }
+    },
+    "matriz_confusion": [
+      [
+        150,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        127,
+        22,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        146,
+        4,
+        0
+      ],
+      [
+        0,
+        3,
+        14,
+        133,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        149
+      ]
+    ]
+  },
+  "baseline_test": {
+    "clase_mayoritaria": "guardar_meta",
+    "accuracy": 0.2,
+    "macro_f1": 0.0667
+  },
+  "nota": "Dataset sintético con plantillas de test distintas a las de train. Las métricas miden generalización a frases nuevas, no rendimiento real."
+}

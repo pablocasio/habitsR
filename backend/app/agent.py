@@ -20,6 +20,7 @@ import os
 from anthropic import Anthropic
 
 from database import obtener_perfil_usuario
+from tool_router import predecir_tool
 from tools import TOOLS, execute_tool
 
 MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6")  # configurable via ANTHROPIC_MODEL; default actualizado
@@ -91,6 +92,17 @@ class AgentSyncAgent:
         (transparencia — bueno para la sustentación del examen).
         """
         system_prompt = self._construir_system_prompt(id_usuario)
+        # RF-DL-02: router de tools. Es un PRIOR blando: le sugiere a Claude
+        # cuál herramienta es más probable, pero Claude decide al final.
+        sugerencia = predecir_tool(mensaje_usuario)
+        sugerida = sugerencia["tool"] if sugerencia else None
+        if sugerencia and sugerencia["tool"] != "ninguna" and sugerencia["confianza"] >= 0.5:
+            system_prompt += (
+                f"\n\nSugerencia del router de herramientas: la más probable para este "
+                f"mensaje es '{sugerencia['tool']}' (confianza {sugerencia['confianza']:.2f}). "
+                f"Úsala si de verdad corresponde; si el historial o el contexto muestran "
+                f"lo contrario, ignora la sugerencia."
+            )
         # El historial se reenvía en CADA llamada (y una vez por herramienta),
         # así que lo recortamos para que el coste no crezca sin límite.
         messages = list(historial_conversacion or [])[-MAX_MENSAJES_HISTORIAL:]
@@ -115,7 +127,7 @@ class AgentSyncAgent:
                 texto_final = "".join(
                     block.text for block in response.content if block.type == "text"
                 )
-                return {"respuesta": texto_final, "herramientas_usadas": herramientas_usadas}
+                return {"respuesta": texto_final, "herramientas_usadas": herramientas_usadas, "herramienta_sugerida": sugerida}
 
             # Claude pidió usar una o más herramientas
             messages.append({"role": "assistant", "content": response.content})
@@ -155,4 +167,4 @@ class AgentSyncAgent:
             texto_final = "".join(
                 block.text for block in response.content if block.type == "text"
             ) or "Ya revisé tus datos. ¿Querés que te lo resuma en pocas palabras?"
-            return {"respuesta": texto_final, "herramientas_usadas": herramientas_usadas}
+            return {"respuesta": texto_final, "herramientas_usadas": herramientas_usadas, "herramienta_sugerida": sugerida}

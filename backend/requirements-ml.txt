@@ -1,0 +1,13 @@
+# Dependencias del recomendador RF-DL-03 (entrenamiento + inferencia con PyTorch).
+# La app funciona sin esto: app/recommender.py devuelve [] y cae al flujo LLM.
+#
+# Instalación CPU (sin GPU):
+#   pip install -r requirements-ml.txt
+#
+# Instalación con CUDA (ejemplo RTX 3050 / CUDA 12.1):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#   pip install pandas matplotlib
+-r requirements.txt
+torch>=2.0
+pandas>=2.0
+matplotlib>=3.8
